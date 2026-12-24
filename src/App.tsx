@@ -1,3 +1,4 @@
+import { loadIndexPaper } from "./worldReader";
 import { useEffect, useMemo, useState } from "react";
 import ReadingRoom from "./ReadingRoom";
 import LiteratureLibrary from "./LiteratureLibrary";
@@ -206,7 +207,20 @@ export default function App() {
   const [addPaperStatus, setAddPaperStatus] = useState("");
   const [lookingUpDoi, setLookingUpDoi] = useState(false);
 
-  useEffect(() => { fetch(DATA_URL).then((response) => { if (!response.ok) throw new Error(`Data request failed (${response.status})`); return response.json() as Promise<TrackerData>; }).then(setData).catch((reason: Error) => setError(reason.message)); }, []);
+  useEffect(() => { fetch(DATA_URL).then((response) => { if (!response.ok) throw new Error(`Data request failed (${response.status})`); return response.json() as Promise<TrackerData>; }).then((result) => {
+    setData(result);
+    const params = new URLSearchParams(location.search);
+    const id = params.get("paper");
+    const entry = params.get("entry");
+    if (entry && !id) {
+      void loadIndexPaper(entry).then(setActivePaper).catch((reason: Error) => setSavedStatus(reason.message));
+    }
+    if (id) {
+      const requested = result.papers.find(p => p.id === id) || result.auditPapers?.find(p => p.id === id);
+      if (requested) setActivePaper(requested);
+      else setSavedStatus("This paper is no longer in the rolling archive.");
+    }
+  }).catch((reason: Error) => setError(reason.message)); }, []);
   useEffect(() => { try { localStorage.setItem(READING_MODE_STORAGE_KEY, dyslexiaMode ? "on" : "off"); } catch { /* The preference remains active for this visit. */ } }, [dyslexiaMode]);
   useEffect(() => { try { localStorage.setItem(ACTIVITY_STORAGE_KEY, JSON.stringify(activity)); } catch { /* Activity ordering remains active for this visit. */ } }, [activity]);
   useEffect(() => {
@@ -350,7 +364,7 @@ export default function App() {
   const viewLabel = view === "saved" ? "Saved papers" : view === "emotions-humanities" ? EMOTIONS_FEED.label : view === "audit" ? "Audit queue" : FEEDS[view].label;
 
   return <div className={dyslexiaMode ? "app-shell dyslexia-mode" : "app-shell"}>
-    <header className="site-header"><a className="brand" href="#top" aria-label="Brilliant home"><span className="brand-mark" aria-hidden="true">B</span><span><strong>Brilliant</strong><small>Research tracker</small></span></a><nav className="header-nav" aria-label="Page navigation"><a href="#feeds">Feeds</a><a href="#literature">Literature</a><button type="button" onClick={() => selectView("saved")}>Saved <span>{savedPapers.length}</span></button><a href="#journals">Journals</a><button className={dyslexiaMode ? "reading-mode-toggle is-active" : "reading-mode-toggle"} type="button" aria-pressed={dyslexiaMode} onClick={() => setDyslexiaMode((value) => !value)}>Reading mode</button></nav></header>
+    <header className="site-header"><a className="brand" href="./" aria-label="Brilliant home"><span className="brand-mark" aria-hidden="true">B</span><span><strong>Brilliant</strong><small>Reader</small></span></a><nav className="header-nav" aria-label="Page navigation"><a href="./">Discover</a><a href="#feeds">Feeds</a><a href="#literature">Literature</a><button type="button" onClick={() => selectView("saved")}>Saved <span>{savedPapers.length}</span></button><a href="#journals">Journals</a><button className={dyslexiaMode ? "reading-mode-toggle is-active" : "reading-mode-toggle"} type="button" aria-pressed={dyslexiaMode} onClick={() => setDyslexiaMode((value) => !value)}>Reading mode</button></nav></header>
     <main id="top"><section className="hero"><div><p className="kicker">Research tracker</p><h1>Find the work<br />worth reading.</h1><p className="hero-copy">A focused, auditable scan of digital and computational humanities research.</p></div></section>
       {error ? <div className="state-card" role="alert"><p className="eyebrow">Data could not be loaded</p><h2>Research records are unavailable.</h2><p>{error}. Serve the project locally or check that <code>public/data/papers.json</code> is present.</p></div> : !data ? <div className="state-card" aria-live="polite"><div className="loading-line" /><p>Loading research records…</p></div> : <>
         <section className="stat-strip" aria-label="Collection summary"><div><span>{data.feedCounts["digital-humanities"]}</span><p>history-focused DH papers</p></div><div><span>{data.feedCounts["ai-history"]}</span><p>AI-in-history papers</p></div><div><span>{data.emotionFeedCount ?? 0}</span><p>emotion & affect papers</p></div><div><span>{data.audit?.candidateCount ?? "—"}</span><p>records audited</p></div></section>
@@ -365,6 +379,6 @@ export default function App() {
       <LiteratureLibrary />
     </main>
     <footer className="site-footer"><div className="brand brand--footer"><span className="brand-mark" aria-hidden="true">B</span><span><strong>Brilliant</strong><small>Research, kept readable.</small></span></div><p>Open scholarly metadata · Private saved papers · DOI links</p></footer>
-    {activePaper && <ReadingRoom paper={activePaper} annotations={annotations.filter((item) => item.paperId === stablePaperId(activePaper))} onAddAnnotation={addAnnotation} onUpdateAnnotation={updateAnnotation} onDeleteAnnotation={deleteAnnotation} onEnsureSaved={ensureSaved} onClose={() => setActivePaper(null)} />}
+    {activePaper && <ReadingRoom paper={activePaper} annotations={annotations.filter((item) => item.paperId === stablePaperId(activePaper))} onAddAnnotation={addAnnotation} onUpdateAnnotation={updateAnnotation} onDeleteAnnotation={deleteAnnotation} onEnsureSaved={ensureSaved} onClose={() => { setActivePaper(null); if (location.search.includes("paper=") || location.search.includes("entry=")) history.replaceState(null, "", "?reader"); }} />}
   </div>;
 }

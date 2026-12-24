@@ -105,7 +105,7 @@ def read_journals(path: Path) -> list[Journal]:
             inclusion_basis = (row.get("inclusionbasis") or "sjr-q1").lower()
             is_user_curated = inclusion_basis == "user-curated specialist"
             is_ranked = quartile.upper() in {"Q1", "Q2"}
-            if not is_ranked and not is_user_curated:
+            if not is_ranked and not is_user_curated and inclusion_basis != "specialist":
                 continue
             title = row.get("title") or row.get("journal") or row.get("sourcetitle") or ""
             issns = parse_issns(row.get("issn") or row.get("issns") or "")
@@ -116,13 +116,13 @@ def read_journals(path: Path) -> list[Journal]:
                 Journal(
                     title=title,
                     issns=issns,
-                    quartile="User-curated specialist" if is_user_curated else quartile.upper(),
+                    quartile="User-curated specialist" if is_user_curated else quartile.upper() or "Specialist",
                     year=int(raw_year) if raw_year.isdigit() else None,
                     focus=row.get("focus") or "computational humanities",
                     feed=row.get("feed") if row.get("feed") in FEED_LABELS else "digital-humanities",
                     journal_url=row.get("journalurl") or row.get("sourceurl") or None,
                     qualification_note=row.get("qualificationnote") or row.get("provenancenote") or "Pinned Q1 starter venue; review annually",
-                    inclusion_basis="user-curated specialist" if is_user_curated else ("sjr-q2" if quartile.upper() == "Q2" else "sjr-q1"),
+                    inclusion_basis=inclusion_basis if not is_ranked else ("sjr-q2" if quartile.upper() == "Q2" else "sjr-q1"),
                 )
             )
     if not journals:
@@ -388,6 +388,7 @@ def fetch_crossref(journals: list[Journal], start: dt.date, end: dt.date, mailto
     papers: list[dict[str, Any]] = []
     successes = 0
     for journal in journals:
+        print(f"Checking Crossref for {journal.title}", flush=True)
         last_error: Exception | None = None
         for issn in journal.issns:
             cursor: str | None = "*"
@@ -426,6 +427,9 @@ def fetch_crossref(journals: list[Journal], start: dt.date, end: dt.date, mailto
 
 def merge_record(preferred: dict[str, Any], complement: dict[str, Any]) -> dict[str, Any]:
     merged = dict(preferred)
+    # Keep Reader deep links and saved paper identities stable when only Crossref responds.
+    if (preferred.get("id") or "").startswith("doi:") and (complement.get("id") or "").startswith("https://openalex.org/"):
+        merged["id"] = complement["id"]
     for field in ("abstract", "doi", "doiUrl", "articleUrl", "journalUrl", "openAccessUrl", "openAccessPdfUrl", "openAccessStatus", "volume", "issue"):
         if not merged.get(field) and complement.get(field):
             merged[field] = complement[field]

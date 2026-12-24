@@ -59,7 +59,7 @@ export type MonitoredJournal = {
   feedLabel: string;
   journalUrl: string | null;
   qualificationNote: string;
-  inclusionBasis: "sjr-q1" | "sjr-q2" | "user-curated specialist";
+  inclusionBasis: "sjr-q1" | "sjr-q2" | "user-curated specialist" | "specialist";
   resultCount: number;
   emotionResultCount?: number;
   candidateCount?: number;

@@ -1,4 +1,21 @@
-# Brilliant — Computational Humanities Research Tracker
+# Brilliant | Digital Humanities
+
+[Discover](https://morarfs.github.io/brilliant-scholarship-reader/) brings together articles, conference papers and abstracts, events, calls for papers, jobs, prizes, research software and new collections. [Reader](https://morarfs.github.io/brilliant-scholarship-reader/?reader) retains the original research feeds, private reading list, annotations and PDF tools. Discover bookmarks stay in this browser, separate from the Reader list.
+
+## How the homepage updates
+
+GitHub Actions runs at 06:17 UTC daily. It scans ten days of journal metadata on most days and the full two-calendar-year archive on Mondays and manual runs. It checks the feeds and conference collections each day. A push to main publishes the committed snapshot. Open pages check for a newer index every 30 minutes.
+
+- `config/journals.csv` lists specialist journals and adjacent fields. The homepage includes the core DH titles and the additional specialist venues regardless of historical focus. Adjacent fields use the existing Reader classifier. The six new specialist outlets have no assumed quartile.
+- `config/world.json` lists RSS and Atom feeds, publisher indexes, conference sources, dated events and corrections keyed by distinctive source URL fragments. The directory counts each feed publisher once. Manually selected events supplement the automatic feed and expire after their final date. Check new editions and add their URLs as programmes become available.
+- `scripts/fetch_world.py` builds `public/data/world.json`. It stores public metadata and link targets. It skips duplicate notices, filters expired events and retains prior records when a source fails. When an unambiguous deadline is unavailable the item remains searchable for a limited time and stays off the calendar. Always check times, eligibility and extensions with the organisers.
+- The conference index reads the [CHR 2027 programme](https://2027.computational-humanities-research.org/programme_full/), [ACL Anthology LaTeCH-CLfL](https://aclanthology.org/venues/latechclfl/) and [DH2026 Book of Abstracts](https://doi.org/10.5281/zenodo.22656106) by the ADHO conference team, distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Abstract records link to the shared volume and keep distinct IDs in Reader. CHR and ACL dates in Discover refer to programme indexing and Anthology ingestion. The annual ACL lookup rolls forward. ADHO and CHR need a registry entry when a new collection appears.
+- `src/world.ts` ranks results using recency, proximity to events and deadlines, specialist venue coverage and method signals. The first 36 results give different categories and sources a turn. This is a discovery aid. It does not measure research quality or citation impact. Choose Newest first to bypass ranking. Language rules and feed availability limit coverage.
+- The decorative map uses [Natural Earth](https://www.naturalearthdata.com/) coastline data via world-atlas. Routes are illustrative. Typography and icons ship locally.
+
+To rebuild the index from the current Reader archive and live feeds, run `python3 scripts/fetch_world.py`. To refresh both layers, run `python3 scripts/fetch_papers.py` first. Use Python 3.12 or newer.
+
+## Original Brilliant Reader
 
 Brilliant is a standalone, static tracker with three deliberately separated research feeds and an audit queue:
 
@@ -36,7 +53,7 @@ The site is designed for GitHub Pages. A GitHub Actions workflow refreshes the t
 
 ## Run locally
 
-Prerequisites: Node.js 22+ and Python 3.11+. The collector itself uses only Python’s standard library.
+Prerequisites: Node.js 22+ and Python 3.12+. The collector itself uses only Python’s standard library.
 
 ```bash
 npm install
@@ -59,7 +76,7 @@ python scripts/fetch_papers.py
 
 Optional environment settings:
 
-- `OPENALEX_API_KEY`: a free key can increase the OpenAlex allowance.
+- `OPENALEX_API_KEY`: the API key for OpenAlex. Crossref is used alone if OpenAlex is unavailable.
 - `CROSSREF_MAILTO`: identifies the client to Crossref’s polite pool; it is not a password.
 
 Neither value is requested by the browser app, written to files, or committed. No library or LibKey credentials are required. Vertex summaries remain off unless their two public build variables are deliberately configured.
@@ -160,12 +177,12 @@ Every annotation automatically saves its paper. The **Saved papers** view keeps 
 
 The Reading Room can copy a readable author-date citation and download an RIS journal record for citation managers. Citation formatting is intentionally lightweight and should be checked against the user’s required style. Treat exported JSON as personal research data and store it accordingly.
 
-## GitHub Pages and weekly refresh
+## GitHub Pages and daily refresh
 
 1. Push the project to a GitHub repository’s `main` branch.
 2. In **Settings → Pages**, choose **GitHub Actions**.
 3. In **Settings → Actions → General**, allow workflows **Read and write permissions** so the refresh job can commit generated JSON. Adjust branch protection if needed.
-4. Run **Refresh papers and publish Pages** once from Actions, or wait for its Monday schedule.
+4. Run **Refresh papers and publish Pages** once from Actions, or wait for its daily schedule.
 
 The workflow uses GitHub’s built-in `GITHUB_TOKEN`; no personal access token is stored in the repository. Optional OpenAlex/Crossref settings belong in GitHub repository secrets/variables, not source files.
 
@@ -202,4 +219,4 @@ Backend deployment is deliberately separate from Pages publishing. It requires a
 - `backend/` — separately deployable, authenticated Cloud Run/Vertex AI summary API scaffold and security tests
 - `src/readingRoom.test.ts` — deterministic citation, stable-identity, annotation-import, and merge tests
 - `tests/test_collector.py` — deterministic rules, feed, date, link, and CSV tests
-- `.github/workflows/weekly-refresh-and-pages.yml` — weekly refresh, verification, commit, and Pages deployment
+- `.github/workflows/weekly-refresh-and-pages.yml` — daily refresh, verification, commit, and Pages deployment

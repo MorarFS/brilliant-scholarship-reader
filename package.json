@@ -14,6 +14,9 @@
     "fetch-papers": "python3 scripts/fetch_papers.py"
   },
   "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource-variable/newsreader": "^5.3.1",
+    "lucide-react": "^1.96.0",
     "pdfjs-dist": "^6.2.108",
     "react": "19.2.6",
     "react-dom": "19.2.6"

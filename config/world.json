@@ -1,0 +1,416 @@
+{
+  "feeds": [
+    [
+      "ADHO",
+      "Worldwide",
+      "https://adho.org/feed/"
+    ],
+    [
+      "European Association for Digital Humanities",
+      "Europe",
+      "https://eadh.org/rss.xml"
+    ],
+    [
+      "EADH Topics",
+      "Europe",
+      "https://lists.digitalhumanities.org/archives/list/eadh-topics@lists.digitalhumanities.org/feed/"
+    ],
+    [
+      "Association for Computers and the Humanities",
+      "North America",
+      "https://ach.org/rss.xml"
+    ],
+    [
+      "Canadian Society for Digital Humanities",
+      "North America",
+      "https://csdh-schn.ca/feed/"
+    ],
+    [
+      "DHNB",
+      "Europe",
+      "https://dhnb.eu/feed/"
+    ],
+    [
+      "AIUCD",
+      "Europe",
+      "https://www.aiucd.it/feed/"
+    ],
+    [
+      "DHd Blog",
+      "Europe",
+      "https://dhd-blog.org/blog/rss.xml"
+    ],
+    [
+      "Japanese Association for Digital Humanities",
+      "Asia",
+      "https://www.jadh.org/rss.xml"
+    ],
+    [
+      "Taiwanese Association for Digital Humanities",
+      "Asia",
+      "https://tadh.org.tw/feed/"
+    ],
+    [
+      "DHASA",
+      "Africa",
+      "https://lists.digitalhumanities.org/archives/list/dhasa@lists.digitalhumanities.org/feed/"
+    ],
+    [
+      "Australasian Association for Digital Humanities",
+      "Oceania",
+      "https://aa-dh.org/feed.xml"
+    ],
+    [
+      "Red de Humanidades Digitales",
+      "Latin America",
+      "https://humanidadesdigitales.net/feed/"
+    ],
+    [
+      "Programming Historian",
+      "Worldwide",
+      "https://programminghistorian.org/feed.xml"
+    ],
+    [
+      "Zotero",
+      "Worldwide",
+      "https://www.zotero.org/blog/feed/"
+    ],
+    [
+      "Digital Humanities Now",
+      "Worldwide",
+      "https://digitalhumanitiesnow.org/feed/"
+    ],
+    [
+      "Digital Humanities Now",
+      "Worldwide",
+      "https://digitalhumanitiesnow.org/category/news/feed/"
+    ],
+    [
+      "Digital Humanities Now",
+      "Worldwide",
+      "https://digitalhumanitiesnow.org/category/news/cfp/feed/"
+    ],
+    [
+      "Digital Humanities Now",
+      "Worldwide",
+      "https://digitalhumanitiesnow.org/category/news/job/feed/"
+    ]
+  ],
+  "proceedings": [
+    {
+      "source": "Computational Humanities Research 2027",
+      "region": "Europe",
+      "parser": "chr",
+      "url": "https://2027.computational-humanities-research.org/programme_full/",
+      "start": "2027-01-05"
+    },
+    {
+      "source": "ADHO Digital Humanities 2026",
+      "region": "Asia",
+      "parser": "tei",
+      "url": "https://zenodo.org/records/22656106",
+      "record": 22656106
+    },
+    {
+      "source": "LaTeCH-CLfL",
+      "region": "Worldwide",
+      "parser": "acl",
+      "url": "https://aclanthology.org/venues/latechclfl/"
+    }
+  ],
+  "events": [
+    [
+      "Computational Humanities Research 2027",
+      "CHR",
+      "Manchester, UK",
+      "2027-01-05",
+      "2027-01-08",
+      "https://2027.computational-humanities-research.org/",
+      "https://2027.computational-humanities-research.org/programme_full/"
+    ],
+    [
+      "DHNB 2027: Human(ities) in the Loop",
+      "DHNB",
+      "Umeå, Sweden",
+      "2027-03-01",
+      "2027-03-05",
+      "https://dhnb.eu/conferences/dhnb2027/"
+    ],
+    [
+      "DH 2.0: Transdisciplinary Conversations on Digital Humanities",
+      "AIESR",
+      "Noida, India · Hybrid",
+      "2027-03-02",
+      "2027-03-05",
+      "https://call-for-papers.sas.upenn.edu/node/109787"
+    ],
+    [
+      "2027 CSDH/SCHN Annual Conference",
+      "Canadian Society for Digital Humanities",
+      "Edmonton, Canada",
+      "2027-06-02",
+      "2027-06-04",
+      "https://csdh-schn.ca/call-for-papers-2027-csdh-schn-annual-conference/"
+    ],
+    [
+      "AIUCD 2027: Generating Interpretations",
+      "AIUCD",
+      "Fisciano, Italy",
+      "2027-06-08",
+      "2027-06-10",
+      "https://aiucd2027.it/"
+    ],
+    [
+      "Digital Humanities 2027: Creativity",
+      "ADHO",
+      "Galway, Ireland",
+      "2027-06-28",
+      "2027-07-03",
+      "https://dh2027.adho.org/"
+    ],
+    [
+      "6th Annual Conference of Computational Literary Studies",
+      "CCLS",
+      "Groningen, Netherlands",
+      "2027-07-08",
+      "2027-07-09",
+      "https://jcls.io/site/ccls2027/"
+    ],
+    [
+      "65th Annual Meeting of the Association for Computational Linguistics",
+      "ACL",
+      "Kyoto, Japan",
+      "2027-08-17",
+      "2027-08-22",
+      "https://2027.aclweb.org/"
+    ],
+    [
+      "Digital History Switzerland: History and Reproducibility",
+      "Digital History Switzerland",
+      "Geneva, Switzerland",
+      "2027-09-06",
+      "2027-09-08",
+      "https://lists.digitalhumanities.org/archives/list/eadh-topics@lists.digitalhumanities.org/message/CBRTRMVBBNPZRYMACD32MF2FPB5WLPTM/"
+    ],
+    [
+      "Expanded 2027 at Ars Electronica",
+      "Ars Electronica",
+      "Linz, Austria",
+      "2027-09-08",
+      "2027-09-10",
+      "https://expanded-conf.org/"
+    ],
+    [
+      "Building Book Labs 2027",
+      "Yale University",
+      "New Haven, USA",
+      "2027-06-01",
+      "2027-06-03",
+      "https://skeuomorph.ischool.illinois.edu/cpf-3rd-annual-booklab-symposium/"
+    ],
+    [
+      "Giornate delle DH: Human After All",
+      "Giornate delle DH",
+      "Genoa, Italy",
+      "2027-05-24",
+      "2027-05-25",
+      "https://lists.digitalhumanities.org/archives/list/eadh-topics@lists.digitalhumanities.org/message/5RAPJ7VH5IWR4ND72WSO26JPV55D25YI/"
+    ]
+  ],
+  "annotations": {
+    "bando-premio-buzzetti-2027": {
+      "title": "Dino Buzzetti Research Prize 2027",
+      "deadline": "2027-01-25",
+      "place": "Italy",
+      "note": "AIUCD invites early-career digital humanities researchers to apply for the Dino Buzzetti Prize."
+    },
+    "dh-awards-2026-call-for-nominations": {
+      "title": "Digital Humanities Awards 2026",
+      "deadline": "2026-12-31",
+      "direct": "https://dhawards.org/dhawards2026/nominations/",
+      "note": "Nominate a digital humanities project, website or resource created or updated in 2026. Submissions are welcome in any language."
+    },
+    "call-eadh-small-grants-2026": {
+      "title": "EADH Small Grants 2026–27",
+      "note": "Up to five grants of €2,000 are available to eligible members of EADH and its associate organisations."
+    },
+    "postdoctoral-position-m-f-x-digital-historical": {
+      "title": "Postdoctoral Researcher in Digital Historical Research",
+      "direct": "https://www.ieg-mainz.de/en/job/research-associate-m-f-d-digital-historical-research/",
+      "place": "Mainz, Germany",
+      "note": "The Leibniz Institute of European History seeks a researcher for its DH Lab. The full-time appointment starts in April 2027 and can run for up to five years."
+    },
+    "SH2FTI3IEAPZGPXOL7N4TCZE6Y44DHT4": {
+      "title": "Digital Humanities Scientist at the Bibliotheca Hertziana",
+      "deadline": "2027-01-31",
+      "place": "Rome, Italy",
+      "direct": "https://www.biblhertz.it/en/opportunities/digital-humanities-scientist"
+    },
+    "RGFMNLQVKKZLXHVRCTDHTASZ32VGVJ4O": {
+      "kind": "prize",
+      "title": "NSTF-SADiLaR Research Software and Human Language Technologies Awards",
+      "deadline": "2027-01-22",
+      "place": "South Africa",
+      "note": "Register nominations for the South African research software and human language technologies awards by the date shown."
+    },
+    "cfp-aac-digital-studies": {
+      "title": "Digital Studies / Le champ numérique: 2026 Conference Special Issue",
+      "note": "Open to participants in the Montréal meeting. The submission year in the notice predates its publication. Confirm the deadline with the editors."
+    },
+    "appel-a-communications-csdh-schn-congres-2027": {
+      "skip": true
+    },
+    "call-for-papers-2027-csdh": {
+      "title": "2027 CSDH/SCHN Annual Conference",
+      "deadline": "2027-01-15",
+      "place": "Edmonton, Canada",
+      "event": "2027-06-02",
+      "note": "The Canadian Society for Digital Humanities invites papers, panels, posters, digital demonstrations and creative exhibits for its meeting at the University of Alberta."
+    },
+    "cfp-aiucd-2027": {
+      "title": "AIUCD 2027: Generating Interpretations",
+      "place": "Fisciano, Italy",
+      "event": "2027-06-08",
+      "deadline": "2027-01-20",
+      "direct": "https://aiucd2027.it/"
+    },
+    "Q5LHJIL5WBH6WCOFZZQSASOR2NOZVI64": {
+      "skip": true
+    },
+    "FZ37SV7LGVVEYRHI3JJEUB4KEICQYWJF": {
+      "title": "Expanded 2027 at Ars Electronica: Papers and Artworks",
+      "event": "2027-09-08",
+      "place": "Linz, Austria",
+      "deadline": "2027-04-05",
+      "direct": "https://expanded-conf.org/",
+      "note": "Abstracts are due on the date shown. Check the conference site for deadlines for other formats."
+    },
+    "W64RBLT23KRYWAPL5L52SZNETLCDSZM7": {
+      "title": "Poster proposals for Computational Literary Studies 2027",
+      "deadline": "2027-03-01",
+      "event": "2027-07-08",
+      "place": "Groningen, Netherlands",
+      "direct": "https://jcls.io/site/ccls2027/poster-call/"
+    },
+    "the-65th-annual-meeting-of-the-association": {
+      "title": "ACL 2027: Main Conference Papers",
+      "event": "2027-08-17",
+      "deadline": "2027-01-04",
+      "place": "Kyoto, Japan",
+      "direct": "https://2027.aclweb.org/calls/main/"
+    },
+    "cfp-call-for-papers-3/": {
+      "deadline": "2026-12-20"
+    },
+    "three-year-postdoctoral-fellowship-in-ai": {
+      "place": "Sweden"
+    },
+    "post-doctoral-fellow-arc-discovery-project": {
+      "skip": true
+    },
+    "teaching-and-research-fellows": {
+      "place": "Colgate University, USA"
+    },
+    "discover-the-voc-archives": {
+      "title": "GLOBALISE opens up the Dutch East India Company archives",
+      "note": "The project brings together nearly five million manuscript pages documenting the company’s activities in Asia and Africa between 1605 and 1794."
+    },
+    "zotero-11/": {
+      "title": "Zotero 11 adds library tabs, multiple windows and automatic page numbers",
+      "note": "The reference manager also changes how researchers search a library and cite passages from the PDF reader."
+    },
+    "eidora/": {
+      "title": "EIDORA: Exploring cultural collections through embeddings",
+      "note": "This open-source desktop application lets researchers compare text, image, audio and video collections using interactive projections."
+    },
+    "cfp-3rd-annual-booklab": {
+      "deadline": "2027-01-11",
+      "title": "Building Book Labs 2027 at Yale",
+      "event": "2027-06-01",
+      "place": "New Haven, USA"
+    },
+    "en-call-for-proposals-2026": {
+      "deadline": "2027-01-31",
+      "title": "Programming Historian: New Lessons and Translations"
+    },
+    "26TSE4RHVWVKLQYM5ZSX7CHD2XY3L32I": {
+      "deadline": "2026-12-25",
+      "title": "Digital Humanities Research in Southern Africa",
+      "note": "International Research Perspectives invites articles on digitisation, cultural heritage and language technologies. Publication fees apply."
+    },
+    "5RAPJ7VH5IWR4ND72WSO26JPV55D25YI": {
+      "title": "Human After All: Giornate delle DH 2027",
+      "event": "2027-05-24",
+      "deadline": "2027-01-31",
+      "place": "Genoa, Italy"
+    },
+    "GG5FSB77FOO5NRYKK3NIJIAD2OYQW2XF": {
+      "title": "DH Pedagogy Poster Slam at DH2027",
+      "place": "Galway, Ireland",
+      "event": "2027-06-28"
+    },
+    "XZXPLS7DU763CEOSI67LWFMOL5Q7TCZR": {
+      "start": "2027-01-05",
+      "end": "2027-01-05",
+      "place": "Manchester, UK"
+    },
+    "dhq-cfp-editor-institutional-host": {
+      "title": "Digital Humanities Quarterly: Institutional Host and Editor in Chief"
+    },
+    "4N4Z6RYZT5UOZRNQJL35WOXND3WMNLTA": {
+      "kind": "conference",
+      "title": "EACL Tutorial: Connecting Language and Society in NLP",
+      "start": "2027-03-13",
+      "place": "Athens, Greece"
+    },
+    "D3ZZY7G4CTOW3W5HBI2EBUQXSXIL5IBV": {
+      "title": "ATScience × IOSP: Open Science on the Open Social Web",
+      "deadline": "2027-02-14"
+    },
+    "DH2F23DPE4WHBE7EPKZBINXJ4KZYRMNN": {
+      "skip": true
+    },
+    "JVXO463LE7WQCTZODA4R5352LDYPHTPL": {
+      "skip": true
+    },
+    "4ONYPKEC7JLGWXW3DWGD3GX5GVFDTXPC": {
+      "skip": true
+    },
+    "R5AOJDIKP74AMRZL7Z2OQ724FRJTQYYT": {
+      "skip": true
+    },
+    "35KEIZTS5344SZYUW3OUVICSGIF5XZQZ": {
+      "skip": true
+    },
+    "BDGGKV4JLSGXYTBF57NODY37RQPZYLBW": {
+      "skip": true
+    }
+  },
+  "publishers": [
+    {
+      "source": "Journal of Computational Literary Studies",
+      "url": "https://jcls.io/rss/",
+      "parser": "journal"
+    },
+    {
+      "source": "Digital Studies / Le champ numérique",
+      "url": "https://www.digitalstudies.org/rss/",
+      "parser": "journal"
+    },
+    {
+      "source": "Journal of the Digital Humanities Association of Southern Africa",
+      "url": "https://upjournals.up.ac.za/index.php/dhasa/gateway/plugin/WebFeedGatewayPlugin/atom",
+      "parser": "journal"
+    },
+    {
+      "source": "DHNB Publications",
+      "url": "https://journals.uio.no/dhnbpub",
+      "parser": "journal"
+    },
+    {
+      "source": "Journal of Open Humanities Data",
+      "url": "https://openhumanitiesdata.metajnl.com/",
+      "parser": "journal"
+    }
+  ]
+}
