@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "17 6 * * 1"
+    - cron: "17 6 * * *"
   workflow_dispatch:
 
 permissions:
@@ -36,7 +36,18 @@ jobs:
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
           CROSSREF_MAILTO: ${{ vars.CROSSREF_MAILTO }}
-        run: python scripts/fetch_papers.py
+        run: |
+          args=()
+          if [[ "${{ github.event_name }}" == schedule && "$(date -u +%u)" != 1 ]]; then
+            args+=(--since "$(date -u -d '10 days ago' +%F)")
+          fi
+          if ! python scripts/fetch_papers.py "${args[@]}"; then
+            echo "::warning::Scholarly metadata refresh failed. Keeping the previous archive."
+          fi
+
+      - name: Index journals, proceedings and announcements
+        if: github.event_name != 'push'
+        run: python scripts/fetch_world.py
 
       - name: Set up Node
         uses: actions/setup-node@v4
@@ -63,8 +74,8 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/data/papers.json public/data/state.json
-          git commit -m "data: weekly paper refresh [skip ci]"
+          git add public/data/papers.json public/data/state.json public/data/world.json
+          git commit -m "data: refresh Brilliant index [skip ci]"
           git push
 
       - name: Configure GitHub Pages
