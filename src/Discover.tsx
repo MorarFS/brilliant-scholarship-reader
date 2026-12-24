@@ -125,6 +125,7 @@ function Chip({ entry }: { entry: Entry }) {
 }
 function feedDate(e: Entry) {
   if (e.start) return range(e);
+  if (e.indexed) return "Indexed " + pretty(e.date);
   const prefix =
     e.kind === "paper"
       ? e.presented || e.format === "Proceedings paper"

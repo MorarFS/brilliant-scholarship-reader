@@ -351,12 +351,7 @@ def main():
                 current[row["id"]] = row
     if all(v["error"] for v in venues):
         raise RuntimeError("All sources unavailable. Retaining prior index.")
-    for title, source, place, start, end, url, *extra in CONFIG["events"]:
-        row = dict(id=key("event:" + url), kind="conference", title=title, source=source,
-                   date=start, place=place, start=start, end=end, url=url, curated=True)
-        if extra:
-            row["direct"] = extra[0]
-        current[row["id"]] = row
+    current.update({row["id"]:row for row in calendar_entries()})
     configured = {v["url"] for v in venues}
     combined = {k: r for k, r in previous.items() if r.get("origin") in configured}
     combined.update(current)
@@ -375,6 +370,21 @@ def main():
             journal["publisherError"] = check["error"]
     write_index(out, payload)
     print(f"Indexed {len(entries)} entries. {sum(v['error'] for v in venues)} sources unavailable.")
+
+
+def calendar_entries():
+    for title, source, place, start, end, url, *extra in CONFIG["events"]:
+        row = dict(id=key("event:" + url), kind="conference", title=title, source=source,
+                   date=start, place=place, start=start, end=end, url=url, curated=True)
+        if extra:
+            row["direct"] = extra[0]
+        if note := CONFIG.get("eventNotes", {}).get(url):
+            row["note"] = note
+        yield row
+        if call := CONFIG.get("eventCalls", {}).get(url):
+            yield dict(id=key("call:" + url), kind="call", title=title, source=source,
+                       date=call["indexed"], indexed=True, place=place, deadline=call["deadline"],
+                       event=start, conferenceId=row["id"], url=url, note=call["note"])
 
 
 def consolidate(combined, archive, venues):

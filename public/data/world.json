@@ -2449,6 +2449,19 @@
    "origin": "https://zenodo.org/records/22656106"
   },
   {
+   "id": "13e01657c47999b8e7e0",
+   "kind": "conference",
+   "title": "Latin American & Caribbean Digital Humanities Symposium",
+   "source": "LACDH",
+   "date": "2027-10-13",
+   "place": "Oaxaca, Mexico",
+   "start": "2027-10-13",
+   "end": "2027-10-15",
+   "url": "https://guides.uflib.ufl.edu/lac-dh-symposium/2027-lacdh",
+   "curated": true,
+   "note": "The dates shown cover the in-person symposium in Oaxaca. Virtual sessions follow the week of 25 October."
+  },
+  {
    "id": "13e39ead0f822c2d33f9",
    "kind": "article",
    "title": "The role of film school collaboration in film industry network formation: an empirical analysis of data from the Australian Film Television and Radio School (AFTRS)",
@@ -7615,6 +7628,18 @@
    ]
   },
   {
+   "id": "476fd118b0f4925405b5",
+   "kind": "conference",
+   "title": "Digital Humanities 2028",
+   "source": "ADHO",
+   "date": "2028-07-04",
+   "place": "Cape Town, South Africa",
+   "start": "2028-07-04",
+   "end": "2028-07-07",
+   "url": "https://adho.org/2025/07/21/upcoming-digital-humanities-conferences/",
+   "curated": true
+  },
+  {
    "id": "478da0636bfbd1ca22d3",
    "kind": "article",
    "title": "Distinct strategy using an integrated methodology of innovative and traditional techniques for discriminating superimposed historical inks in revised manuscripts",
@@ -8179,6 +8204,20 @@
    "paperId": "doi:10.5617/dhnbpub.12239",
    "core": true,
    "signals": []
+  },
+  {
+   "id": "4ba25f09634b65c9486b",
+   "kind": "call",
+   "title": "Latin American & Caribbean Digital Humanities Symposium",
+   "source": "LACDH",
+   "date": "2026-12-24",
+   "indexed": true,
+   "place": "Oaxaca, Mexico",
+   "deadline": "2027-02-01",
+   "event": "2027-10-13",
+   "conferenceId": "13e01657c47999b8e7e0",
+   "url": "https://guides.uflib.ufl.edu/lac-dh-symposium/2027-lacdh",
+   "note": "The organisers welcome papers, panels, posters and roundtables in Spanish, English, Portuguese or French. The theme is food, art and performance. Additional virtual sessions will take place the week of 25 October."
   },
   {
    "id": "4bad33a4f0fd7846190f",
@@ -11015,6 +11054,18 @@
    "signals": [
     "NLP or text-as-data method"
    ]
+  },
+  {
+   "id": "6989cfa4d8d1ba4e2f16",
+   "kind": "conference",
+   "title": "HKADH 2027: Model/Making, Toward Generative Humanities",
+   "source": "Hong Kong Association for Digital Humanities",
+   "date": "2027-01-21",
+   "place": "Hong Kong",
+   "start": "2027-01-21",
+   "end": "2027-01-24",
+   "url": "https://2027.hkadh.org/",
+   "curated": true
   },
   {
    "id": "69901124ac597cf37b1e",
@@ -17178,6 +17229,20 @@
    "origin": "https://2027.computational-humanities-research.org/programme_full/"
   },
   {
+   "id": "a4b6cd3aafdf5a5ff00e",
+   "kind": "call",
+   "title": "I Congreso Argentino de Inteligencia Artificial y Humanidades",
+   "source": "Universidad Nacional de Tucumán",
+   "date": "2026-12-24",
+   "indexed": true,
+   "place": "Tucumán, Argentina",
+   "deadline": "2027-02-10",
+   "event": "2027-03-22",
+   "conferenceId": "e71e7176d0475e025a50",
+   "url": "https://filo.unt.edu.ar/congreso-ia/",
+   "note": "The Universidad Nacional de Tucumán has extended the deadline for presentation abstracts. The call and submission instructions are in Spanish."
+  },
+  {
    "id": "a4d245f3e02ca36eb8e6",
    "kind": "article",
    "title": "Examining negativity and positivity bias in Pulitzer prize-winning news: a study across six subgenres",
@@ -17428,6 +17493,19 @@
    "format": "Long paper",
    "presented": "2027-01-05",
    "origin": "https://2027.computational-humanities-research.org/programme_full/"
+  },
+  {
+   "id": "a7bc79062f0c35c31577",
+   "kind": "conference",
+   "title": "Lagos Studies Association: African Naming Knowledge, Digital Humanities and Cultural Memory",
+   "source": "Lagos Studies Association",
+   "date": "2027-06-15",
+   "place": "Lagos, Nigeria · Hybrid",
+   "start": "2027-06-15",
+   "end": "2027-06-19",
+   "url": "https://lists.digitalhumanities.org/archives/list/dhasa@lists.digitalhumanities.org/message/FTTINV3EQV4HPPKKS3L675B3FU3XKQFZ/",
+   "curated": true,
+   "note": "The dates cover the full Lagos Studies Association meeting. See the organisers’ notice for the proposed panel on African naming practices and cultural memory."
   },
   {
    "id": "a7c03946bf53e0ad6cbd",
@@ -23752,6 +23830,18 @@
    "curated": true
   },
   {
+   "id": "e71e7176d0475e025a50",
+   "kind": "conference",
+   "title": "I Congreso Argentino de Inteligencia Artificial y Humanidades",
+   "source": "Universidad Nacional de Tucumán",
+   "date": "2027-03-22",
+   "place": "Tucumán, Argentina",
+   "start": "2027-03-22",
+   "end": "2027-03-23",
+   "url": "https://filo.unt.edu.ar/congreso-ia/",
+   "curated": true
+  },
+  {
    "id": "e72e00a64605ed94c55f",
    "kind": "article",
    "title": "Digital LIMC – A Knowledge Graph for Classical Mythology",
@@ -25580,6 +25670,19 @@
    ]
   },
   {
+   "id": "f755655b0da3ec745a8b",
+   "kind": "conference",
+   "title": "iConference 2027: He rā ki tua",
+   "source": "iSchools",
+   "date": "2027-04-05",
+   "place": "Wellington, New Zealand",
+   "start": "2027-04-05",
+   "end": "2027-04-09",
+   "url": "https://www.ischools.org/iconference",
+   "curated": true,
+   "note": "The dates shown cover the in-person programme in Wellington. Online sessions run from 22 to 25 March 2027."
+  },
+  {
    "id": "f761a833c4888d7b30df",
    "kind": "paper",
    "source": "ADHO Digital Humanities 2026",
@@ -26684,7 +26787,7 @@
    "year": null,
    "full": true,
    "publisherChecked": "2026-12-24",
-   "publisherError": true
+   "publisherError": false
   },
   {
    "title": "Digital Studies / Le champ numérique",

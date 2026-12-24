@@ -33,6 +33,7 @@ export type Entry = {
   presented?: string;
   curated?: boolean;
   cached?: boolean;
+  indexed?: boolean;
 };
 export type Index = {
   items: Entry[];
@@ -139,7 +140,8 @@ export function reasonFor(e: Entry, today: string) {
     return "Brilliant Reader matched this article to a computational method and a humanities topic.";
   if (e.kind === "paper")
     return "This contribution comes from a tracked conference collection. Results alternate across venues.";
-  return "The ranking considers when the source posted this notice and gives different types of updates a turn.";
+  if (e.indexed) return "This call was recently added to the calendar.";
+  return "The ranking considers the posting date and balances different types of updates.";
 }
 
 function relevance(e: Entry, today: string) {

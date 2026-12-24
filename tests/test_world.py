@@ -61,6 +61,15 @@ class WorldIndexTests(TestCase):
         self.assertEqual(row["title"], "Maps in Motion")
         self.assertNotIn("private", str(row))
 
+    def test_calendar_entries_match_calls_and_do_not_extend_past_event(self):
+        rows = {r["id"]: r for r in world.calendar_entries()}
+        for row in rows.values():
+            if row["kind"] == "call":
+                event = rows[row["conferenceId"]]
+                self.assertEqual(event["start"], row["event"])
+                self.assertLess(row["deadline"], event["start"])
+                self.assertLessEqual(row["date"], row["deadline"])
+
     def test_shipped_snapshot_has_unique_entries_and_links(self):
         snapshot = json.loads((Path("public/data") / "world.json").read_text())
         entries = snapshot["items"]
