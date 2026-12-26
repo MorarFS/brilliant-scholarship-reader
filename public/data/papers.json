@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-25T14:03:31+00:00",
+  "generatedAt": "2026-12-26T13:29:37+00:00",
   "windowStart": "2025-01-01",
-  "windowEnd": "2026-12-25",
+  "windowEnd": "2026-12-26",
   "journalCount": 26,
   "sjrYear": 2024,
   "sourceCounts": {
-    "OpenAlex": 637,
-    "Crossref": 723
+    "OpenAlex": 639,
+    "Crossref": 725
   },
   "feedCounts": {
-    "digital-humanities": 738,
+    "digital-humanities": 740,
     "ai-history": 11
   },
   "emotionFeedCount": 161,
   "audit": {
-    "candidateCount": 4751,
-    "historyIncludedCount": 749,
+    "candidateCount": 4754,
+    "historyIncludedCount": 751,
     "emotionIncludedCount": 161,
-    "unreviewedCount": 4002,
+    "unreviewedCount": 4003,
     "definition": "Every available article record from each configured ISSN, retained when it does not pass the history rule so it can be inspected instead of silently discarded."
   },
   "journals": [
@@ -521,10 +521,10 @@
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "qualificationNote": "Peer-reviewed proceedings and special issues from the Nordic and Baltic region",
       "inclusionBasis": "specialist",
-      "resultCount": 34,
+      "resultCount": 36,
       "emotionResultCount": 4,
-      "candidateCount": 81,
-      "unreviewedCount": 47,
+      "candidateCount": 84,
+      "unreviewedCount": 48,
       "knownIssueCount": 7
     }
   ],
@@ -546,7 +546,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14166",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14166",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14166/11608",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -592,6 +592,118 @@
       }
     },
     {
+      "id": "https://openalex.org/W7254607966",
+      "title": "Re-animating Early Danish Periodical Journals (1740–1770) as Digital Text: Practices of Historical Transcription and Loss of Materiality",
+      "authors": [
+        "Maria Nørby Pedersen"
+      ],
+      "publicationDate": "2026-12-24",
+      "journal": "DHNB Publications",
+      "issn": "2704-1441",
+      "quartile": "Specialist",
+      "sjrYear": null,
+      "feed": "digital-humanities",
+      "doi": "10.5617/dhnbpub.14148",
+      "doiUrl": "https://doi.org/10.5617/dhnbpub.14148",
+      "articleUrl": "https://doi.org/10.5617/dhnbpub.14148",
+      "journalUrl": "https://journals.uio.no/dhnbpub",
+      "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14148",
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "diamond",
+      "volume": "8",
+      "issue": "3",
+      "abstract": "This paper introduces a digital corpus of 25 Danish-language periodical journals from the period 1740–1770. The corpus was created using text recognition in the program Transkribus in 2025 with the aim of making a part of “the great unread” of Danish Enlightenment literature digitally accessible and analytically tractable. The corpus contains approx. 4.4 million words. This paper attests to the construction of this corpus of historical journals and discusses the methodological consequences of re-animating historical documents as digital texts. It highlights how small-scale digitization can become a part of research projects.",
+      "topics": [
+        "Digital Humanities and Scholarship",
+        "Libraries, Manuscripts, and Books",
+        "Classical Studies and Philology"
+      ],
+      "metadataSources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 95,
+        "reason": "Matched computational evidence (digital or computational humanities, digital knowledge infrastructure) and humanities evidence (historical research or sources, archives or documentary evidence) in the Digital & Computational Humanities feed.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "digital or computational humanities",
+          "digital knowledge infrastructure",
+          "historical research or sources",
+          "archives or documentary evidence"
+        ],
+        "methodSignals": [
+          "digital or computational humanities",
+          "digital knowledge infrastructure"
+        ],
+        "humanitiesSignals": [
+          "historical research or sources",
+          "archives or documentary evidence"
+        ],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": true,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7254727858",
+      "title": "Application of Multimodal AI in Classifying and Researching Zenta Dzividzinska’s Photo Archive",
+      "authors": [
+        "Anda Baklāne",
+        "Valdis Saulespurēns",
+        "Alise Tīfentāle"
+      ],
+      "publicationDate": "2026-12-24",
+      "journal": "DHNB Publications",
+      "issn": "2704-1441",
+      "quartile": "Specialist",
+      "sjrYear": null,
+      "feed": "digital-humanities",
+      "doi": "10.5617/dhnbpub.14155",
+      "doiUrl": "https://doi.org/10.5617/dhnbpub.14155",
+      "articleUrl": "https://doi.org/10.5617/dhnbpub.14155",
+      "journalUrl": "https://journals.uio.no/dhnbpub",
+      "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14155",
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "diamond",
+      "volume": "8",
+      "issue": "3",
+      "abstract": "The paper investigates the potential of multimodal artificial intelligence for the exploration and interpretation of large-scale photographic collections, focusing on the development of a framework for the characterisation and visualisation of an author’s stylistic and artistic identity. The authors present a prototype image-exploration tool Zenta Photo Explorer that enables both the browsing of images and the creation of visualisations summarising thematic and formal aspects of a collection. In the context of developing concise descriptions of collection content, the paper also discusses the automated tagging and classification of images. As a case study, the research focuses on the archive of photographic negatives created by the Latvian photographer Zenta Dzividzinska.",
+      "topics": [
+        "Image Retrieval and Classification Techniques",
+        "Digital Humanities and Scholarship",
+        "Photography and Visual Culture"
+      ],
+      "metadataSources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 95,
+        "reason": "Matched computational evidence (digital or computational humanities, AI / ML / LLM method) and humanities evidence (archives or documentary evidence, heritage, memory, or collections) in the Digital & Computational Humanities feed.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "digital or computational humanities",
+          "AI / ML / LLM method",
+          "archives or documentary evidence",
+          "heritage, memory, or collections"
+        ],
+        "methodSignals": [
+          "digital or computational humanities",
+          "AI / ML / LLM method"
+        ],
+        "humanitiesSignals": [
+          "archives or documentary evidence",
+          "heritage, memory, or collections"
+        ],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": true,
+        "classifier": "rules-v3"
+      }
+    },
+    {
       "id": "https://openalex.org/W7254281993",
       "title": "TJEN: A corpus of newspaper labour advertisements from Denmark-Norway, 1750-1850",
       "authors": [
@@ -608,7 +720,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14152",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14152",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14152/11594",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -43375,7 +43487,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14166",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14166",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14166/11608",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -52600,7 +52712,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14124",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14124",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14124/11575",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -52651,7 +52763,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14159",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14159",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14159/11601",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -52677,6 +52789,56 @@
         "methodSignals": [
           "digital or computational humanities",
           "AI / ML / LLM method",
+          "spatial or network method"
+        ],
+        "humanitiesSignals": [],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": false,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7254719749",
+      "title": "Trump, Catastrophe, and the Millennium: A Data-driven Study of Eschatological Discourses Surrounding Trump on 4chan's /pol/ Board",
+      "authors": [
+        "Lauritz Holm Petersen"
+      ],
+      "publicationDate": "2026-12-24",
+      "journal": "DHNB Publications",
+      "issn": "2704-1441",
+      "quartile": "Specialist",
+      "sjrYear": null,
+      "feed": "digital-humanities",
+      "doi": "10.5617/dhnbpub.14120",
+      "doiUrl": "https://doi.org/10.5617/dhnbpub.14120",
+      "articleUrl": "https://doi.org/10.5617/dhnbpub.14120",
+      "journalUrl": "https://journals.uio.no/dhnbpub",
+      "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14120",
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "diamond",
+      "volume": "8",
+      "issue": "3",
+      "abstract": "In this study, I examine the dynamics of eschatological discourses surrounding Donald J. Trump within the subcultural far-right milieu of 4chan’s “politically incorrect” (/pol/) board. While frequently framed as an eschatologically significant entity in line with biblical premillennialist traditions, Trump’s signature style of deal-making geopolitics and seemingly improvised populist rhetoric has also motivated secular catastrophic framings that position him as a catalyst for societal collapse and global catastrophe. Drawing on a dataset of over 230,000 eschatologically relevant posts spanning 2014 to 2023, the study employs a mixed-methods approach that combines TF-IDF-based co-occurrence network analysis, Hidden Markov Modeling, topic modeling, and qualitative close readings to investigate the content and longitudinal dynamics of dominant eschatological discourses surrounding Trump on the subcultural fringe. This data-driven analysis confirms the existence of two lexically distinct but interacting eschatological frames – biblical premillennialism and secular catastrophism – and it shows that Trump as a central eschatological figure oscillates between these two frames in response to key socio-political events, including the 2016 and 2020 elections, U.S. interventions in Syria, and the COVID-19 pandemic. In contrast to dominant discourses, these findings illuminate Trump’s ambivalent position as a political figure within the subcultural far right and illustrate how /pol/ acts as a generative space for the negotiation and adaptation of eschatological frames and oppositional identities in continuous dialogue with shifts in the broader socio-political milieu.",
+      "topics": [
+        "Populism, Right-Wing Movements",
+        "Social Media and Politics",
+        "Misinformation and Its Impacts"
+      ],
+      "metadataSources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 55,
+        "reason": "Excluded because no history / heritage evidence was found in the available title, abstract, or topics.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "NLP or text-as-data method",
+          "spatial or network method"
+        ],
+        "methodSignals": [
+          "NLP or text-as-data method",
           "spatial or network method"
         ],
         "humanitiesSignals": [],
@@ -52735,7 +52897,7 @@
       }
     },
     {
-      "id": "doi:10.1017/s0018246x25101131",
+      "id": "https://openalex.org/W7254187864",
       "title": "HIS volume 69 issue 5 Cover and Front matter",
       "authors": [],
       "publicationDate": "2026-12-23",
@@ -52748,14 +52910,15 @@
       "doiUrl": "https://doi.org/10.1017/s0018246x25101131",
       "articleUrl": "https://doi.org/10.1017/s0018246x25101131",
       "journalUrl": "https://www.cambridge.org/core/journals/historical-journal",
-      "openAccessUrl": null,
-      "openAccessPdfUrl": null,
-      "openAccessStatus": null,
+      "openAccessUrl": "https://doi.org/10.1017/s0018246x25101131",
+      "openAccessPdfUrl": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/06860273A5C225DFE9237A3DB434998C/S0018246X25101131a.pdf/div-class-title-his-volume-69-issue-5-cover-and-front-matter-div.pdf",
+      "openAccessStatus": "bronze",
       "volume": "69",
       "issue": "5",
       "abstract": null,
       "topics": [],
       "metadataSources": [
+        "OpenAlex",
         "Crossref"
       ],
       "relevance": {
@@ -52773,7 +52936,7 @@
       }
     },
     {
-      "id": "doi:10.1017/s0018246x25101143",
+      "id": "https://openalex.org/W7254192062",
       "title": "HIS volume 69 issue 5 Cover and Back matter",
       "authors": [],
       "publicationDate": "2026-12-23",
@@ -52786,14 +52949,15 @@
       "doiUrl": "https://doi.org/10.1017/s0018246x25101143",
       "articleUrl": "https://doi.org/10.1017/s0018246x25101143",
       "journalUrl": "https://www.cambridge.org/core/journals/historical-journal",
-      "openAccessUrl": null,
-      "openAccessPdfUrl": null,
-      "openAccessStatus": null,
+      "openAccessUrl": "https://doi.org/10.1017/s0018246x25101143",
+      "openAccessPdfUrl": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/BD2505A56057E8AEE4C9AE62D3FA7952/S0018246X25101143a.pdf/div-class-title-his-volume-69-issue-5-cover-and-back-matter-div.pdf",
+      "openAccessStatus": "bronze",
       "volume": "69",
       "issue": "5",
       "abstract": null,
       "topics": [],
       "metadataSources": [
+        "OpenAlex",
         "Crossref"
       ],
       "relevance": {

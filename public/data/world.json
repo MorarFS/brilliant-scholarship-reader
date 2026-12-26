@@ -1,89 +1,89 @@
 {
- "updated": "2026-12-25",
- "papersUpdated": "2026-12-25",
+ "updated": "2026-12-26",
+ "papersUpdated": "2026-12-26",
  "venues": [
   {
    "source": "ADHO",
    "region": "Worldwide",
    "url": "https://adho.org/feed/",
-   "success": "2026-12-25",
+   "success": "2026-12-26",
    "error": false
   },
   {
    "source": "European Association for Digital Humanities",
    "region": "Europe",
    "url": "https://eadh.org/rss.xml",
-   "success": "2026-12-25",
+   "success": "2026-12-26",
    "error": false
   },
   {
    "source": "EADH Topics",
    "region": "Europe",
    "url": "https://lists.digitalhumanities.org/archives/list/eadh-topics@lists.digitalhumanities.org/feed/",
-   "success": "2026-12-25",
+   "success": "2026-12-26",
    "error": false
   },
   {
    "source": "Association for Computers and the Humanities",
    "region": "North America",
    "url": "https://ach.org/rss.xml",
-   "success": "2026-12-25",
+   "success": "2026-12-26",
    "error": false
   },
   {
    "source": "Canadian Society for Digital Humanities",
    "region": "North America",
    "url": "https://csdh-schn.ca/feed/",
-   "success": "2026-12-25",
+   "success": "2026-12-26",
    "error": false
   },
   {
    "source": "DHNB",
    "region": "Europe",
    "url": "https://dhnb.eu/feed/",
-   "success": "2026-12-25",
+   "success": "2026-12-26",
    "error": false
   },
   {
    "source": "AIUCD",
    "region": "Europe",
    "url": "https://www.aiucd.it/feed/",
-   "success": "2026-12-25",
+   "success": "2026-12-26",
    "error": false
   },
   {
    "source": "DHd Blog",
    "region": "Europe",
    "url": "https://dhd-blog.org/blog/rss.xml",
-   "success": "2026-12-25",
+   "success": "2026-12-26",
    "error": false
   },
   {
    "source": "Japanese Association for Digital Humanities",
    "region": "Asia",
    "url": "https://www.jadh.org/rss.xml",
-   "success": "2026-12-25",
+   "success": "2026-12-26",
    "error": false
   },
   {
    "source": "Taiwanese Association for Digital Humanities",
    "region": "Asia",
    "url": "https://tadh.org.tw/feed/",
-   "success": "2026-12-25",
+   "success": "2026-12-26",
    "error": false
   },
   {
    "source": "DHASA",
    "region": "Africa",
    "url": "https://lists.digitalhumanities.org/archives/list/dhasa@lists.digitalhumanities.org/feed/",
-   "success": "2026-12-25",
+   "success": "2026-12-26",
    "error": false
   },
   {
    "source": "Australasian Association for Digital Humanities",
    "region": "Oceania",
    "url": "https://aa-dh.org/feed.xml",
-   "success": "2026-12-25",
+   "success": "2026-12-26",
    "error": false
   },
   {
@@ -91,48 +91,48 @@
    "region": "Latin America",
    "url": "https://humanidadesdigitales.net/feed/",
    "success": "2026-12-25",
-   "error": false
+   "error": true
   },
   {
    "source": "Programming Historian",
    "region": "Worldwide",
    "url": "https://programminghistorian.org/feed.xml",
-   "success": "2026-12-25",
+   "success": "2026-12-26",
    "error": false
   },
   {
    "source": "Zotero",
    "region": "Worldwide",
    "url": "https://www.zotero.org/blog/feed/",
-   "success": "2026-12-25",
+   "success": "2026-12-26",
    "error": false
   },
   {
    "source": "Digital Humanities Now",
    "region": "Worldwide",
    "url": "https://digitalhumanitiesnow.org/feed/",
-   "success": "2026-12-25",
+   "success": "2026-12-26",
    "error": false
   },
   {
    "source": "Digital Humanities Now",
    "region": "Worldwide",
    "url": "https://digitalhumanitiesnow.org/category/news/feed/",
-   "success": "2026-12-25",
+   "success": "2026-12-26",
    "error": false
   },
   {
    "source": "Digital Humanities Now",
    "region": "Worldwide",
    "url": "https://digitalhumanitiesnow.org/category/news/cfp/feed/",
-   "success": "2026-12-25",
+   "success": "2026-12-26",
    "error": false
   },
   {
    "source": "Digital Humanities Now",
    "region": "Worldwide",
    "url": "https://digitalhumanitiesnow.org/category/news/job/feed/",
-   "success": "2026-12-25",
+   "success": "2026-12-26",
    "error": false
   },
   {
@@ -141,7 +141,7 @@
    "parser": "chr",
    "url": "https://2027.computational-humanities-research.org/programme_full/",
    "start": "2027-01-05",
-   "success": "2026-12-25",
+   "success": "2026-12-26",
    "error": false
   },
   {
@@ -150,7 +150,7 @@
    "parser": "tei",
    "url": "https://zenodo.org/records/22656106",
    "record": 22656106,
-   "success": "2026-12-25",
+   "success": "2026-12-26",
    "error": false
   },
   {
@@ -158,7 +158,7 @@
    "region": "Worldwide",
    "parser": "acl",
    "url": "https://aclanthology.org/venues/latechclfl/",
-   "success": "2026-12-25",
+   "success": "2026-12-26",
    "error": false
   }
  ],
@@ -4402,17 +4402,6 @@
    "signals": [
     "AI / ML / LLM method"
    ]
-  },
-  {
-   "id": "26be6a26301e5de4a024",
-   "kind": "article",
-   "title": "Application of Multimodal AI in Classifying and Researching Zenta Dzividzinska’s Photo Archive",
-   "source": "DHNB Publications",
-   "date": "2026-12-24",
-   "authors": "Anda Baklāne, Valdis Saulespurēns, Alise Tifentale",
-   "core": true,
-   "url": "https://journals.uio.no/dhnbpub/article/view/14155",
-   "origin": "https://journals.uio.no/dhnbpub"
   },
   {
    "id": "27009251fa2c632d3e57",
@@ -13677,6 +13666,21 @@
    ]
   },
   {
+   "id": "8133bc8e927fafb89e08",
+   "kind": "article",
+   "title": "Re-animating Early Danish Periodical Journals (1740–1770) as Digital Text: Practices of Historical Transcription and Loss of Materiality",
+   "authors": "Maria Nørby Pedersen",
+   "date": "2026-12-24",
+   "source": "DHNB Publications",
+   "url": "https://doi.org/10.5617/dhnbpub.14148",
+   "paperId": "https://openalex.org/W7254607966",
+   "core": true,
+   "signals": [
+    "digital or computational humanities",
+    "digital knowledge infrastructure"
+   ]
+  },
+  {
    "id": "81a70c2107873a8bb123",
    "kind": "article",
    "title": "Multilingualism as Infrastructural Imperative: Language Diversity in Digital Knowledge Commons",
@@ -17819,17 +17823,6 @@
    "origin": "https://2027.computational-humanities-research.org/programme_full/"
   },
   {
-   "id": "a796f69870220453bf0a",
-   "kind": "article",
-   "title": "Trump, Catastrophe, and the Millennium A Data-driven Study of Eschatological Discourses Surrounding Trump on 4chan's /pol/ Board",
-   "source": "DHNB Publications",
-   "date": "2026-12-24",
-   "authors": "Lauritz H. Petersen",
-   "core": true,
-   "url": "https://journals.uio.no/dhnbpub/article/view/14120",
-   "origin": "https://journals.uio.no/dhnbpub"
-  },
-  {
    "id": "a7b7e50b784b1c287c53",
    "kind": "paper",
    "source": "ADHO Digital Humanities 2026",
@@ -18795,6 +18788,21 @@
    "paperId": "doi:10.5334/johd.521",
    "core": true,
    "signals": []
+  },
+  {
+   "id": "afe68bbe7fcd83a4d056",
+   "kind": "article",
+   "title": "Application of Multimodal AI in Classifying and Researching Zenta Dzividzinska’s Photo Archive",
+   "authors": "Anda Baklāne, Valdis Saulespurēns, Alise Tīfentāle",
+   "date": "2026-12-24",
+   "source": "DHNB Publications",
+   "url": "https://doi.org/10.5617/dhnbpub.14155",
+   "paperId": "https://openalex.org/W7254727858",
+   "core": true,
+   "signals": [
+    "digital or computational humanities",
+    "AI / ML / LLM method"
+   ]
   },
   {
    "id": "aff2db7efb99d931828a",
@@ -22024,17 +22032,6 @@
    ]
   },
   {
-   "id": "d2820435f4a9e6b1a26c",
-   "kind": "article",
-   "title": "Re-animating Early Danish Periodical Journals (1740–1770) as Digital Text Practices of Historical Transcription and Loss of Materiality",
-   "source": "DHNB Publications",
-   "date": "2026-12-24",
-   "authors": "Maria Nørby Pedersen",
-   "core": true,
-   "url": "https://journals.uio.no/dhnbpub/article/view/14148",
-   "origin": "https://journals.uio.no/dhnbpub"
-  },
-  {
    "id": "d28d69bc49f8b6ce1fb7",
    "kind": "article",
    "title": "The LACUNAE project: evaluating NLP models for the restoration of archaic Greek inscriptions",
@@ -23575,17 +23572,6 @@
    "note": "AIUCD invites early-career digital humanities researchers to apply for the Dino Buzzetti Prize."
   },
   {
-   "id": "df2c727cbcabaed9af0b",
-   "kind": "call",
-   "title": "Digital Humanities Research in Southern Africa",
-   "date": "2026-12-02",
-   "source": "DHASA",
-   "url": "https://lists.digitalhumanities.org/archives/list/dhasa@lists.digitalhumanities.org/message/26TSE4RHVWVKLQYM5ZSX7CHD2XY3L32I/",
-   "origin": "https://lists.digitalhumanities.org/archives/list/dhasa@lists.digitalhumanities.org/feed/",
-   "deadline": "2026-12-25",
-   "note": "International Research Perspectives invites articles on digitisation, cultural heritage and language technologies. Publication fees apply."
-  },
-  {
    "id": "df3368d727a74e1c3698",
    "kind": "job",
    "title": "Three-Year Postdoctoral Fellowship in AI and the Humanities at Linnaeus University",
@@ -24711,6 +24697,21 @@
    "core": true,
    "signals": [
     "NLP or text-as-data method"
+   ]
+  },
+  {
+   "id": "eab887162c384f1546b0",
+   "kind": "article",
+   "title": "Trump, Catastrophe, and the Millennium: A Data-driven Study of Eschatological Discourses Surrounding Trump on 4chan's /pol/ Board",
+   "authors": "Lauritz Holm Petersen",
+   "date": "2026-12-24",
+   "source": "DHNB Publications",
+   "url": "https://doi.org/10.5617/dhnbpub.14120",
+   "paperId": "https://openalex.org/W7254719749",
+   "core": true,
+   "signals": [
+    "NLP or text-as-data method",
+    "spatial or network method"
    ]
   },
   {
@@ -27344,7 +27345,7 @@
    "quartile": "Specialist",
    "year": null,
    "full": true,
-   "publisherChecked": "2026-12-25",
+   "publisherChecked": "2026-12-26",
    "publisherError": false
   },
   {
@@ -27357,7 +27358,7 @@
    "quartile": "Specialist",
    "year": null,
    "full": true,
-   "publisherChecked": "2026-12-25",
+   "publisherChecked": "2026-12-26",
    "publisherError": false
   },
   {
@@ -27381,7 +27382,7 @@
    "quartile": "Specialist",
    "year": null,
    "full": true,
-   "publisherChecked": "2026-12-25",
+   "publisherChecked": "2026-12-26",
    "publisherError": false
   },
   {
@@ -27394,7 +27395,7 @@
    "quartile": "Specialist",
    "year": null,
    "full": true,
-   "publisherChecked": "2026-12-25",
+   "publisherChecked": "2026-12-26",
    "publisherError": false
   }
  ]
