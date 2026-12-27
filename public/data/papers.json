@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-26T13:29:37+00:00",
+  "generatedAt": "2026-12-27T13:38:24+00:00",
   "windowStart": "2025-01-01",
-  "windowEnd": "2026-12-26",
+  "windowEnd": "2026-12-27",
   "journalCount": 26,
   "sjrYear": 2024,
   "sourceCounts": {
-    "OpenAlex": 639,
-    "Crossref": 725
+    "OpenAlex": 648,
+    "Crossref": 734
   },
   "feedCounts": {
-    "digital-humanities": 740,
+    "digital-humanities": 750,
     "ai-history": 11
   },
-  "emotionFeedCount": 161,
+  "emotionFeedCount": 164,
   "audit": {
-    "candidateCount": 4754,
-    "historyIncludedCount": 751,
-    "emotionIncludedCount": 161,
-    "unreviewedCount": 4003,
+    "candidateCount": 4769,
+    "historyIncludedCount": 761,
+    "emotionIncludedCount": 164,
+    "unreviewedCount": 4008,
     "definition": "Every available article record from each configured ISSN, retained when it does not pass the history rule so it can be inspected instead of silently discarded."
   },
   "journals": [
@@ -35,9 +35,9 @@
       "journalUrl": "https://academic.oup.com/dsh",
       "qualificationNote": "2024 SJR best quartile Q1; specialist digital-humanities venue",
       "inclusionBasis": "sjr-q1",
-      "resultCount": 151,
+      "resultCount": 152,
       "emotionResultCount": 58,
-      "candidateCount": 327,
+      "candidateCount": 328,
       "unreviewedCount": 176,
       "knownIssueCount": 10
     },
@@ -189,10 +189,10 @@
       "journalUrl": "https://www.sciencedirect.com/journal/journal-of-cultural-heritage",
       "qualificationNote": "2024 SJR best quartile Q1; adjacent heritage venue filtered for computational and historical evidence",
       "inclusionBasis": "sjr-q1",
-      "resultCount": 71,
+      "resultCount": 72,
       "emotionResultCount": 16,
-      "candidateCount": 498,
-      "unreviewedCount": 427,
+      "candidateCount": 501,
+      "unreviewedCount": 429,
       "knownIssueCount": 13
     },
     {
@@ -369,8 +369,8 @@
       "inclusionBasis": "sjr-q1",
       "resultCount": 0,
       "emotionResultCount": 0,
-      "candidateCount": 187,
-      "unreviewedCount": 187,
+      "candidateCount": 188,
+      "unreviewedCount": 188,
       "knownIssueCount": 8
     },
     {
@@ -521,14 +521,117 @@
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "qualificationNote": "Peer-reviewed proceedings and special issues from the Nordic and Baltic region",
       "inclusionBasis": "specialist",
-      "resultCount": 36,
-      "emotionResultCount": 4,
-      "candidateCount": 84,
-      "unreviewedCount": 48,
+      "resultCount": 44,
+      "emotionResultCount": 7,
+      "candidateCount": 94,
+      "unreviewedCount": 50,
       "knownIssueCount": 7
     }
   ],
   "papers": [
+    {
+      "id": "https://openalex.org/W7254792117",
+      "title": "High-detail 3D reconstruction and multi-band imaging integration for mural painting inspection: The case of San Miguel Arcángel Chapel in San Juan del Hospital",
+      "authors": [
+        "Anna Forte",
+        "Max Rahrig",
+        "Elena Salvador-García",
+        "José Luis Lerma"
+      ],
+      "publicationDate": "2026-12-26",
+      "journal": "Journal of Cultural Heritage",
+      "issn": "1296-2074",
+      "quartile": "Q1",
+      "sjrYear": 2024,
+      "feed": "digital-humanities",
+      "doi": "10.1016/j.culher.2026.12.017",
+      "doiUrl": "https://doi.org/10.1016/j.culher.2026.12.017",
+      "articleUrl": "https://doi.org/10.1016/j.culher.2026.12.017",
+      "journalUrl": "https://www.sciencedirect.com/journal/journal-of-cultural-heritage",
+      "openAccessUrl": "https://doi.org/10.1016/j.culher.2026.12.017",
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "hybrid",
+      "volume": "83",
+      "issue": null,
+      "abstract": "High-detail 3D reconstruction has proven to be an effective method for documenting cultural heritage artefacts and analysing their surface morphology. This technique enables the digitisation of fine geometrical details, providing valuable data for assessing structural conditions and the state of conservation of artefacts. Similarly, multi-band imaging is convenient technique that allows heritage scientists and conservators to gather information about the materials constituting artefacts and the degradation processes affecting them. This paper explores the integration of these two approaches, high-detail 3D reconstruction and multi-band (UV, VIS and NIR) imaging on a restored 13th century mural painting in the church of San Juan del Hospital in Valencia, Spain. Demonstrating its utility in obtaining both detailed geometric data and materials-related information. This integrated approach aims to enhance the analysis and documentation of heritage objects, contributing to improved conservation practices.",
+      "topics": [
+        "3D Surveying and Cultural Heritage",
+        "Cultural Heritage Materials Analysis",
+        "Image Processing and 3D Reconstruction"
+      ],
+      "metadataSources": [
+        "OpenAlex"
+      ],
+      "relevance": {
+        "score": 80,
+        "reason": "Matched computational evidence (visual or spatial computing method, digital knowledge infrastructure) and humanities evidence (heritage, memory, or collections) in the Digital & Computational Humanities feed.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "visual or spatial computing method",
+          "digital knowledge infrastructure",
+          "heritage, memory, or collections"
+        ],
+        "methodSignals": [
+          "visual or spatial computing method",
+          "digital knowledge infrastructure"
+        ],
+        "humanitiesSignals": [
+          "heritage, memory, or collections"
+        ],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": true,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "doi:10.1093/llc/fqag158",
+      "title": "From exhibition to experience: museum exhibition space design in the digital technology era",
+      "authors": [
+        "Wangming Hu",
+        "Meiling Lin",
+        "Gulong Wang"
+      ],
+      "publicationDate": "2026-12-26",
+      "journal": "Digital Scholarship in the Humanities",
+      "issn": "2055-7671",
+      "quartile": "Q1",
+      "sjrYear": 2024,
+      "feed": "digital-humanities",
+      "doi": "10.1093/llc/fqag158",
+      "doiUrl": "https://doi.org/10.1093/llc/fqag158",
+      "articleUrl": "https://doi.org/10.1093/llc/fqag158",
+      "journalUrl": "https://academic.oup.com/dsh",
+      "openAccessUrl": null,
+      "openAccessPdfUrl": null,
+      "openAccessStatus": null,
+      "volume": null,
+      "issue": null,
+      "abstract": "Abstract This study investigates how new media technologies [virtual reality, augmented reality (AR), holographic projection, and multimedia interaction] collectively reconfigure museum exhibition spaces from an “exhibition logic” to an “experience logic,” and identifies the measurable effects on visitor experience alongside practical implementation challenges. A comparative case study of three museums—the Palace Museum and the Emperor Qinshihuang’s Mausoleum Site Museum (China), and the National Museum of Korea—complemented by empirical visitor research at the Palace Museum’s Duān Mén Digital Exhibition Hall using satisfaction surveys, NASA-TLX cognitive load assessment, AR dwell-time tracking, qualitative observations, and cost–benefit analysis. The “exhibition-to-experience” shift follows three context-contingent modes: narrative enrichment (additive), access mediation (substitutive), and environmental immersion (generative). High visitor satisfaction coexists with limited evidence of the deeper structural transformation predicted by new museology and post-museum theory. The economic benefit–cost ratio (0.74:1) falls below breakeven, while the comprehensive ratio (1.43:1) achieves viability only through social and cultural value. The article develops a context-contingent framework specifying how the shift follows different trajectories depending on museum type and technology configuration, and introduces the concept of “curated choice” to characterize the bounded visitor agency produced by digital interfaces. By demonstrating that digital intervention is never culturally neutral and that its benefits are institutionally contingent, the study shifts the research agenda from asking whether digital technologies benefit museums to specifying under what conditions they do so, and at what cost—offering a framework applicable to digital heritage evaluation beyond the East Asian context.",
+      "topics": [],
+      "metadataSources": [
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 62,
+        "reason": "Matched computational evidence (visual or spatial computing method) and humanities evidence (heritage, memory, or collections) in the Digital & Computational Humanities feed.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "visual or spatial computing method",
+          "heritage, memory, or collections"
+        ],
+        "methodSignals": [
+          "visual or spatial computing method"
+        ],
+        "humanitiesSignals": [
+          "heritage, memory, or collections"
+        ],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": true,
+        "classifier": "rules-v3"
+      }
+    },
     {
       "id": "https://openalex.org/W7254300926",
       "title": "Measuring Silence in the Digitised Archive: Automated Transcription and Early Modern Maritime Disability",
@@ -608,7 +711,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14148",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14148",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14148/11589",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -665,7 +768,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14155",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14155",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14155/11597",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -692,6 +795,182 @@
         "methodSignals": [
           "digital or computational humanities",
           "AI / ML / LLM method"
+        ],
+        "humanitiesSignals": [
+          "archives or documentary evidence",
+          "heritage, memory, or collections"
+        ],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": true,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7254772370",
+      "title": "Cultural memory, close reading and automation. Experiments with literary summarization through LLMs",
+      "authors": [
+        "Alexander Conroy",
+        "Kirstine Nielsen Degn",
+        "Matthew J. Wilkens",
+        "Daniel Hershcovich",
+        "Ali Mohammed Ali Al-Laith",
+        "Jens Bjerring-Hansen"
+      ],
+      "publicationDate": "2026-12-24",
+      "journal": "DHNB Publications",
+      "issn": "2704-1441",
+      "quartile": "Specialist",
+      "sjrYear": null,
+      "feed": "digital-humanities",
+      "doi": "10.5617/dhnbpub.14126",
+      "doiUrl": "https://doi.org/10.5617/dhnbpub.14126",
+      "articleUrl": "https://doi.org/10.5617/dhnbpub.14126",
+      "journalUrl": "https://journals.uio.no/dhnbpub",
+      "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14126",
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "diamond",
+      "volume": "8",
+      "issue": "3",
+      "abstract": "Summarization has long served as a foundational practice in literary studies, and with the advent of generative AI and large language models (LLMs) it can now be automated to support the exploration of vast, previously inaccessible literary archives. This article addresses literary summarization as both a theoretical object and a computational task. Drawing on literary theory, we argue that summarization operates in the space between facts and interpretation, demanding literary competence, and that evaluation should reflect the plurality of valid summaries rather than presuppose a single ground truth. Our methodological pipeline covers four summarization strategies, leveraging LLMs to produce summaries of ten canonical and forgotten Danish and Norwegian novels from the nineteenth century. The resulting summaries are evaluated across nine categories, combining general summarization criteria with literary-specific dimensions. Our results show that no single strategy suits every model and that the optimal strategy is model-dependent. More significantly, we find a canonical bias across all models as they demonstrably know the canonical works, while the forgotten literature remains largely outside their cultural memory. We hypothesize that this bias stems less from the novels themselves being in the training data than from the rich body of secondary literature accompanying the canon. Despite this bias, the models are capable of producing genuinely useful literary-historical summaries of forgotten works. This is a promising first step toward expanding the cultural memory of computational models, also to the benefit of humanistic scholarship.",
+      "topics": [
+        "Digital Humanities and Scholarship",
+        "Computational and Text Analysis Methods",
+        "Topic Modeling"
+      ],
+      "metadataSources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 95,
+        "reason": "Matched computational evidence (digital or computational humanities, AI / ML / LLM method) and humanities evidence (archives or documentary evidence, heritage, memory, or collections) in the Digital & Computational Humanities feed.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "digital or computational humanities",
+          "AI / ML / LLM method",
+          "NLP or text-as-data method",
+          "archives or documentary evidence",
+          "heritage, memory, or collections"
+        ],
+        "methodSignals": [
+          "digital or computational humanities",
+          "AI / ML / LLM method",
+          "NLP or text-as-data method"
+        ],
+        "humanitiesSignals": [
+          "archives or documentary evidence",
+          "heritage, memory, or collections"
+        ],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": true,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7254793705",
+      "title": "A Goldmine Unknown: Mapping and Visualizing the Saga Archive through Digital Methods",
+      "authors": [
+        "Julia Beck",
+        "Åsa Warnqvist"
+      ],
+      "publicationDate": "2026-12-24",
+      "journal": "DHNB Publications",
+      "issn": "2704-1441",
+      "quartile": "Specialist",
+      "sjrYear": null,
+      "feed": "digital-humanities",
+      "doi": "10.5617/dhnbpub.14132",
+      "doiUrl": "https://doi.org/10.5617/dhnbpub.14132",
+      "articleUrl": "https://doi.org/10.5617/dhnbpub.14132",
+      "journalUrl": "https://journals.uio.no/dhnbpub",
+      "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14132",
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "diamond",
+      "volume": "8",
+      "issue": "3",
+      "abstract": "This paper examines the ongoing digitization of the Saga Archive, the extensive archival collection of Svensk läraretidnings förlag, one of the most influential publishers of children’s literature in Sweden during the beginning of the twentieth century. The project aims to make the archive digitally accessible through a searchable online platform that connects publications, manuscripts, illustrations, correspondence, and other archival materials. Particular attention is given to the challenges of modeling complex relationships between editions, texts, actors, and archival documents while preserving historical and contextual information. The paper discusses how linked open data principles and the Omeka-S platform were used to create a sustainable and interoperable digital infrastructure. It also addresses the “digital availability paradox,” emphasizing the importance of contextualization in digital archives. By combining metadata enrichment, networked relationships, and digitized source material, the project enables new forms of research in children’s literature, publishing history, canon formation, and cultural mediation. The digital Saga Archive demonstrates how digital humanities methodologies can transform access to and interpretation of archival collections.",
+      "topics": [
+        "Digital Humanities and Scholarship",
+        "Digital and Traditional Archives Management",
+        "Library Services and Librarianship"
+      ],
+      "metadataSources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 95,
+        "reason": "Matched computational evidence (digital or computational humanities, digital knowledge infrastructure) and humanities evidence (historical research or sources, archives or documentary evidence) in the Digital & Computational Humanities feed.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "digital or computational humanities",
+          "digital knowledge infrastructure",
+          "historical research or sources",
+          "archives or documentary evidence",
+          "heritage, memory, or collections"
+        ],
+        "methodSignals": [
+          "digital or computational humanities",
+          "digital knowledge infrastructure"
+        ],
+        "humanitiesSignals": [
+          "historical research or sources",
+          "archives or documentary evidence",
+          "heritage, memory, or collections"
+        ],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": true,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7254803136",
+      "title": "From Archive to “Scripture”: Archival Scripturalisation in the Reception of N.F.S. Grundtvig",
+      "authors": [
+        "Jon Tafdrup",
+        "Katrine Frøkjær Baunvig"
+      ],
+      "publicationDate": "2026-12-24",
+      "journal": "DHNB Publications",
+      "issn": "2704-1441",
+      "quartile": "Specialist",
+      "sjrYear": null,
+      "feed": "digital-humanities",
+      "doi": "10.5617/dhnbpub.14131",
+      "doiUrl": "https://doi.org/10.5617/dhnbpub.14131",
+      "articleUrl": "https://doi.org/10.5617/dhnbpub.14131",
+      "journalUrl": "https://journals.uio.no/dhnbpub",
+      "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14131",
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "diamond",
+      "volume": "8",
+      "issue": "3",
+      "abstract": "This article explores how the writings of N.F.S. Grundtvig (1783-1872) gradually came to function as enduring cultural reference structures across scholarly and institutional contexts. Drawing on the digitised corpora of Grundtvig-Studier and Højskolebladet, the article introduces the concept of archival scripturalisation to describe how literary authority is reproduced through archival organisation, interpretation, institutional continuity, and repeated cultural use across time. The study combines collocation analysis, periodised FastText embeddings, and topic modelling to trace long-term semantic and thematic developments in the reception of Grundtvig. The analyses reveal two distinct but interconnected modes of cultural reproduction: one grounded in scholarly interpretation and philological infrastructure, the other in institutional repetition and movement-oriented discourse. By combining computational methods with archival and reception-theoretical perspectives, the article demonstrates how digital humanities approaches can contribute to the study of cultural memory, literary authority, and the long-term reproduction of textual traditions.",
+      "topics": [
+        "Digital Humanities and Scholarship",
+        "Classical Studies and Philology",
+        "Libraries, Manuscripts, and Books"
+      ],
+      "metadataSources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 95,
+        "reason": "Matched computational evidence (digital or computational humanities, NLP or text-as-data method) and humanities evidence (archives or documentary evidence, heritage, memory, or collections) in the Digital & Computational Humanities feed.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "digital or computational humanities",
+          "NLP or text-as-data method",
+          "archives or documentary evidence",
+          "heritage, memory, or collections"
+        ],
+        "methodSignals": [
+          "digital or computational humanities",
+          "NLP or text-as-data method"
         ],
         "humanitiesSignals": [
           "archives or documentary evidence",
@@ -749,6 +1028,287 @@
         "humanitiesSignals": [
           "historical research or sources",
           "historical period or archaeology"
+        ],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": true,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7254781599",
+      "title": "Tracing Sentiment in the Political Discourse on Homosexuality in the German Reichstag, 1895–1914",
+      "authors": [
+        "Anna Maria Ramm"
+      ],
+      "publicationDate": "2026-12-24",
+      "journal": "DHNB Publications",
+      "issn": "2704-1441",
+      "quartile": "Specialist",
+      "sjrYear": null,
+      "feed": "digital-humanities",
+      "doi": "10.5617/dhnbpub.14157",
+      "doiUrl": "https://doi.org/10.5617/dhnbpub.14157",
+      "articleUrl": "https://doi.org/10.5617/dhnbpub.14157",
+      "journalUrl": "https://journals.uio.no/dhnbpub",
+      "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14157",
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "diamond",
+      "volume": "8",
+      "issue": "3",
+      "abstract": "This study examines the emotional tone of political discourse on male homosexuality in the parliamentary debates of the German Reichstag between 1895 and 1914. Drawing on a corpus of 118 speeches identified through a historically informed keyword strategy, the analysis combines lexicon-based sentiment analysis with qualitative close reading. Particular attention is given to the impact of the Eulenburg Affair (1906–1909), which historiography often interprets as a turning point toward intensified negative and moralized discourse on homosexuality. The results indicate distinct emotional patterns in the Reichstag’s discourse. References to homosexuality increase during the Eulenburg Affair, yet the tone of the debates does not become more negative. The analysis thus challenges the assumption that the Affair fundamentally intensified negative discourse. Rather, differences in sentiment follow political alignments more than the topic itself, suggesting that emotional language operated as a rhetorical resource within parliamentary debate. Methodologically, the study demonstrates the effectiveness of curated keyword retrieval for identifying marginal and linguistically unstable discourses in large historical corpora. At the same time, it highlights the limitations of lexicon-based sentiment analysis, particularly its sensitivity to citations, irony and contextual inversions. By integrating quantitative and qualitative approaches, the article underscores the importance of tool criticism in digital humanities research. Overall, the results shift the explanatory focus from singular historical events to structural patterns of political communication and the ideological framing of emotions in Wilhelmine Germany.",
+      "topics": [
+        "Digital Humanities and Scholarship",
+        "Sentiment Analysis and Opinion Mining",
+        "History of Emotions Research"
+      ],
+      "metadataSources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 93,
+        "reason": "Matched computational evidence (digital or computational humanities) and humanities evidence (historical research or sources, historical language evidence) in the Digital & Computational Humanities feed.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "digital or computational humanities",
+          "historical research or sources",
+          "historical language evidence",
+          "emotion, affect, sentiment, or feeling",
+          "computational emotion or sentiment analysis"
+        ],
+        "methodSignals": [
+          "digital or computational humanities"
+        ],
+        "humanitiesSignals": [
+          "historical research or sources",
+          "historical language evidence"
+        ],
+        "emotionSignals": [
+          "emotion, affect, sentiment, or feeling",
+          "computational emotion or sentiment analysis"
+        ],
+        "emotionQualifies": true,
+        "qualifies": true,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7254790262",
+      "title": "Unlocking Russian Folklore: FAIR Infrastructure for Computational Access to Russian-Language Folktales in the Estonian Folklore Archives",
+      "authors": [
+        "Evgeniia Vdovichenko"
+      ],
+      "publicationDate": "2026-12-24",
+      "journal": "DHNB Publications",
+      "issn": "2704-1441",
+      "quartile": "Specialist",
+      "sjrYear": null,
+      "feed": "digital-humanities",
+      "doi": "10.5617/dhnbpub.14136",
+      "doiUrl": "https://doi.org/10.5617/dhnbpub.14136",
+      "articleUrl": "https://doi.org/10.5617/dhnbpub.14136",
+      "journalUrl": "https://journals.uio.no/dhnbpub",
+      "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14136",
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "diamond",
+      "volume": "8",
+      "issue": "3",
+      "abstract": "This paper presents MagicTagger, a workflow guided by the principles of findability, accessibility, interoperability and reusability (FAIR) for Russian-language magic tales from the Estonian Folklore Archives. The project transforms a fragmented archival corpus of 117 candidate tales into a curated dataset of 97 tales with Aarne–Thompson–Uther (ATU) type attributions, represents it as a queryable Resource Description Framework (RDF) knowledge graph, and links tale records to ATU type concepts, archival hierarchy, agents and provenance. It also integrates a machine-learning classifier that suggests Top-3 ATU types for Russian folktale texts while keeping results reviewable and exportable; given the small training set, its evaluation is reported as preliminary. The contribution is a reproducible model for computational folkloristics under real archival constraints: handwritten sources, uneven metadata, limited training data and access restrictions.",
+      "topics": [
+        "Digital Humanities and Scholarship",
+        "Folklore, Mythology, and Literature Studies",
+        "Research Data Management Practices"
+      ],
+      "metadataSources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 80,
+        "reason": "Matched computational evidence (digital or computational humanities, digital knowledge infrastructure) and humanities evidence (archives or documentary evidence) in the Digital & Computational Humanities feed.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "digital or computational humanities",
+          "digital knowledge infrastructure",
+          "archives or documentary evidence"
+        ],
+        "methodSignals": [
+          "digital or computational humanities",
+          "digital knowledge infrastructure"
+        ],
+        "humanitiesSignals": [
+          "archives or documentary evidence"
+        ],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": true,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7254799548",
+      "title": "From Low-Code to Open Code: Reflecting on a Developing Workflow for Analysis of Far-Right Discourse",
+      "authors": [
+        "Daniel Ocic Ihrmark",
+        "Hanna Carlsson",
+        "Fredrik Hanell"
+      ],
+      "publicationDate": "2026-12-24",
+      "journal": "DHNB Publications",
+      "issn": "2704-1441",
+      "quartile": "Specialist",
+      "sjrYear": null,
+      "feed": "digital-humanities",
+      "doi": "10.5617/dhnbpub.14156",
+      "doiUrl": "https://doi.org/10.5617/dhnbpub.14156",
+      "articleUrl": "https://doi.org/10.5617/dhnbpub.14156",
+      "journalUrl": "https://journals.uio.no/dhnbpub",
+      "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14156",
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "diamond",
+      "volume": "8",
+      "issue": "3",
+      "abstract": "Drawing on the Cultural Institutions and the Culture War (CICuW) project, which investigates far-right discourse surrounding Swedish libraries and museums across digital platforms, this paper examines the methodological and pedagogical implications of transitioning from low-code to script-based computational text analysis. Building on an earlier KNIME pilot, the project has developed an open Python workflow integrating BERTopic for topic modelling, multilingual BERT for sentiment analysis, and zero-shot classification using KBLab Megatron BERT, with analytical outputs made accessible through an interactive Streamlit application. Using this transition as a case study, the paper examines how different computational environments shape analytical flexibility, methodological transparency, and opportunities for engaging with programming in Digital Humanities research and education. Particular attention is given to the methodological decisions involved in transforming heterogeneous online material into analysable data, configuring computational models, and presenting analytical outputs through visual interfaces. We argue that while script-based workflows make certain analytical procedures more accessible to inspection and modification, they also retain layers of abstraction through libraries, pretrained models, and user-facing interfaces. Drawing on discussions of computational thinking and disciplinary literacy, the paper positions low-code and script-based approaches as complementary modes of engagement that may support the development of critically informed disciplinary literacy.",
+      "topics": [
+        "Digital Humanities and Scholarship",
+        "Computational and Text Analysis Methods",
+        "Sentiment Analysis and Opinion Mining"
+      ],
+      "metadataSources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 80,
+        "reason": "Matched computational evidence (digital or computational humanities, NLP or text-as-data method) and humanities evidence (heritage, memory, or collections) in the Digital & Computational Humanities feed.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "digital or computational humanities",
+          "NLP or text-as-data method",
+          "heritage, memory, or collections",
+          "emotion, affect, sentiment, or feeling",
+          "computational emotion or sentiment analysis"
+        ],
+        "methodSignals": [
+          "digital or computational humanities",
+          "NLP or text-as-data method"
+        ],
+        "humanitiesSignals": [
+          "heritage, memory, or collections"
+        ],
+        "emotionSignals": [
+          "emotion, affect, sentiment, or feeling",
+          "computational emotion or sentiment analysis"
+        ],
+        "emotionQualifies": true,
+        "qualifies": true,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7254783128",
+      "title": "Preaching During Change: A Quantitative Close Reading of Danish Sermons' Discursive Adaptability During COVID-19 Lockdowns",
+      "authors": [
+        "Emil Walther Bønding",
+        "Anne Agersnap",
+        "Michael Mørch Thunbo"
+      ],
+      "publicationDate": "2026-12-24",
+      "journal": "DHNB Publications",
+      "issn": "2704-1441",
+      "quartile": "Specialist",
+      "sjrYear": null,
+      "feed": "digital-humanities",
+      "doi": "10.5617/dhnbpub.14161",
+      "doiUrl": "https://doi.org/10.5617/dhnbpub.14161",
+      "articleUrl": "https://doi.org/10.5617/dhnbpub.14161",
+      "journalUrl": "https://journals.uio.no/dhnbpub",
+      "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14161",
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "diamond",
+      "volume": "8",
+      "issue": "3",
+      "abstract": "Sermon manuscripts serve as important documentation of an ongoing religious practice. In Denmark, sermons form a central part of the Sunday service where pastors interpret prescribed biblical texts while addressing the current concerns of their congregations. During times of crisis, sermons reveal how pastors negotiate their dual roles as theological authorities and interpreters of social experience. This study examines sermons delivered in Denmark during the COVID-19 pandemic (2020–2021). The analysis explores how thematic focus shifts in immediate response between lockdowns and reopenings using a Quantitative Close Reading (QCR) approach to annotate a corpus of 103 sermons. The method creates a structured dataset for quantitative analyses preserving the interpretive nuance of close reading. We examine sermons’ discursive adaptability in pastors’ collective response to the crisis. The analysis shows significant levels of adaptability. During lockdowns, attention towards the crisis and the consequences it has on human life increases. However, as society reopens, the pandemic disappears as a central talking point. Discourses of pastoral care, like hope, love, and God’s protection, also gain prominence during lockdowns, showing a high correlation to themes of concrete life. Finally, both theological and cosmological topics remain firmly rooted in the sermon’s semantic landscape, while abstract, existential language about human life recedes. This shows the sermons’ highly adaptable nature as context-sensitive speech in which pastors increase production of meaning through consoling and concrete language, which we interpret as a cybernetic response to the crisis. This adaptation takes place without compromising a firm rootedness in the values and collective narratives of the Church.",
+      "topics": [
+        "Contemporary Christian Leadership and Education",
+        "Media, Religion, Digital Communication",
+        "Digital Humanities and Scholarship"
+      ],
+      "metadataSources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 78,
+        "reason": "Matched computational evidence (digital or computational humanities) and humanities evidence (archives or documentary evidence) in the Digital & Computational Humanities feed.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "digital or computational humanities",
+          "archives or documentary evidence",
+          "named emotion or affective state"
+        ],
+        "methodSignals": [
+          "digital or computational humanities"
+        ],
+        "humanitiesSignals": [
+          "archives or documentary evidence"
+        ],
+        "emotionSignals": [
+          "named emotion or affective state"
+        ],
+        "emotionQualifies": true,
+        "qualifies": true,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7254783924",
+      "title": "Graph-Based Technologies for Digital Scholarly Editing",
+      "authors": [
+        "Sebastian Enns",
+        "Maximilian Michel",
+        "Vincent Neeb",
+        "Andreas Kuczera"
+      ],
+      "publicationDate": "2026-12-24",
+      "journal": "DHNB Publications",
+      "issn": "2704-1441",
+      "quartile": "Specialist",
+      "sjrYear": null,
+      "feed": "digital-humanities",
+      "doi": "10.5617/dhnbpub.14134",
+      "doiUrl": "https://doi.org/10.5617/dhnbpub.14134",
+      "articleUrl": "https://doi.org/10.5617/dhnbpub.14134",
+      "journalUrl": "https://journals.uio.no/dhnbpub",
+      "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14134",
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "diamond",
+      "volume": "8",
+      "issue": "3",
+      "abstract": "Digital scholarly editions have become editorial data environments in which texts, images, annotations, entities, and collections must remain connected across editorial tasks. Graph-oriented models can represent these connections, but they do not by themselves provide usable interfaces for editorial work. This paper examines how the Reusable Abstraction Model for Editorial Needs (RAMEN) is operationalised in the open-source RAMEN Suite through two interfaces: Miso for editing and annotating content, and Tori for managing entities and their connections. Across four workshops with 58 participants, 53 completed a structured editing task. Questionnaire responses from 52 participants rated text editing, annotation, and entity creation positively, but property editing and typed entity relations less favourably.",
+      "topics": [
+        "Digital Humanities and Scholarship",
+        "Publishing and Scholarly Communication",
+        "Library Science and Information Systems"
+      ],
+      "metadataSources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 78,
+        "reason": "Matched computational evidence (digital or computational humanities) and humanities evidence (heritage, memory, or collections) in the Digital & Computational Humanities feed.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "digital or computational humanities",
+          "heritage, memory, or collections"
+        ],
+        "methodSignals": [
+          "digital or computational humanities"
+        ],
+        "humanitiesSignals": [
+          "heritage, memory, or collections"
         ],
         "emotionSignals": [],
         "emotionQualifies": false,
@@ -43533,6 +44093,180 @@
       }
     },
     {
+      "id": "https://openalex.org/W7254781599",
+      "title": "Tracing Sentiment in the Political Discourse on Homosexuality in the German Reichstag, 1895–1914",
+      "authors": [
+        "Anna Maria Ramm"
+      ],
+      "publicationDate": "2026-12-24",
+      "journal": "DHNB Publications",
+      "issn": "2704-1441",
+      "quartile": "Specialist",
+      "sjrYear": null,
+      "feed": "digital-humanities",
+      "doi": "10.5617/dhnbpub.14157",
+      "doiUrl": "https://doi.org/10.5617/dhnbpub.14157",
+      "articleUrl": "https://doi.org/10.5617/dhnbpub.14157",
+      "journalUrl": "https://journals.uio.no/dhnbpub",
+      "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14157",
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "diamond",
+      "volume": "8",
+      "issue": "3",
+      "abstract": "This study examines the emotional tone of political discourse on male homosexuality in the parliamentary debates of the German Reichstag between 1895 and 1914. Drawing on a corpus of 118 speeches identified through a historically informed keyword strategy, the analysis combines lexicon-based sentiment analysis with qualitative close reading. Particular attention is given to the impact of the Eulenburg Affair (1906–1909), which historiography often interprets as a turning point toward intensified negative and moralized discourse on homosexuality. The results indicate distinct emotional patterns in the Reichstag’s discourse. References to homosexuality increase during the Eulenburg Affair, yet the tone of the debates does not become more negative. The analysis thus challenges the assumption that the Affair fundamentally intensified negative discourse. Rather, differences in sentiment follow political alignments more than the topic itself, suggesting that emotional language operated as a rhetorical resource within parliamentary debate. Methodologically, the study demonstrates the effectiveness of curated keyword retrieval for identifying marginal and linguistically unstable discourses in large historical corpora. At the same time, it highlights the limitations of lexicon-based sentiment analysis, particularly its sensitivity to citations, irony and contextual inversions. By integrating quantitative and qualitative approaches, the article underscores the importance of tool criticism in digital humanities research. Overall, the results shift the explanatory focus from singular historical events to structural patterns of political communication and the ideological framing of emotions in Wilhelmine Germany.",
+      "topics": [
+        "Digital Humanities and Scholarship",
+        "Sentiment Analysis and Opinion Mining",
+        "History of Emotions Research"
+      ],
+      "metadataSources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 93,
+        "reason": "Matched computational evidence (digital or computational humanities) and humanities evidence (historical research or sources, historical language evidence) in the Digital & Computational Humanities feed.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "digital or computational humanities",
+          "historical research or sources",
+          "historical language evidence",
+          "emotion, affect, sentiment, or feeling",
+          "computational emotion or sentiment analysis"
+        ],
+        "methodSignals": [
+          "digital or computational humanities"
+        ],
+        "humanitiesSignals": [
+          "historical research or sources",
+          "historical language evidence"
+        ],
+        "emotionSignals": [
+          "emotion, affect, sentiment, or feeling",
+          "computational emotion or sentiment analysis"
+        ],
+        "emotionQualifies": true,
+        "qualifies": true,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7254799548",
+      "title": "From Low-Code to Open Code: Reflecting on a Developing Workflow for Analysis of Far-Right Discourse",
+      "authors": [
+        "Daniel Ocic Ihrmark",
+        "Hanna Carlsson",
+        "Fredrik Hanell"
+      ],
+      "publicationDate": "2026-12-24",
+      "journal": "DHNB Publications",
+      "issn": "2704-1441",
+      "quartile": "Specialist",
+      "sjrYear": null,
+      "feed": "digital-humanities",
+      "doi": "10.5617/dhnbpub.14156",
+      "doiUrl": "https://doi.org/10.5617/dhnbpub.14156",
+      "articleUrl": "https://doi.org/10.5617/dhnbpub.14156",
+      "journalUrl": "https://journals.uio.no/dhnbpub",
+      "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14156",
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "diamond",
+      "volume": "8",
+      "issue": "3",
+      "abstract": "Drawing on the Cultural Institutions and the Culture War (CICuW) project, which investigates far-right discourse surrounding Swedish libraries and museums across digital platforms, this paper examines the methodological and pedagogical implications of transitioning from low-code to script-based computational text analysis. Building on an earlier KNIME pilot, the project has developed an open Python workflow integrating BERTopic for topic modelling, multilingual BERT for sentiment analysis, and zero-shot classification using KBLab Megatron BERT, with analytical outputs made accessible through an interactive Streamlit application. Using this transition as a case study, the paper examines how different computational environments shape analytical flexibility, methodological transparency, and opportunities for engaging with programming in Digital Humanities research and education. Particular attention is given to the methodological decisions involved in transforming heterogeneous online material into analysable data, configuring computational models, and presenting analytical outputs through visual interfaces. We argue that while script-based workflows make certain analytical procedures more accessible to inspection and modification, they also retain layers of abstraction through libraries, pretrained models, and user-facing interfaces. Drawing on discussions of computational thinking and disciplinary literacy, the paper positions low-code and script-based approaches as complementary modes of engagement that may support the development of critically informed disciplinary literacy.",
+      "topics": [
+        "Digital Humanities and Scholarship",
+        "Computational and Text Analysis Methods",
+        "Sentiment Analysis and Opinion Mining"
+      ],
+      "metadataSources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 80,
+        "reason": "Matched computational evidence (digital or computational humanities, NLP or text-as-data method) and humanities evidence (heritage, memory, or collections) in the Digital & Computational Humanities feed.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "digital or computational humanities",
+          "NLP or text-as-data method",
+          "heritage, memory, or collections",
+          "emotion, affect, sentiment, or feeling",
+          "computational emotion or sentiment analysis"
+        ],
+        "methodSignals": [
+          "digital or computational humanities",
+          "NLP or text-as-data method"
+        ],
+        "humanitiesSignals": [
+          "heritage, memory, or collections"
+        ],
+        "emotionSignals": [
+          "emotion, affect, sentiment, or feeling",
+          "computational emotion or sentiment analysis"
+        ],
+        "emotionQualifies": true,
+        "qualifies": true,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7254783128",
+      "title": "Preaching During Change: A Quantitative Close Reading of Danish Sermons' Discursive Adaptability During COVID-19 Lockdowns",
+      "authors": [
+        "Emil Walther Bønding",
+        "Anne Agersnap",
+        "Michael Mørch Thunbo"
+      ],
+      "publicationDate": "2026-12-24",
+      "journal": "DHNB Publications",
+      "issn": "2704-1441",
+      "quartile": "Specialist",
+      "sjrYear": null,
+      "feed": "digital-humanities",
+      "doi": "10.5617/dhnbpub.14161",
+      "doiUrl": "https://doi.org/10.5617/dhnbpub.14161",
+      "articleUrl": "https://doi.org/10.5617/dhnbpub.14161",
+      "journalUrl": "https://journals.uio.no/dhnbpub",
+      "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14161",
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "diamond",
+      "volume": "8",
+      "issue": "3",
+      "abstract": "Sermon manuscripts serve as important documentation of an ongoing religious practice. In Denmark, sermons form a central part of the Sunday service where pastors interpret prescribed biblical texts while addressing the current concerns of their congregations. During times of crisis, sermons reveal how pastors negotiate their dual roles as theological authorities and interpreters of social experience. This study examines sermons delivered in Denmark during the COVID-19 pandemic (2020–2021). The analysis explores how thematic focus shifts in immediate response between lockdowns and reopenings using a Quantitative Close Reading (QCR) approach to annotate a corpus of 103 sermons. The method creates a structured dataset for quantitative analyses preserving the interpretive nuance of close reading. We examine sermons’ discursive adaptability in pastors’ collective response to the crisis. The analysis shows significant levels of adaptability. During lockdowns, attention towards the crisis and the consequences it has on human life increases. However, as society reopens, the pandemic disappears as a central talking point. Discourses of pastoral care, like hope, love, and God’s protection, also gain prominence during lockdowns, showing a high correlation to themes of concrete life. Finally, both theological and cosmological topics remain firmly rooted in the sermon’s semantic landscape, while abstract, existential language about human life recedes. This shows the sermons’ highly adaptable nature as context-sensitive speech in which pastors increase production of meaning through consoling and concrete language, which we interpret as a cybernetic response to the crisis. This adaptation takes place without compromising a firm rootedness in the values and collective narratives of the Church.",
+      "topics": [
+        "Contemporary Christian Leadership and Education",
+        "Media, Religion, Digital Communication",
+        "Digital Humanities and Scholarship"
+      ],
+      "metadataSources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 78,
+        "reason": "Matched computational evidence (digital or computational humanities) and humanities evidence (archives or documentary evidence) in the Digital & Computational Humanities feed.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "digital or computational humanities",
+          "archives or documentary evidence",
+          "named emotion or affective state"
+        ],
+        "methodSignals": [
+          "digital or computational humanities"
+        ],
+        "humanitiesSignals": [
+          "archives or documentary evidence"
+        ],
+        "emotionSignals": [
+          "named emotion or affective state"
+        ],
+        "emotionQualifies": true,
+        "qualifies": true,
+        "classifier": "rules-v3"
+      }
+    },
+    {
       "id": "https://openalex.org/W7219070109",
       "title": "Automatic Annotation and Analysis of Oral History Using LLMs: An Empirical Study of the Densho Digital Collection",
       "authors": [
@@ -52696,6 +53430,158 @@
   ],
   "auditPapers": [
     {
+      "id": "doi:10.1093/jsh/shag066",
+      "title": "Archiving the Somber City: sexual pluralities, queer lives, and urban margins in Sait Faik’s Istanbul",
+      "authors": [
+        "Umit Eser"
+      ],
+      "publicationDate": "2026-12-26",
+      "journal": "Journal of Social History",
+      "issn": "0022-4529",
+      "quartile": "Q1",
+      "sjrYear": 2024,
+      "feed": "ai-history",
+      "doi": "10.1093/jsh/shag066",
+      "doiUrl": "https://doi.org/10.1093/jsh/shag066",
+      "articleUrl": "https://doi.org/10.1093/jsh/shag066",
+      "journalUrl": "https://academic.oup.com/jsh",
+      "openAccessUrl": null,
+      "openAccessPdfUrl": null,
+      "openAccessStatus": null,
+      "volume": null,
+      "issue": null,
+      "abstract": "Abstract Cultural analyses of intimacy and sexuality in the urban past of the Middle East remain surprisingly scarce. This article examines how the maverick writer Sait Faik Abasıyanık unsettled the moral codes of the early Republic by portraying the everyday lives of marginalized figures during the transition from empire to nation-state. Rather than seeking to expose the author, the article situates his work within the social and spatial contexts of Republican Istanbul, focusing on male friendship, queer strategies of survival, and urban margins where such relations became thinkable. Reading Sait Faik’s fiction as a form of archival practice, it argues that his silences, ambiguities, and shadows register a broader regional pattern of ambivalent toleration, moral anxiety, and discursive erasure surrounding same-sex desire. In doing so, the article brings literary texts into dialogue with urban social history and highlights their value for recovering suppressed histories of intimacy, difference, and belonging.",
+      "topics": [],
+      "metadataSources": [
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 50,
+        "reason": "Excluded because no computational-method evidence was found in the available title, abstract, or topics.",
+        "signals": [
+          "AI & LLMs in History venue",
+          "historical research or sources",
+          "archives or documentary evidence",
+          "named emotion or affective state"
+        ],
+        "methodSignals": [],
+        "humanitiesSignals": [
+          "historical research or sources",
+          "archives or documentary evidence"
+        ],
+        "emotionSignals": [
+          "named emotion or affective state"
+        ],
+        "emotionQualifies": false,
+        "qualifies": false,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7254776415",
+      "title": "TRACER-Net: a traceable reaction network for interpreting pigment discoloration pathways in historical mural paintings",
+      "authors": [
+        "Wei Zhou",
+        "Junhan Cai",
+        "Anqi Liu",
+        "Wang Sun",
+        "Lin Tan",
+        "Zhimin Zhang",
+        "Hongmei Lü"
+      ],
+      "publicationDate": "2026-12-26",
+      "journal": "Journal of Cultural Heritage",
+      "issn": "1296-2074",
+      "quartile": "Q1",
+      "sjrYear": 2024,
+      "feed": "digital-humanities",
+      "doi": "10.1016/j.culher.2026.12.014",
+      "doiUrl": "https://doi.org/10.1016/j.culher.2026.12.014",
+      "articleUrl": "https://doi.org/10.1016/j.culher.2026.12.014",
+      "journalUrl": "https://www.sciencedirect.com/journal/journal-of-cultural-heritage",
+      "openAccessUrl": null,
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "closed",
+      "volume": "83",
+      "issue": null,
+      "abstract": null,
+      "topics": [
+        "Cultural Heritage Materials Analysis",
+        "Building materials and conservation",
+        "Conservation Techniques and Studies"
+      ],
+      "metadataSources": [
+        "OpenAlex"
+      ],
+      "relevance": {
+        "score": 40,
+        "reason": "Excluded because no computational-method evidence was found in the available title, abstract, or topics.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "heritage, memory, or collections"
+        ],
+        "methodSignals": [],
+        "humanitiesSignals": [
+          "heritage, memory, or collections"
+        ],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": false,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7254810591",
+      "title": "Towards understanding uneven degradation of archaeological wood buried under similar environmental conditions – integration of NIR hyperspectral imaging and physical property analysis",
+      "authors": [
+        "Magdalena Broda",
+        "Athanasios Dimitriou",
+        "Mateusz Popek",
+        "Andrzej Kowalczyk",
+        "Andrzej Pydyn"
+      ],
+      "publicationDate": "2026-12-26",
+      "journal": "Journal of Cultural Heritage",
+      "issn": "1296-2074",
+      "quartile": "Q1",
+      "sjrYear": 2024,
+      "feed": "digital-humanities",
+      "doi": "10.1016/j.culher.2026.12.013",
+      "doiUrl": "https://doi.org/10.1016/j.culher.2026.12.013",
+      "articleUrl": "https://doi.org/10.1016/j.culher.2026.12.013",
+      "journalUrl": "https://www.sciencedirect.com/journal/journal-of-cultural-heritage",
+      "openAccessUrl": null,
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "closed",
+      "volume": "83",
+      "issue": null,
+      "abstract": null,
+      "topics": [
+        "Cultural Heritage Materials Analysis",
+        "Spectroscopy and Chemometric Analyses",
+        "Conservation Techniques and Studies"
+      ],
+      "metadataSources": [
+        "OpenAlex"
+      ],
+      "relevance": {
+        "score": 40,
+        "reason": "Excluded because no computational-method evidence was found in the available title, abstract, or topics.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "heritage, memory, or collections"
+        ],
+        "methodSignals": [],
+        "humanitiesSignals": [
+          "heritage, memory, or collections"
+        ],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": false,
+        "classifier": "rules-v3"
+      }
+    },
+    {
       "id": "https://openalex.org/W7254262753",
       "title": "Identifying and Linking Widowed Shipmasters with String-Matching Algorithms in Schenkenschans Customs Registers for years 1737-1810",
       "authors": [
@@ -52815,7 +53701,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14120",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14120",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14120/11572",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -52840,6 +53726,108 @@
         "methodSignals": [
           "NLP or text-as-data method",
           "spatial or network method"
+        ],
+        "humanitiesSignals": [],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": false,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7254775437",
+      "title": "Rule-Based Recognition of Repetition",
+      "authors": [
+        "Ingerid Løyning Dale",
+        "Ranveig Kvinnsland"
+      ],
+      "publicationDate": "2026-12-24",
+      "journal": "DHNB Publications",
+      "issn": "2704-1441",
+      "quartile": "Specialist",
+      "sjrYear": null,
+      "feed": "digital-humanities",
+      "doi": "10.5617/dhnbpub.14163",
+      "doiUrl": "https://doi.org/10.5617/dhnbpub.14163",
+      "articleUrl": "https://doi.org/10.5617/dhnbpub.14163",
+      "journalUrl": "https://journals.uio.no/dhnbpub",
+      "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14163",
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "diamond",
+      "volume": "8",
+      "issue": "3",
+      "abstract": "This paper introduces poetry_analysis, a simple rule-based Python library for parsing and annotating patterns of repetition in poetry and lyric texts, initially developed for Norwegian. Repetition-related lyric features appear in many forms, and poetry_analysis offers rule-based algorithms to extract patterns such as end rhyme, alliteration, and anaphora, from any text that can be split into stanzas and lines, or paragraphs and sentences. These visual and positionally fixed patterns are often easy to see for the human eye, but require strict definitions and operationalisation to be detected and extracted algorithmically. The principles of code transparency, user accessibility and reproducibility have been guiding during development, with a suite of unit tests to ensure expected behaviour. The source code, documentation, and tutorials are open source and publicly available on GitHub and the Python package is easily installable from PyPI.",
+      "topics": [
+        "Digital Humanities and Scholarship",
+        "Natural Language Processing Techniques",
+        "Computational and Text Analysis Methods"
+      ],
+      "metadataSources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 55,
+        "reason": "Excluded because no history / heritage evidence was found in the available title, abstract, or topics.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "digital or computational humanities",
+          "NLP or text-as-data method"
+        ],
+        "methodSignals": [
+          "digital or computational humanities",
+          "NLP or text-as-data method"
+        ],
+        "humanitiesSignals": [],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": false,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7254801814",
+      "title": "Uneven Digitalization? Digital Research Practices and Competence among Humanities and Social Science Researchers in Sweden",
+      "authors": [
+        "Julia Kuhlin",
+        "Daniel Ocic Ihrmark",
+        "Koraljka Golub",
+        "Ahmad M. Kamal"
+      ],
+      "publicationDate": "2026-12-24",
+      "journal": "DHNB Publications",
+      "issn": "2704-1441",
+      "quartile": "Specialist",
+      "sjrYear": null,
+      "feed": "digital-humanities",
+      "doi": "10.5617/dhnbpub.14125",
+      "doiUrl": "https://doi.org/10.5617/dhnbpub.14125",
+      "articleUrl": "https://doi.org/10.5617/dhnbpub.14125",
+      "journalUrl": "https://journals.uio.no/dhnbpub",
+      "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14125",
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "diamond",
+      "volume": "8",
+      "issue": "3",
+      "abstract": "Over the past decades, digitalization has become an increasingly prominent aspect of Swedish society, significantly affecting higher education and research. In parallel with the growing availability of digital tools and resources, digital research infrastructures such as Huminfra and DARIAH-SE have been established to support digital scholarship. Against this background, this study investigates digital research practices in the humanities and social sciences in Sweden, with particular attention to digital competence and the digital divide. The study draws on a national survey conducted by Huminfra and DARIAH-SE in 2025. It is based on responses from 192 researchers affiliated with higher education institutions in Sweden. The findings suggest that digital technologies are broadly integrated into everyday scholarly work for many researchers, indicating that digital forms of research have become a routine aspect of academic practice. At the same time, the findings from the study suggest that widespread use does not necessarily imply advanced or evenly distributed digital competence. Much of the reported use centers on general-purpose technologies rather than specialized computational methods, and many respondents report difficulties in learning and fully utilizing digital tools. The findings further point to uneven patterns of digital competence related to disciplinary background and professional experience, suggesting that digitalization in the humanities and social sciences remains a context-dependent and uneven process.",
+      "topics": [
+        "Digital Humanities and Scholarship",
+        "Digital literacy in education",
+        "Research Data Management Practices"
+      ],
+      "metadataSources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 53,
+        "reason": "Excluded because no history / heritage evidence was found in the available title, abstract, or topics.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "digital or computational humanities"
+        ],
+        "methodSignals": [
+          "digital or computational humanities"
         ],
         "humanitiesSignals": [],
         "emotionSignals": [],

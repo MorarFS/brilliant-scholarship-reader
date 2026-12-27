@@ -1,138 +1,138 @@
 {
- "updated": "2026-12-26",
- "papersUpdated": "2026-12-26",
+ "updated": "2026-12-27",
+ "papersUpdated": "2026-12-27",
  "venues": [
   {
    "source": "ADHO",
    "region": "Worldwide",
    "url": "https://adho.org/feed/",
-   "success": "2026-12-26",
+   "success": "2026-12-27",
    "error": false
   },
   {
    "source": "European Association for Digital Humanities",
    "region": "Europe",
    "url": "https://eadh.org/rss.xml",
-   "success": "2026-12-26",
+   "success": "2026-12-27",
    "error": false
   },
   {
    "source": "EADH Topics",
    "region": "Europe",
    "url": "https://lists.digitalhumanities.org/archives/list/eadh-topics@lists.digitalhumanities.org/feed/",
-   "success": "2026-12-26",
+   "success": "2026-12-27",
    "error": false
   },
   {
    "source": "Association for Computers and the Humanities",
    "region": "North America",
    "url": "https://ach.org/rss.xml",
-   "success": "2026-12-26",
+   "success": "2026-12-27",
    "error": false
   },
   {
    "source": "Canadian Society for Digital Humanities",
    "region": "North America",
    "url": "https://csdh-schn.ca/feed/",
-   "success": "2026-12-26",
+   "success": "2026-12-27",
    "error": false
   },
   {
    "source": "DHNB",
    "region": "Europe",
    "url": "https://dhnb.eu/feed/",
-   "success": "2026-12-26",
+   "success": "2026-12-27",
    "error": false
   },
   {
    "source": "AIUCD",
    "region": "Europe",
    "url": "https://www.aiucd.it/feed/",
-   "success": "2026-12-26",
+   "success": "2026-12-27",
    "error": false
   },
   {
    "source": "DHd Blog",
    "region": "Europe",
    "url": "https://dhd-blog.org/blog/rss.xml",
-   "success": "2026-12-26",
+   "success": "2026-12-27",
    "error": false
   },
   {
    "source": "Japanese Association for Digital Humanities",
    "region": "Asia",
    "url": "https://www.jadh.org/rss.xml",
-   "success": "2026-12-26",
+   "success": "2026-12-27",
    "error": false
   },
   {
    "source": "Taiwanese Association for Digital Humanities",
    "region": "Asia",
    "url": "https://tadh.org.tw/feed/",
-   "success": "2026-12-26",
+   "success": "2026-12-27",
    "error": false
   },
   {
    "source": "DHASA",
    "region": "Africa",
    "url": "https://lists.digitalhumanities.org/archives/list/dhasa@lists.digitalhumanities.org/feed/",
-   "success": "2026-12-26",
+   "success": "2026-12-27",
    "error": false
   },
   {
    "source": "Australasian Association for Digital Humanities",
    "region": "Oceania",
    "url": "https://aa-dh.org/feed.xml",
-   "success": "2026-12-26",
+   "success": "2026-12-27",
    "error": false
   },
   {
    "source": "Red de Humanidades Digitales",
    "region": "Latin America",
    "url": "https://humanidadesdigitales.net/feed/",
-   "success": "2026-12-25",
-   "error": true
+   "success": "2026-12-27",
+   "error": false
   },
   {
    "source": "Programming Historian",
    "region": "Worldwide",
    "url": "https://programminghistorian.org/feed.xml",
-   "success": "2026-12-26",
+   "success": "2026-12-27",
    "error": false
   },
   {
    "source": "Zotero",
    "region": "Worldwide",
    "url": "https://www.zotero.org/blog/feed/",
-   "success": "2026-12-26",
+   "success": "2026-12-27",
    "error": false
   },
   {
    "source": "Digital Humanities Now",
    "region": "Worldwide",
    "url": "https://digitalhumanitiesnow.org/feed/",
-   "success": "2026-12-26",
+   "success": "2026-12-27",
    "error": false
   },
   {
    "source": "Digital Humanities Now",
    "region": "Worldwide",
    "url": "https://digitalhumanitiesnow.org/category/news/feed/",
-   "success": "2026-12-26",
+   "success": "2026-12-27",
    "error": false
   },
   {
    "source": "Digital Humanities Now",
    "region": "Worldwide",
    "url": "https://digitalhumanitiesnow.org/category/news/cfp/feed/",
-   "success": "2026-12-26",
+   "success": "2026-12-27",
    "error": false
   },
   {
    "source": "Digital Humanities Now",
    "region": "Worldwide",
    "url": "https://digitalhumanitiesnow.org/category/news/job/feed/",
-   "success": "2026-12-26",
+   "success": "2026-12-27",
    "error": false
   },
   {
@@ -141,7 +141,7 @@
    "parser": "chr",
    "url": "https://2027.computational-humanities-research.org/programme_full/",
    "start": "2027-01-05",
-   "success": "2026-12-26",
+   "success": "2026-12-27",
    "error": false
   },
   {
@@ -150,7 +150,7 @@
    "parser": "tei",
    "url": "https://zenodo.org/records/22656106",
    "record": 22656106,
-   "success": "2026-12-26",
+   "success": "2026-12-27",
    "error": false
   },
   {
@@ -158,7 +158,7 @@
    "region": "Worldwide",
    "parser": "acl",
    "url": "https://aclanthology.org/venues/latechclfl/",
-   "success": "2026-12-26",
+   "success": "2026-12-27",
    "error": false
   }
  ],
@@ -873,6 +873,35 @@
    ]
   },
   {
+   "id": "06dbc9b9418c271b9de0",
+   "kind": "article",
+   "title": "Graph-Based Technologies for Digital Scholarly Editing",
+   "authors": "Sebastian Enns, Maximilian Michel, Vincent Neeb, Andreas Kuczera",
+   "date": "2026-12-24",
+   "source": "DHNB Publications",
+   "url": "https://doi.org/10.5617/dhnbpub.14134",
+   "paperId": "https://openalex.org/W7254783924",
+   "core": true,
+   "signals": [
+    "digital or computational humanities"
+   ]
+  },
+  {
+   "id": "06e30a528ba39a21e8c1",
+   "kind": "article",
+   "title": "From Archive to “Scripture”: Archival Scripturalisation in the Reception of N.F.S. Grundtvig",
+   "authors": "Jon Tafdrup, Katrine Frøkjær Baunvig",
+   "date": "2026-12-24",
+   "source": "DHNB Publications",
+   "url": "https://doi.org/10.5617/dhnbpub.14131",
+   "paperId": "https://openalex.org/W7254803136",
+   "core": true,
+   "signals": [
+    "digital or computational humanities",
+    "NLP or text-as-data method"
+   ]
+  },
+  {
    "id": "06ef023845ed6ed1d0da",
    "kind": "paper",
    "source": "ADHO Digital Humanities 2026",
@@ -1479,7 +1508,8 @@
    "authors": "Lasse Seistrup Holst, Thomas Hansen, Jens Bjerring-Hansen",
    "core": true,
    "url": "https://journals.uio.no/dhnbpub/article/view/14135",
-   "origin": "https://journals.uio.no/dhnbpub"
+   "origin": "https://journals.uio.no/dhnbpub",
+   "cached": true
   },
   {
    "id": "0b8682c34a80b33ec428",
@@ -1709,7 +1739,8 @@
    "authors": "Sheryl McDonald, Tarrin Wills",
    "core": true,
    "url": "https://journals.uio.no/dhnbpub/article/view/14146",
-   "origin": "https://journals.uio.no/dhnbpub"
+   "origin": "https://journals.uio.no/dhnbpub",
+   "cached": true
   },
   {
    "id": "0d00070653600d982022",
@@ -4467,7 +4498,8 @@
    "authors": "Niels Nykrog, Manex Agirrezabal",
    "core": true,
    "url": "https://journals.uio.no/dhnbpub/article/view/14165",
-   "origin": "https://journals.uio.no/dhnbpub"
+   "origin": "https://journals.uio.no/dhnbpub",
+   "cached": true
   },
   {
    "id": "277f6f836477a789c6e8",
@@ -4801,17 +4833,6 @@
    "paperId": "doi:10.5334/johd.554",
    "core": true,
    "signals": []
-  },
-  {
-   "id": "2abafec782f8ad2fe9c9",
-   "kind": "article",
-   "title": "Rule-Based Recognition of Repetition",
-   "source": "DHNB Publications",
-   "date": "2026-12-24",
-   "authors": "Ingerid Løyning Dale, Ranveig Kvinnsland",
-   "core": true,
-   "url": "https://journals.uio.no/dhnbpub/article/view/14163",
-   "origin": "https://journals.uio.no/dhnbpub"
   },
   {
    "id": "2ac3ab42a0d0a33c4af8",
@@ -6322,6 +6343,21 @@
    "origin": "https://2027.computational-humanities-research.org/programme_full/"
   },
   {
+   "id": "3a5e054a8e25e123e569",
+   "kind": "article",
+   "title": "From Low-Code to Open Code: Reflecting on a Developing Workflow for Analysis of Far-Right Discourse",
+   "authors": "Daniel Ocic Ihrmark, Hanna Carlsson, Fredrik Hanell",
+   "date": "2026-12-24",
+   "source": "DHNB Publications",
+   "url": "https://doi.org/10.5617/dhnbpub.14156",
+   "paperId": "https://openalex.org/W7254799548",
+   "core": true,
+   "signals": [
+    "digital or computational humanities",
+    "NLP or text-as-data method"
+   ]
+  },
+  {
    "id": "3a7a1a21b646fc75266d",
    "kind": "article",
    "title": "Computational and machine applications of a narrative theory-based symbolic ontology: Movie search and recommendation",
@@ -6517,7 +6553,8 @@
    "authors": "Sofia Papastamkou",
    "core": true,
    "url": "https://journals.uio.no/dhnbpub/article/view/14167",
-   "origin": "https://journals.uio.no/dhnbpub"
+   "origin": "https://journals.uio.no/dhnbpub",
+   "cached": true
   },
   {
    "id": "3c53638592e5cda23f3a",
@@ -7066,7 +7103,8 @@
    "authors": "Teodora Crișan-Matcăbojă",
    "core": true,
    "url": "https://journals.uio.no/dhnbpub/article/view/14137",
-   "origin": "https://journals.uio.no/dhnbpub"
+   "origin": "https://journals.uio.no/dhnbpub",
+   "cached": true
   },
   {
    "id": "41aa51d2cc18fbfb5bce",
@@ -7216,6 +7254,21 @@
    "core": true,
    "signals": [
     "digital or computational humanities"
+   ]
+  },
+  {
+   "id": "43028689c2daf390ceea",
+   "kind": "article",
+   "title": "A Goldmine Unknown: Mapping and Visualizing the Saga Archive through Digital Methods",
+   "authors": "Julia Beck, Åsa Warnqvist",
+   "date": "2026-12-24",
+   "source": "DHNB Publications",
+   "url": "https://doi.org/10.5617/dhnbpub.14132",
+   "paperId": "https://openalex.org/W7254793705",
+   "core": true,
+   "signals": [
+    "digital or computational humanities",
+    "digital knowledge infrastructure"
    ]
   },
   {
@@ -7487,7 +7540,8 @@
    "authors": "Anna Pouline Brogaard, Katrine Laigaard Baunvig",
    "core": true,
    "url": "https://journals.uio.no/dhnbpub/article/view/14150",
-   "origin": "https://journals.uio.no/dhnbpub"
+   "origin": "https://journals.uio.no/dhnbpub",
+   "cached": true
   },
   {
    "id": "450152d6bcb766decb43",
@@ -7641,7 +7695,8 @@
    "authors": "Thomas Asselborn, Magnus Bender, Florian Andreas Marwitz, Sylvia Melzer, Ralf Möller",
    "core": true,
    "url": "https://journals.uio.no/dhnbpub/article/view/14154",
-   "origin": "https://journals.uio.no/dhnbpub"
+   "origin": "https://journals.uio.no/dhnbpub",
+   "cached": true
   },
   {
    "id": "468d746b5f5f69caa18e",
@@ -7824,7 +7879,8 @@
    "authors": "Camilla Holm Soelseth, Dianna Walla, Siri Fürst Skogmo",
    "core": true,
    "url": "https://journals.uio.no/dhnbpub/article/view/13783",
-   "origin": "https://journals.uio.no/dhnbpub"
+   "origin": "https://journals.uio.no/dhnbpub",
+   "cached": true
   },
   {
    "id": "482d4c9f3559c2c08f2e",
@@ -8179,7 +8235,8 @@
    "authors": "Coppélie Cocq, Stefan Gelfgren, Lars Samuelsson, Jesper Enbom",
    "core": true,
    "url": "https://journals.uio.no/dhnbpub/article/view/14133",
-   "origin": "https://journals.uio.no/dhnbpub"
+   "origin": "https://journals.uio.no/dhnbpub",
+   "cached": true
   },
   {
    "id": "4aaf014dc53191a00762",
@@ -9282,17 +9339,6 @@
    ]
   },
   {
-   "id": "564187886191cce83318",
-   "kind": "article",
-   "title": "Cultural memory, close reading and automation. Experiments with literary summarization through LLMs",
-   "source": "DHNB Publications",
-   "date": "2026-12-24",
-   "authors": "Alexander Conroy, Kirstine Nielsen Degn, Matthew Wilkens, Daniel Hershcovich, Ali Al-Laith, Jens Bjerring-Hansen",
-   "core": true,
-   "url": "https://journals.uio.no/dhnbpub/article/view/14126",
-   "origin": "https://journals.uio.no/dhnbpub"
-  },
-  {
    "id": "568561f56f2d09db4f8f",
    "kind": "call",
    "title": "Human After All: Giornate delle DH 2027",
@@ -10202,7 +10248,8 @@
    "authors": "Kasper Fyhn, Rebekah Baglini",
    "core": true,
    "url": "https://journals.uio.no/dhnbpub/article/view/14147",
-   "origin": "https://journals.uio.no/dhnbpub"
+   "origin": "https://journals.uio.no/dhnbpub",
+   "cached": true
   },
   {
    "id": "5eb7101e532f03f19790",
@@ -10229,17 +10276,6 @@
    "format": "Short paper abstract",
    "note": "Find this title in the ADHO Book of Abstracts. Metadata from the DH2026 compilation (CC BY 4.0).",
    "origin": "https://zenodo.org/records/22656106"
-  },
-  {
-   "id": "5f1f14d3ac91a695868b",
-   "kind": "article",
-   "title": "Tracing Sentiment in the Political Discourse on Homosexuality in the German Reichstag, 1895–1914",
-   "source": "DHNB Publications",
-   "date": "2026-12-24",
-   "authors": "Anna Maria Ramm",
-   "core": true,
-   "url": "https://journals.uio.no/dhnbpub/article/view/14157",
-   "origin": "https://journals.uio.no/dhnbpub"
   },
   {
    "id": "5f2484674f0b7a221926",
@@ -10813,17 +10849,6 @@
    ]
   },
   {
-   "id": "64c73c90edc11a6544db",
-   "kind": "article",
-   "title": "A Goldmine Unknown Mapping and Visualizing the Saga Archive through Digital Methods",
-   "source": "DHNB Publications",
-   "date": "2026-12-24",
-   "authors": "Julia Beck, Åsa Warnqvist",
-   "core": true,
-   "url": "https://journals.uio.no/dhnbpub/article/view/14132",
-   "origin": "https://journals.uio.no/dhnbpub"
-  },
-  {
    "id": "657d5774a5e46e9d9cf0",
    "kind": "development",
    "title": "Searching and Exploring the Archived Web with SolrWayback",
@@ -11180,6 +11205,21 @@
     "digital or computational humanities",
     "AI / ML / LLM method",
     "spatial or network method"
+   ]
+  },
+  {
+   "id": "68810ecc99431fab75ff",
+   "kind": "article",
+   "title": "High-detail 3D reconstruction and multi-band imaging integration for mural painting inspection: The case of San Miguel Arcángel Chapel in San Juan del Hospital",
+   "authors": "Anna Forte, Max Rahrig, Elena Salvador-García, José Luis Lerma",
+   "date": "2026-12-26",
+   "source": "Journal of Cultural Heritage",
+   "url": "https://doi.org/10.1016/j.culher.2026.12.017",
+   "paperId": "https://openalex.org/W7254792117",
+   "core": false,
+   "signals": [
+    "visual or spatial computing method",
+    "digital knowledge infrastructure"
    ]
   },
   {
@@ -11714,17 +11754,6 @@
    "signals": [
     "digital or computational humanities"
    ]
-  },
-  {
-   "id": "6d74be081ef1a7922913",
-   "kind": "article",
-   "title": "Uneven Digitalization? Digital Research Practices and Competence among Humanities and Social Science Researchers in Sweden",
-   "source": "DHNB Publications",
-   "date": "2026-12-24",
-   "authors": "Julia Kuhlin, Daniel Ihrmark, Koraljka Golub, Ahmad M. Kamal",
-   "core": true,
-   "url": "https://journals.uio.no/dhnbpub/article/view/14125",
-   "origin": "https://journals.uio.no/dhnbpub"
   },
   {
    "id": "6d75fc7bc7868ecee0f3",
@@ -12469,6 +12498,20 @@
    ]
   },
   {
+   "id": "75713f0eaf70875d9c44",
+   "kind": "article",
+   "title": "From exhibition to experience: museum exhibition space design in the digital technology era",
+   "authors": "Wangming Hu, Meiling Lin, Gulong Wang",
+   "date": "2026-12-26",
+   "source": "Digital Scholarship in the Humanities",
+   "url": "https://doi.org/10.1093/llc/fqag158",
+   "paperId": "doi:10.1093/llc/fqag158",
+   "core": true,
+   "signals": [
+    "visual or spatial computing method"
+   ]
+  },
+  {
    "id": "75a867dad333bdf44bba",
    "kind": "article",
    "title": "Stylometric detection of AI-generated texts: evidence from human and machine-written essays",
@@ -12797,17 +12840,6 @@
     "digital or computational humanities",
     "digital knowledge infrastructure"
    ]
-  },
-  {
-   "id": "79e5dd5b9ec681779956",
-   "kind": "article",
-   "title": "Unlocking Russian Folklore FAIR Infrastructure for Computational Access to Russian-Language Folktales in the Estonian Folklore Archives",
-   "source": "DHNB Publications",
-   "date": "2026-12-24",
-   "authors": "Evgeniia Vdovichenko",
-   "core": true,
-   "url": "https://journals.uio.no/dhnbpub/article/view/14136",
-   "origin": "https://journals.uio.no/dhnbpub"
   },
   {
    "id": "7a0af6c58eb3e187f283",
@@ -13641,17 +13673,6 @@
    "signals": []
   },
   {
-   "id": "80edd4e8941caae2358f",
-   "kind": "article",
-   "title": "Graph-Based Technologies for Digital Scholarly Editing",
-   "source": "DHNB Publications",
-   "date": "2026-12-24",
-   "authors": "Sebastian Enns, Maximilian Michel, Vincent Neeb, Andreas Kuczera",
-   "core": true,
-   "url": "https://journals.uio.no/dhnbpub/article/view/14134",
-   "origin": "https://journals.uio.no/dhnbpub"
-  },
-  {
    "id": "80f5d17da376b2e1686a",
    "kind": "article",
    "title": "Assessing the role of spatial coordinates in K-means clustering for capturing geometric patterns in archaeological FDEM data",
@@ -13773,6 +13794,20 @@
    "paperId": "doi:10.5334/johd.328",
    "core": true,
    "signals": []
+  },
+  {
+   "id": "835b49a8851f80fcd883",
+   "kind": "article",
+   "title": "Uneven Digitalization? Digital Research Practices and Competence among Humanities and Social Science Researchers in Sweden",
+   "authors": "Julia Kuhlin, Daniel Ocic Ihrmark, Koraljka Golub, Ahmad M. Kamal",
+   "date": "2026-12-24",
+   "source": "DHNB Publications",
+   "url": "https://doi.org/10.5617/dhnbpub.14125",
+   "paperId": "https://openalex.org/W7254801814",
+   "core": true,
+   "signals": [
+    "digital or computational humanities"
+   ]
   },
   {
    "id": "83689258f1f04c68ba22",
@@ -15707,17 +15742,6 @@
    "signals": []
   },
   {
-   "id": "93912076189a57aa8a4f",
-   "kind": "article",
-   "title": "From Low-Code to Open Code Reflecting on a Developing Workflow for Analysis of Far-Right Discourse",
-   "source": "DHNB Publications",
-   "date": "2026-12-24",
-   "authors": "Daniel Ihrmark, Hanna Carlsson, Fredrik Hanell",
-   "core": true,
-   "url": "https://journals.uio.no/dhnbpub/article/view/14156",
-   "origin": "https://journals.uio.no/dhnbpub"
-  },
-  {
    "id": "939b5f43b53eedf211e0",
    "kind": "article",
    "title": "An Object Detection Benchmark of a Novel Byzantine Iconography Dataset",
@@ -16430,7 +16454,8 @@
    "authors": "Johan Malmstedt",
    "core": true,
    "url": "https://journals.uio.no/dhnbpub/article/view/14123",
-   "origin": "https://journals.uio.no/dhnbpub"
+   "origin": "https://journals.uio.no/dhnbpub",
+   "cached": true
   },
   {
    "id": "9a97993c21b139a23ae7",
@@ -17205,17 +17230,6 @@
    ]
   },
   {
-   "id": "a1e1baf18f78f78329f3",
-   "kind": "article",
-   "title": "Preaching During Change A Quantitative Close Reading of Danish Sermons' Discursive Adaptability During COVID-19 Lockdowns",
-   "source": "DHNB Publications",
-   "date": "2026-12-24",
-   "authors": "Emil Walther Bønding, Anne Agersnap, Michael Mørch Thunbo",
-   "core": true,
-   "url": "https://journals.uio.no/dhnbpub/article/view/14161",
-   "origin": "https://journals.uio.no/dhnbpub"
-  },
-  {
    "id": "a2213819b26ad0bfaa8b",
    "kind": "article",
    "title": "Human-AI Collaboration in Generating Graphical Museum Descriptions",
@@ -17618,6 +17632,21 @@
    "core": true,
    "signals": [
     "digital or computational humanities"
+   ]
+  },
+  {
+   "id": "a54840d7a811a3ab8a66",
+   "kind": "article",
+   "title": "Rule-Based Recognition of Repetition",
+   "authors": "Ingerid Løyning Dale, Ranveig Kvinnsland",
+   "date": "2026-12-24",
+   "source": "DHNB Publications",
+   "url": "https://doi.org/10.5617/dhnbpub.14163",
+   "paperId": "https://openalex.org/W7254775437",
+   "core": true,
+   "signals": [
+    "digital or computational humanities",
+    "NLP or text-as-data method"
    ]
   },
   {
@@ -18324,7 +18353,8 @@
    "authors": "Kirsten Vad, Katrine Laigaard Baunvig",
    "core": true,
    "url": "https://journals.uio.no/dhnbpub/article/view/14151",
-   "origin": "https://journals.uio.no/dhnbpub"
+   "origin": "https://journals.uio.no/dhnbpub",
+   "cached": true
   },
   {
    "id": "ab809639590785f81a1c",
@@ -18893,7 +18923,8 @@
    "authors": "Therese Foldvik, Ida Tolgensbakk",
    "core": true,
    "url": "https://journals.uio.no/dhnbpub/article/view/14153",
-   "origin": "https://journals.uio.no/dhnbpub"
+   "origin": "https://journals.uio.no/dhnbpub",
+   "cached": true
   },
   {
    "id": "b126d2b7fa00749ceca1",
@@ -18904,7 +18935,8 @@
    "authors": "Ellert Thor Johannsson, Steinþór Steingrímsson",
    "core": true,
    "url": "https://journals.uio.no/dhnbpub/article/view/14160",
-   "origin": "https://journals.uio.no/dhnbpub"
+   "origin": "https://journals.uio.no/dhnbpub",
+   "cached": true
   },
   {
    "id": "b19a43c3af7169ed03af",
@@ -21222,7 +21254,8 @@
    "authors": "Aida Gholami",
    "core": true,
    "url": "https://journals.uio.no/dhnbpub/article/view/14122",
-   "origin": "https://journals.uio.no/dhnbpub"
+   "origin": "https://journals.uio.no/dhnbpub",
+   "cached": true
   },
   {
    "id": "cb351d5efc5495455680",
@@ -22370,7 +22403,8 @@
    "authors": "Lars G. Bagøien Johnsen",
    "core": true,
    "url": "https://journals.uio.no/dhnbpub/article/view/14158",
-   "origin": "https://journals.uio.no/dhnbpub"
+   "origin": "https://journals.uio.no/dhnbpub",
+   "cached": true
   },
   {
    "id": "d56aeb2efd31760c731a",
@@ -22743,6 +22777,22 @@
    "core": true,
    "signals": [
     "digital or computational humanities"
+   ]
+  },
+  {
+   "id": "d7ef8f2e9aa798f4ddfe",
+   "kind": "article",
+   "title": "Cultural memory, close reading and automation. Experiments with literary summarization through LLMs",
+   "authors": "Alexander Conroy, Kirstine Nielsen Degn, Matthew J. Wilkens, Daniel Hershcovich, Ali Mohammed Ali Al-Laith, Jens Bjerring-Hansen",
+   "date": "2026-12-24",
+   "source": "DHNB Publications",
+   "url": "https://doi.org/10.5617/dhnbpub.14126",
+   "paperId": "https://openalex.org/W7254772370",
+   "core": true,
+   "signals": [
+    "digital or computational humanities",
+    "AI / ML / LLM method",
+    "NLP or text-as-data method"
    ]
   },
   {
@@ -23833,7 +23883,8 @@
    "authors": "Maria Bekker-Nielsen Dunbar, Manex Agirrezabal",
    "core": true,
    "url": "https://journals.uio.no/dhnbpub/article/view/14164",
-   "origin": "https://journals.uio.no/dhnbpub"
+   "origin": "https://journals.uio.no/dhnbpub",
+   "cached": true
   },
   {
    "id": "e1ac3a3402f6887c40c2",
@@ -23935,7 +23986,8 @@
    "authors": "Ole Jørgen S. Abrahamsen",
    "core": true,
    "url": "https://journals.uio.no/dhnbpub/article/view/14149",
-   "origin": "https://journals.uio.no/dhnbpub"
+   "origin": "https://journals.uio.no/dhnbpub",
+   "cached": true
   },
   {
    "id": "e28904d6995e8d057f1c",
@@ -24153,7 +24205,8 @@
    "authors": "Manex Agirrezabal, Seán Vrieland, Iliana Kandzha",
    "core": true,
    "url": "https://journals.uio.no/dhnbpub/article/view/14162",
-   "origin": "https://journals.uio.no/dhnbpub"
+   "origin": "https://journals.uio.no/dhnbpub",
+   "cached": true
   },
   {
    "id": "e4b2d8e06f7e27255da4",
@@ -25004,7 +25057,8 @@
    "authors": "Jon Tafdrup, Krista Stinne Greve Rasmussen, Rie S. Eriksen, Kirsten Vad",
    "core": true,
    "url": "https://journals.uio.no/dhnbpub/article/view/14118",
-   "origin": "https://journals.uio.no/dhnbpub"
+   "origin": "https://journals.uio.no/dhnbpub",
+   "cached": true
   },
   {
    "id": "ed3dbe7098212d478cf0",
@@ -25743,6 +25797,20 @@
    ]
   },
   {
+   "id": "f3461df164b6a65cd713",
+   "kind": "article",
+   "title": "Preaching During Change: A Quantitative Close Reading of Danish Sermons' Discursive Adaptability During COVID-19 Lockdowns",
+   "authors": "Emil Walther Bønding, Anne Agersnap, Michael Mørch Thunbo",
+   "date": "2026-12-24",
+   "source": "DHNB Publications",
+   "url": "https://doi.org/10.5617/dhnbpub.14161",
+   "paperId": "https://openalex.org/W7254783128",
+   "core": true,
+   "signals": [
+    "digital or computational humanities"
+   ]
+  },
+  {
    "id": "f34a2a1514e511050ea1",
    "kind": "article",
    "title": "Perseus and the Open-Source Ecosystem of Greco-Roman Studies",
@@ -25957,6 +26025,21 @@
    "core": true,
    "signals": [
     "digital or computational humanities"
+   ]
+  },
+  {
+   "id": "f51d6ad990e684d1306e",
+   "kind": "article",
+   "title": "Unlocking Russian Folklore: FAIR Infrastructure for Computational Access to Russian-Language Folktales in the Estonian Folklore Archives",
+   "authors": "Evgeniia Vdovichenko",
+   "date": "2026-12-24",
+   "source": "DHNB Publications",
+   "url": "https://doi.org/10.5617/dhnbpub.14136",
+   "paperId": "https://openalex.org/W7254790262",
+   "core": true,
+   "signals": [
+    "digital or computational humanities",
+    "digital knowledge infrastructure"
    ]
   },
   {
@@ -26933,17 +27016,6 @@
    "origin": "https://aclanthology.org/venues/latechclfl/"
   },
   {
-   "id": "fecd6ad74a9cf83fa4e5",
-   "kind": "article",
-   "title": "From Archive to “Scripture” Archival Scripturalisation in the Reception of N.F.S. Grundtvig",
-   "source": "DHNB Publications",
-   "date": "2026-12-24",
-   "authors": "Jon Tafdrup, Katrine Laigaard Baunvig",
-   "core": true,
-   "url": "https://journals.uio.no/dhnbpub/article/view/14131",
-   "origin": "https://journals.uio.no/dhnbpub"
-  },
-  {
    "id": "fed26eed96aedfbb0957",
    "kind": "article",
    "title": "AI-assisted hermeneutics: validating a large language model for the rhetorical analysis of the book of revelation",
@@ -27074,6 +27146,20 @@
    "format": "Long paper",
    "presented": "2027-01-05",
    "origin": "https://2027.computational-humanities-research.org/programme_full/"
+  },
+  {
+   "id": "fff8997e1189df967547",
+   "kind": "article",
+   "title": "Tracing Sentiment in the Political Discourse on Homosexuality in the German Reichstag, 1895–1914",
+   "authors": "Anna Maria Ramm",
+   "date": "2026-12-24",
+   "source": "DHNB Publications",
+   "url": "https://doi.org/10.5617/dhnbpub.14157",
+   "paperId": "https://openalex.org/W7254781599",
+   "core": true,
+   "signals": [
+    "digital or computational humanities"
+   ]
   },
   {
    "id": "fffc71ba8c807e308f8f",
@@ -27332,8 +27418,8 @@
    "quartile": "Specialist",
    "year": null,
    "full": true,
-   "publisherChecked": "2026-12-24",
-   "publisherError": true
+   "publisherChecked": "2026-12-27",
+   "publisherError": false
   },
   {
    "title": "Digital Studies / Le champ numérique",
@@ -27345,7 +27431,7 @@
    "quartile": "Specialist",
    "year": null,
    "full": true,
-   "publisherChecked": "2026-12-26",
+   "publisherChecked": "2026-12-27",
    "publisherError": false
   },
   {
@@ -27358,7 +27444,7 @@
    "quartile": "Specialist",
    "year": null,
    "full": true,
-   "publisherChecked": "2026-12-26",
+   "publisherChecked": "2026-12-27",
    "publisherError": false
   },
   {
@@ -27382,7 +27468,7 @@
    "quartile": "Specialist",
    "year": null,
    "full": true,
-   "publisherChecked": "2026-12-26",
+   "publisherChecked": "2026-12-27",
    "publisherError": false
   },
   {
@@ -27396,7 +27482,7 @@
    "year": null,
    "full": true,
    "publisherChecked": "2026-12-26",
-   "publisherError": false
+   "publisherError": true
   }
  ]
 }
