@@ -93,7 +93,7 @@ export function expired(e: Entry, today: string) {
 export function searchText(value: string) {
   return value.normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase().trim();
 }
-export function matches(e: Entry, term: string) {
+export function matches(e: Entry, term: string, context?: string) {
   const data = searchText(
     [
       e.title,
@@ -105,6 +105,7 @@ export function matches(e: Entry, term: string) {
       e.format,
       e.signals?.join(" "),
       categories[e.kind],
+      context,
     ].join(" "),
   );
   return searchText(term)

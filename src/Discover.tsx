@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { useEffect, useEffectEvent, useMemo, useRef, useState, type ReactNode } from "react";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -40,6 +40,8 @@ import {
   type Index,
   type Topic,
 } from "./world";
+import { About, Example, methodology } from "./Guide";
+import { coverage, exampleQuestion } from "./discoveryGuide";
 import "@fontsource-variable/dm-sans/standard.css";
 import "@fontsource-variable/newsreader/standard.css";
 import "@fontsource-variable/newsreader/standard-italic.css";
@@ -64,8 +66,19 @@ const label = {
   prize: "Prize",
   development: "Development",
 };
-const sections = { discover: "Discover", calendar: "Calendar", sources: "Sources", saved: "Saved" };
+const sections = {
+  discover: "Discover",
+  calendar: "Calendar",
+  sources: "Sources",
+  saved: "Saved",
+  about: "About",
+  example: "Research example",
+};
 type Page = keyof typeof sections;
+function currentPage(): Page {
+  const name = location.hash.slice(1);
+  return Object.hasOwn(sections, name) ? (name as Page) : "discover";
+}
 const store = "brilliant-world-bookmarks-v1";
 const utc = () => new Date().toISOString().slice(0, 10);
 const dateKey = (e: Entry) => e.deadline || e.start || "";
@@ -141,6 +154,7 @@ function Sources({ data, search, choose }: { data: Index; search: string; choose
       title: j.title,
       url: j.url,
       group: "Journals",
+      feeds: [],
       info:
         j.issns.join(", ") +
         " · " +
@@ -166,6 +180,7 @@ function Sources({ data, search, choose }: { data: Index; search: string; choose
           : "Checked " + pretty(v.success!);
         return {
           title: v.source,
+          feeds,
           url: v.url,
           group: v.parser ? "Proceedings" : "News & opportunities",
           info: v.region + " · " + status,
@@ -192,10 +207,11 @@ function Sources({ data, search, choose }: { data: Index; search: string; choose
         </label>
       </div>
       <p>
-        The journal archive uses OpenAlex and Crossref, supplemented by selected publishers. Its last refresh
-        was on {pretty(data.papersUpdated)}. Core venues include all indexed articles. Adjacent fields use the
-        reader’s method and humanities filters. Proceedings, society feeds and selected event pages supplement
-        these journals.
+        Brilliant checks {data.journals.length} journals and {data.venues.length} feeds and conference
+        collections daily. Multiple feeds from the same publisher share a listing. Journal metadata from
+        OpenAlex, Crossref and publishers was last refreshed on {pretty(data.papersUpdated)}. Specialist
+        journals include all indexed articles. Other journals use Reader’s method and humanities filters.{" "}
+        <a href="#about">Coverage and limits</a> · <a href={methodology}>Methodology</a>
       </p>
       {sources.map((j) => {
         const count = data.items.filter((e) => e.source === j.title).length;
@@ -206,6 +222,16 @@ function Sources({ data, search, choose }: { data: Index; search: string; choose
                 {j.title} <ArrowUpRight size={15} />
               </a>
               <small>{j.info}</small>
+              {j.feeds.length > 1 && (
+                <small className="feed-links">
+                  {j.feeds.length} feeds
+                  {j.feeds.map((feed) => (
+                    <a key={feed.url} href={feed.url} target="_blank" rel="noreferrer">
+                      {new URL(feed.url).pathname.split("/").filter(Boolean).at(-2) || "Main"}
+                    </a>
+                  ))}
+                </small>
+              )}
             </div>
             {count ? (
               <button onClick={() => choose(j.title)}>
@@ -228,7 +254,7 @@ export default function Discover() {
   const [today, setToday] = useState(utc);
   const [bookmarks, setBookmarks] = useState(loadSaved);
   const [storageError, setStorageError] = useState(false);
-  const [page, setPage] = useState<Page>("discover");
+  const [page, setPage] = useState<Page>(currentPage);
   const [category, setCategory] = useState<Category>("all");
   const [search, setSearch] = useState("");
   const [topic, setTopic] = useState<Topic | "">("");
@@ -241,6 +267,17 @@ export default function Discover() {
   const [help, setHelp] = useState(false);
   const searchBox = useRef<HTMLInputElement>(null);
   const tabs = useRef<HTMLDivElement>(null);
+
+  const followLocation = useEffectEvent(() => navigate(currentPage()));
+  useEffect(() => {
+    const follow = () => followLocation();
+    window.addEventListener("hashchange", follow);
+    return () => window.removeEventListener("hashchange", follow);
+  }, []);
+
+  useEffect(() => {
+    document.title = page === "discover" ? "Brilliant | Digital Humanities" : sections[page] + " | Brilliant";
+  }, [page]);
 
   useEffect(() => {
     const controller = new AbortController();
@@ -308,7 +345,7 @@ export default function Discover() {
   const shown = useMemo(() => {
     const items = byCategory.filter(
       (e) =>
-        (!search || matches(e, search)) &&
+        (!search || matches(e, search, exampleQuestion(e))) &&
         (!topic || inTopic(e, topic)) &&
         (!source || source === e.source) &&
         (!format || e.format === format),
@@ -334,12 +371,15 @@ export default function Discover() {
     setVisible(20);
   };
   function navigate(next: Page, cat: Category = "all") {
+    const hash = next === "discover" ? "" : "#" + next;
+    if (location.hash !== hash) history.pushState(null, "", location.pathname + location.search + hash);
     setPage(next);
     setCategory(cat);
     setSearch("");
-    setFilters(false);
+    setFilters(cat === "paper");
     clear();
     setSelected(undefined);
+    setHelp(false);
     setSort(cat === "conference" ? "Soonest first" : cat === "all" ? "Highlights" : "Newest first");
     window.scrollTo({ top: 0 });
   }
@@ -406,11 +446,19 @@ export default function Discover() {
     setSelected(undefined);
     setHelp(false);
   }
-  const totalSources = data && data.journals.length + new Set(data.venues.map((v) => v.source)).size;
+  const summary = useMemo(() => data && coverage(data), [data]);
+  const browse = (kind: Category) => navigate("discover", kind);
   return (
     <>
-      <a href="#content" className="skip">
-        Skip to updates
+      <a
+        href="#content"
+        className="skip"
+        onClick={(event) => {
+          event.preventDefault();
+          document.getElementById("content")?.focus();
+        }}
+      >
+        Skip to content
       </a>
       <header className="mast">
         <div className="wrap top">
@@ -424,6 +472,9 @@ export default function Discover() {
                 {sections[p]}
               </button>
             ))}
+            <a href="#about" aria-current={page === "about" ? "page" : undefined}>
+              About
+            </a>
             <a href="?reader">
               Reader <ArrowUpRight size={15} />
             </a>
@@ -435,6 +486,7 @@ export default function Discover() {
               type="search"
               value={search}
               onChange={(e) => {
+                if (page === "about" || page === "example") navigate("discover");
                 setSearch(e.target.value);
                 setVisible(20);
               }}
@@ -471,7 +523,7 @@ export default function Discover() {
           </button>
         </div>
       </header>
-      <main className="wrap" id="content">
+      <main className="wrap" id="content" tabIndex={-1}>
         {page === "discover" && (
           <div className="heading">
             <div>
@@ -485,7 +537,11 @@ export default function Discover() {
                     <i className={error ? "warn" : ""} />
                     Updated {pretty(data.updated)}
                     <b>·</b>
-                    <button onClick={() => navigate("sources")}>{totalSources} sources</button>
+                    <button onClick={() => navigate("sources")}>{summary?.sources} sources</button>
+                    <b>·</b>
+                    <a href="#example">
+                      Try an example <ArrowRight size={15} />
+                    </a>
                   </>
                 )}
               </div>
@@ -506,7 +562,19 @@ export default function Discover() {
         )}
         {!data && !error && <p role="status">Loading updates…</p>}
         {data &&
-          (page === "sources" ? (
+          summary &&
+          (page === "about" ? (
+            <About data={data} summary={summary} browse={browse} />
+          ) : page === "example" ? (
+            <Example
+              items={live}
+              today={today}
+              select={setSelected}
+              isSaved={isSaved}
+              toggle={toggle}
+              browse={browse}
+            />
+          ) : page === "sources" ? (
             <Sources data={data} choose={chooseSource} search={search} />
           ) : (
             <>
@@ -737,8 +805,7 @@ export default function Discover() {
                     <span>
                       Journals & venues
                       <small>
-                        {data.journals.length} journals and {new Set(data.venues.map((v) => v.source)).size}{" "}
-                        other sources
+                        {summary.journals} journals and {summary.other} other sources
                       </small>
                     </span>
                     <ArrowRight size={17} />
@@ -750,6 +817,7 @@ export default function Discover() {
       </main>
       <footer className="wrap">
         <span>Brilliant · Digital Humanities</span>
+        <a href="#about">About Brilliant</a>
         <button onClick={() => setHelp(true)}>How updates work</button>
         <a href="?reader">
           Original reader <ArrowUpRight size={15} />
@@ -801,6 +869,7 @@ export default function Discover() {
             {active.presented && <span>Programme starts {pretty(active.presented)}</span>}
             {active.signals?.length ? <span>{active.signals.join(" · ")}</span> : null}
           </div>
+          {exampleQuestion(active) && <p>{exampleQuestion(active)}</p>}
           {active.note && <p>{active.note}</p>}
           {active.cached && (
             <p className="hint">
@@ -819,7 +888,7 @@ export default function Discover() {
           {["call", "job", "prize"].includes(active.kind) && (
             <p className="hint">
               {active.deadline
-                ? "Confirm the closing time and time zone at the source."
+                ? "Check eligibility, closing time and time zone at the source."
                 : "No confirmed deadline. Check the original notice for availability."}
             </p>
           )}

@@ -2,10 +2,17 @@
 
 [Discover](https://morarfs.github.io/brilliant-scholarship-reader/) brings together articles, conference papers and abstracts, events, calls for papers, jobs, prizes, research software and new collections. [Reader](https://morarfs.github.io/brilliant-scholarship-reader/?reader) retains the original research feeds, private reading list, annotations and PDF tools. Discover bookmarks stay in this browser, separate from the Reader list.
 
+[About Brilliant](https://morarfs.github.io/brilliant-scholarship-reader/#about) shows the latest coverage and links to the [source directory](https://morarfs.github.io/brilliant-scholarship-reader/#sources). The [24 December 2026 release](https://github.com/MorarFS/brilliant-scholarship-reader/compare/c7c6acca2747e3e48ab093ddc461a6e54f4fdbfa...c8a93708b947ed553d13a6edffcf8ecb2c8b2da4) added Discover, conference collections, daily updates and a deadline calendar to the original Reader.
+
+[Try a research example](https://morarfs.github.io/brilliant-scholarship-reader/#example) to open a paper in Reader, explore a related conference and bookmark its call. The examples in [discoveryGuide.ts](src/discoveryGuide.ts) pair an article with a call by hand. The index supplies the event link and current details. Each example retires on its deadline date or when a required record disappears. If all examples lapse, the page links to the live categories.
+
+Brilliant is a project by [Florin-Stefan Morar](https://github.com/MorarFS). [Development history](https://github.com/MorarFS/brilliant-scholarship-reader/graphs/contributors) credits [@MorarFS](https://github.com/MorarFS) and [@FSmorar](https://github.com/FSmorar).
+
 ## How the homepage updates
 
 GitHub Actions runs at 06:17 UTC daily. It scans ten days of journal metadata on most days and the full two-calendar-year archive on Mondays and manual runs. It checks the feeds and conference collections each day. A push to main publishes the committed snapshot. Open pages check for a newer index every 30 minutes.
 
+- [The public index](https://morarfs.github.io/brilliant-scholarship-reader/data/world.json) supplies the dated counts on About. Each record ID counts once, including separate entries for a conference and its call. Several abstracts can share a single volume URL. The totals describe indexed records, and active results can change as deadlines pass.
 - `config/journals.csv` lists specialist journals and adjacent fields. The homepage includes the core DH titles and the additional specialist venues regardless of historical focus. Adjacent fields use the existing Reader classifier. The six new specialist outlets have no assumed quartile.
 - `config/world.json` lists RSS and Atom feeds, publisher indexes, conference sources, dated events and corrections keyed by distinctive source URL fragments. The directory counts each feed publisher once. Manually selected events supplement the automatic feed and expire after their final date. Check new editions and add their URLs as programmes become available.
 - `scripts/fetch_world.py` builds `public/data/world.json`. It stores public metadata and link targets. It skips duplicate notices, filters expired events and retains prior records when a source fails. When an unambiguous deadline is unavailable the item remains searchable for a limited time and stays off the calendar. Always check times, eligibility and extensions with the organisers.
