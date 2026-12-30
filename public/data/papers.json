@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-29T15:15:03+00:00",
+  "generatedAt": "2026-12-30T14:34:12+00:00",
   "windowStart": "2025-01-01",
-  "windowEnd": "2026-12-29",
+  "windowEnd": "2026-12-30",
   "journalCount": 26,
   "sjrYear": 2024,
   "sourceCounts": {
-    "OpenAlex": 656,
-    "Crossref": 742
+    "OpenAlex": 659,
+    "Crossref": 745
   },
   "feedCounts": {
-    "digital-humanities": 758,
+    "digital-humanities": 761,
     "ai-history": 11
   },
-  "emotionFeedCount": 169,
+  "emotionFeedCount": 170,
   "audit": {
-    "candidateCount": 4789,
-    "historyIncludedCount": 769,
-    "emotionIncludedCount": 169,
-    "unreviewedCount": 4020,
+    "candidateCount": 4797,
+    "historyIncludedCount": 772,
+    "emotionIncludedCount": 170,
+    "unreviewedCount": 4025,
     "definition": "Every available article record from each configured ISSN, retained when it does not pass the history rule so it can be inspected instead of silently discarded."
   },
   "journals": [
@@ -191,8 +191,8 @@
       "inclusionBasis": "sjr-q1",
       "resultCount": 72,
       "emotionResultCount": 16,
-      "candidateCount": 503,
-      "unreviewedCount": 431,
+      "candidateCount": 505,
+      "unreviewedCount": 433,
       "knownIssueCount": 13
     },
     {
@@ -289,8 +289,8 @@
       "inclusionBasis": "sjr-q1",
       "resultCount": 1,
       "emotionResultCount": 0,
-      "candidateCount": 75,
-      "unreviewedCount": 74,
+      "candidateCount": 76,
+      "unreviewedCount": 75,
       "knownIssueCount": 7
     },
     {
@@ -369,8 +369,8 @@
       "inclusionBasis": "sjr-q1",
       "resultCount": 0,
       "emotionResultCount": 0,
-      "candidateCount": 188,
-      "unreviewedCount": 188,
+      "candidateCount": 189,
+      "unreviewedCount": 189,
       "knownIssueCount": 8
     },
     {
@@ -521,10 +521,10 @@
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "qualificationNote": "Peer-reviewed proceedings and special issues from the Nordic and Baltic region",
       "inclusionBasis": "specialist",
-      "resultCount": 50,
-      "emotionResultCount": 11,
-      "candidateCount": 107,
-      "unreviewedCount": 57,
+      "resultCount": 53,
+      "emotionResultCount": 12,
+      "candidateCount": 111,
+      "unreviewedCount": 58,
       "knownIssueCount": 7
     }
   ],
@@ -1046,6 +1046,187 @@
       }
     },
     {
+      "id": "https://openalex.org/W7254849910",
+      "title": "Preface to the DHNB2026 Conference Proceedings, Volume 2: Lost in Abundance: Encounters with the Non-Canonical",
+      "authors": [
+        "Jon Tafdrup",
+        "Krista Stinne Greve Rasmussen",
+        "Rie Schmidt Eriksen",
+        "Kirsten Vad"
+      ],
+      "publicationDate": "2026-12-24",
+      "journal": "DHNB Publications",
+      "issn": "2704-1441",
+      "quartile": "Specialist",
+      "sjrYear": null,
+      "feed": "digital-humanities",
+      "doi": "10.5617/dhnbpub.14118",
+      "doiUrl": "https://doi.org/10.5617/dhnbpub.14118",
+      "articleUrl": "https://doi.org/10.5617/dhnbpub.14118",
+      "journalUrl": "https://journals.uio.no/dhnbpub",
+      "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14118",
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14118/11570",
+      "openAccessStatus": "diamond",
+      "volume": "8",
+      "issue": "3",
+      "abstract": "Lost in Abundance: Encounters with the Non-Canonical In 2024, Ida Tolgensbakk came across a few pages from a document dated 1956. She was browsing SAMLA, a digital archive of folklore and cultural history in Norway. The document was the first to appear on her screen that day. It belonged to a collection called Varia. The subject heading was \"Sakko\". As Therese Foldvik and Tolgensbakk recount in this volume, the pages contained notes and drawings by the folklore collector Yngvar Mejland describing how to play the Sámi board game sáhkku. The people working to revive the game knew of a short article Mejland had published in 1952. They had no idea that Norwegian Ethnological Research held his notes and drawings. Why the archive displayed this document first remains a mystery. Why it caught Tolgensbakk's eye is easier to explain. She is herself an avid board game player. How much of what we find in a digital collection depends on the way it is organised, and how much on what we happen to bring to it? This question takes us to the heart of Lost in Abundance -Encounters with the Non-Canonical, the theme of the 10th Digital Humanities in the Nordic and Baltic Countries (DHNB) conference. The five-day conference took place at Aarhus University, Denmark, from 9 to 13 March 2026. It was organised by the university's Center for Digital Textual Heritage and Center for Humanities Computing. The programme opened on 9 and 10 March with workshops, tutorials and a doctoral consortium. The main programme of keynote lectures, papers, panels and posters ran from 11 to 13 March. When we issued the call for papers, we had in mind a familiar predicament. In a single afternoon it is now possible to search more newspapers than one could hope to read in a lifetime. It is equally possible to spend that afternoon looking up the same handful of names that have occupied scholars for decades. How might we put the abundance of digitised material to work in ways that allow the unfamiliar to command our attention? The three keynote lectures offered different ways into this question. Mike Kestemont and Folgert Karsdorp drew on methods developed in ecology to estimate how many people might be missing from the historical record. Katherine Bode traced the extensive circulation of fiction in Australian newspapers, showing how readily a literary history centred on the book can lose sight of what people once read. Bolette Sandford Pedersen considered what happens when large language models interpret Danish metaphors. The models had more difficulty explaining expressions specific to Danish culture than those shared across languages. This volume follows the DHNB2026 Conference Proceedings, published as the first issue of volume 8 of Digital Humanities in the Nordic and Baltic Countries Publications. After the meeting in Aarhus, we invited participants to develop their contributions for peer review. These open-access post-proceedings bring together 35 papers -10 long papers, 23 short papers and 2 poster papers. One of the pleasures of editing them has been to find connections across the programme that escaped us during the conference itself.",
+      "topics": [
+        "Digital Humanities and Scholarship",
+        "Digital and Traditional Archives Management",
+        "Folklore, Mythology, and Literature Studies",
+        "Libraries, Manuscripts, and Books",
+        "Literary Theory and Cultural Hermeneutics"
+      ],
+      "metadataSources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 95,
+        "reason": "Matched computational evidence (digital or computational humanities, AI / ML / LLM method) and humanities evidence (historical research or sources, archives or documentary evidence) in the Digital & Computational Humanities feed.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "digital or computational humanities",
+          "AI / ML / LLM method",
+          "digital knowledge infrastructure",
+          "historical research or sources",
+          "archives or documentary evidence",
+          "heritage, memory, or collections"
+        ],
+        "methodSignals": [
+          "digital or computational humanities",
+          "AI / ML / LLM method",
+          "digital knowledge infrastructure"
+        ],
+        "humanitiesSignals": [
+          "historical research or sources",
+          "archives or documentary evidence",
+          "heritage, memory, or collections"
+        ],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": true,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7255057430",
+      "title": "How About a Game of Sáhkku? How a Digitised Archive Empowers Treasure Hunting",
+      "authors": [
+        "Therese Foldvik",
+        "Ida Tolgensbakk"
+      ],
+      "publicationDate": "2026-12-24",
+      "journal": "DHNB Publications",
+      "issn": "2704-1441",
+      "quartile": "Specialist",
+      "sjrYear": null,
+      "feed": "digital-humanities",
+      "doi": "10.5617/dhnbpub.14153",
+      "doiUrl": "https://doi.org/10.5617/dhnbpub.14153",
+      "articleUrl": "https://doi.org/10.5617/dhnbpub.14153",
+      "journalUrl": "https://journals.uio.no/dhnbpub",
+      "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14153",
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "diamond",
+      "volume": "8",
+      "issue": "3",
+      "abstract": "This paper presents how a large-scale digitisation and infrastructure project for tradition archives led to unexpected discoveries in our collections: items and collections in our archives that nobody had seen or cared to look for in decades. We use an example from the Norwegian Folk Museum to explore what kind of knowledge production a digitisation process generates. We want to point to how the discoveries have created new opportunities in our research fields and for the archives themselves. The SAMLA digital infrastructure project (2020–) was a rescue mission: conserving through digitising some of the most valuable – and often fragile – documents from cultural history in Norway. SAMLA contains a wide variety of cultural expressions and practices from the majority population, minority populations, and indigenous cultures in Norway. When searching SAMLA, users browse through the original records that folklore collectors in the 19th and 20th centuries wrote down during their travels, in order to preserve and study culture and history. It is also possible to explore systematic and schematic collections, to map traditions and customs from around the country. While working with SAMLA, we rediscovered Yngvar Mejland’s original manuscript on sáhkku, a nearly forgotten Sámi board game. The revivalists working to bring the game back knew about Mejland’s published article but had no idea we held his original notes and drawings. We argue that digitisation produces two types of knowledge: what we looked for (knowledge about material condition, metadata, and handling) and what we didn’t look for (knowledge that emerges from working closely with the material). By including the ways the human mind works when browsing archival material, digitisation becomes not solely a technical process, but an undertaking that produces knowledge. Digitisation projects should actively allow for, encourage, and document the unexpected.",
+      "topics": [
+        "Digital and Traditional Archives Management",
+        "Digital Humanities and Scholarship",
+        "Libraries and Information Services"
+      ],
+      "metadataSources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 95,
+        "reason": "Matched computational evidence (digital or computational humanities, digital knowledge infrastructure) and humanities evidence (historical research or sources, archives or documentary evidence) in the Digital & Computational Humanities feed.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "digital or computational humanities",
+          "digital knowledge infrastructure",
+          "historical research or sources",
+          "archives or documentary evidence",
+          "heritage, memory, or collections"
+        ],
+        "methodSignals": [
+          "digital or computational humanities",
+          "digital knowledge infrastructure"
+        ],
+        "humanitiesSignals": [
+          "historical research or sources",
+          "archives or documentary evidence",
+          "heritage, memory, or collections"
+        ],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": true,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7255080569",
+      "title": "Luminons: Fragment-Based Interpretation with Large Language Models",
+      "authors": [
+        "Lars Gunnarsønn Bagøien Johnsen"
+      ],
+      "publicationDate": "2026-12-24",
+      "journal": "DHNB Publications",
+      "issn": "2704-1441",
+      "quartile": "Specialist",
+      "sjrYear": null,
+      "feed": "digital-humanities",
+      "doi": "10.5617/dhnbpub.14158",
+      "doiUrl": "https://doi.org/10.5617/dhnbpub.14158",
+      "articleUrl": "https://doi.org/10.5617/dhnbpub.14158",
+      "journalUrl": "https://journals.uio.no/dhnbpub",
+      "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14158",
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "diamond",
+      "volume": "8",
+      "issue": "3",
+      "abstract": "This paper introduces the luminon as a unit of fragment-based interpretation for digital humanities research. A luminon is a structured micro-interpretation of a marked word, phrase, name, or expression in a short textual context, typically a concordance line. It combines predefined top-down categories with a short justification grounded in the fragment itself and optional emergent bottom-up characteristics. The method adds an intermediate layer between fragment and aggregation: each occurrence is interpreted before it is counted. This makes luminons useful for sparse or heterogeneous archival material, where proper names, rare expressions, OCR variation, and historical language use often make purely distributional methods difficult to apply. The paper presents the framework, outlines a practical workflow, and illustrates the approach through examples from Norwegian corpus and archival research, including disambiguation of klima (‘climate’) and character or relation profiling through proper names. It also frames LLM output as the controlled activation of a heterogeneous linguistic space rather than as evidence of model intelligence.",
+      "topics": [
+        "Digital Humanities and Scholarship",
+        "Computational and Text Analysis Methods",
+        "Natural Language Processing Techniques"
+      ],
+      "metadataSources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 95,
+        "reason": "Matched computational evidence (digital or computational humanities, AI / ML / LLM method) and humanities evidence (historical research or sources, archives or documentary evidence) in the Digital & Computational Humanities feed.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "digital or computational humanities",
+          "AI / ML / LLM method",
+          "NLP or text-as-data method",
+          "OCR / HTR method",
+          "historical research or sources",
+          "archives or documentary evidence"
+        ],
+        "methodSignals": [
+          "digital or computational humanities",
+          "AI / ML / LLM method",
+          "NLP or text-as-data method",
+          "OCR / HTR method"
+        ],
+        "humanitiesSignals": [
+          "historical research or sources",
+          "archives or documentary evidence"
+        ],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": true,
+        "classifier": "rules-v3"
+      }
+    },
+    {
       "id": "https://openalex.org/W7254281993",
       "title": "TJEN: A corpus of newspaper labour advertisements from Denmark-Norway, 1750-1850",
       "authors": [
@@ -1173,7 +1354,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14149",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14149",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14149/11591",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -1182,6 +1363,63 @@
         "Digital Humanities and Scholarship",
         "Digital and Traditional Archives Management",
         "World Wars: History, Literature, and Impact"
+      ],
+      "metadataSources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 93,
+        "reason": "Matched computational evidence (digital or computational humanities) and humanities evidence (historical research or sources, archives or documentary evidence) in the Digital & Computational Humanities feed.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "digital or computational humanities",
+          "historical research or sources",
+          "archives or documentary evidence",
+          "emotion, affect, sentiment, or feeling"
+        ],
+        "methodSignals": [
+          "digital or computational humanities"
+        ],
+        "humanitiesSignals": [
+          "historical research or sources",
+          "archives or documentary evidence"
+        ],
+        "emotionSignals": [
+          "emotion, affect, sentiment, or feeling"
+        ],
+        "emotionQualifies": true,
+        "qualifies": true,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7255057597",
+      "title": "Non-Canonical Use of a Historical Dictionary: User Data and User Experience",
+      "authors": [
+        "Sheryl McDonald Werronen",
+        "Tarrin Wills"
+      ],
+      "publicationDate": "2026-12-24",
+      "journal": "DHNB Publications",
+      "issn": "2704-1441",
+      "quartile": "Specialist",
+      "sjrYear": null,
+      "feed": "digital-humanities",
+      "doi": "10.5617/dhnbpub.14146",
+      "doiUrl": "https://doi.org/10.5617/dhnbpub.14146",
+      "articleUrl": "https://doi.org/10.5617/dhnbpub.14146",
+      "journalUrl": "https://journals.uio.no/dhnbpub",
+      "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14146",
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "diamond",
+      "volume": "8",
+      "issue": "3",
+      "abstract": "The Dictionary of Old Norse Prose (ONP) was originally conceived as a historical dictionary of the Old Norse prose lexicon, documenting non-canonical and otherwise understudied texts. Over several decades of digital development, ONP has accumulated a large, carefully curated body of lexical and textual data derived directly from manuscript-based editions. This paper explores a non-canonical use of this resource through the ONP Reader, a digital interface that dynamically presents glossed scholarly editions of Old Norse texts generated from the dictionary’s citation database and definitions. We examine how a dictionary framework can be repurposed to provide access to primary texts and how user experience (UX) design affects engagement with these materials. The study combines qualitative evidence from informal user feedback with quantitative data derived from in-house web analytics. These sources suggest the presence of two broad user groups: advanced users with extensive training in Old Norse philology, and beginner users with limited experience reading unnormalized texts such as ONP uses in its editions and citations. Many advanced users make frequent, sustained use of ONP Reader as a text-focused resource, while beginners – despite being a primary intended audience for glossed texts – rarely access the Reader. High interaction costs and complex navigational structures limit discoverability and usability for less experienced users. We argue that relatively small, targeted UX interventions could substantially improve accessibility without compromising scholarly precision. More broadly, the paper demonstrates how historical dictionaries can function as hybrid lexical-textual platforms, expanding their role within historical language research and pedagogy.",
+      "topics": [
+        "Digital Humanities and Scholarship",
+        "Lexicography and Language Studies",
+        "Classical Studies and Philology"
       ],
       "metadataSources": [
         "OpenAlex",
@@ -1343,7 +1581,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14151",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14151",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14151/11593",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -1400,7 +1638,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14135",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14135",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14135/11584",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -1457,7 +1695,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14154",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14154",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14154/11596",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -1569,7 +1807,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14134",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14134",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14134/11583",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -1604,60 +1842,6 @@
       }
     },
     {
-      "id": "https://openalex.org/W7254849910",
-      "title": "Preface to the DHNB2026 Conference Proceedings, Volume 2: Lost in Abundance: Encounters with the Non-Canonical",
-      "authors": [
-        "Jon Tafdrup",
-        "Krista Stinne Greve Rasmussen",
-        "Rie Schmidt Eriksen",
-        "Kirsten Vad"
-      ],
-      "publicationDate": "2026-12-24",
-      "journal": "DHNB Publications",
-      "issn": "2704-1441",
-      "quartile": "Specialist",
-      "sjrYear": null,
-      "feed": "digital-humanities",
-      "doi": "10.5617/dhnbpub.14118",
-      "doiUrl": "https://doi.org/10.5617/dhnbpub.14118",
-      "articleUrl": "https://doi.org/10.5617/dhnbpub.14118",
-      "journalUrl": "https://journals.uio.no/dhnbpub",
-      "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14118",
-      "openAccessPdfUrl": null,
-      "openAccessStatus": "diamond",
-      "volume": "8",
-      "issue": "3",
-      "abstract": null,
-      "topics": [
-        "Digital Humanities and Scholarship",
-        "Libraries, Manuscripts, and Books",
-        "Literary Theory and Cultural Hermeneutics"
-      ],
-      "metadataSources": [
-        "OpenAlex",
-        "Crossref"
-      ],
-      "relevance": {
-        "score": 78,
-        "reason": "Matched computational evidence (digital or computational humanities) and humanities evidence (archives or documentary evidence) in the Digital & Computational Humanities feed.",
-        "signals": [
-          "Digital & Computational Humanities venue",
-          "digital or computational humanities",
-          "archives or documentary evidence"
-        ],
-        "methodSignals": [
-          "digital or computational humanities"
-        ],
-        "humanitiesSignals": [
-          "archives or documentary evidence"
-        ],
-        "emotionSignals": [],
-        "emotionQualifies": false,
-        "qualifies": true,
-        "classifier": "rules-v3"
-      }
-    },
-    {
       "id": "https://openalex.org/W7254839680",
       "title": "Developing an Automatic Scansion Model for Early Modern Danish Verse",
       "authors": [
@@ -1675,7 +1859,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14165",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14165",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14165/11607",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -44669,7 +44853,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14149",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14149",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14149/11591",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -44678,6 +44862,63 @@
         "Digital Humanities and Scholarship",
         "Digital and Traditional Archives Management",
         "World Wars: History, Literature, and Impact"
+      ],
+      "metadataSources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 93,
+        "reason": "Matched computational evidence (digital or computational humanities) and humanities evidence (historical research or sources, archives or documentary evidence) in the Digital & Computational Humanities feed.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "digital or computational humanities",
+          "historical research or sources",
+          "archives or documentary evidence",
+          "emotion, affect, sentiment, or feeling"
+        ],
+        "methodSignals": [
+          "digital or computational humanities"
+        ],
+        "humanitiesSignals": [
+          "historical research or sources",
+          "archives or documentary evidence"
+        ],
+        "emotionSignals": [
+          "emotion, affect, sentiment, or feeling"
+        ],
+        "emotionQualifies": true,
+        "qualifies": true,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7255057597",
+      "title": "Non-Canonical Use of a Historical Dictionary: User Data and User Experience",
+      "authors": [
+        "Sheryl McDonald Werronen",
+        "Tarrin Wills"
+      ],
+      "publicationDate": "2026-12-24",
+      "journal": "DHNB Publications",
+      "issn": "2704-1441",
+      "quartile": "Specialist",
+      "sjrYear": null,
+      "feed": "digital-humanities",
+      "doi": "10.5617/dhnbpub.14146",
+      "doiUrl": "https://doi.org/10.5617/dhnbpub.14146",
+      "articleUrl": "https://doi.org/10.5617/dhnbpub.14146",
+      "journalUrl": "https://journals.uio.no/dhnbpub",
+      "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14146",
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "diamond",
+      "volume": "8",
+      "issue": "3",
+      "abstract": "The Dictionary of Old Norse Prose (ONP) was originally conceived as a historical dictionary of the Old Norse prose lexicon, documenting non-canonical and otherwise understudied texts. Over several decades of digital development, ONP has accumulated a large, carefully curated body of lexical and textual data derived directly from manuscript-based editions. This paper explores a non-canonical use of this resource through the ONP Reader, a digital interface that dynamically presents glossed scholarly editions of Old Norse texts generated from the dictionary’s citation database and definitions. We examine how a dictionary framework can be repurposed to provide access to primary texts and how user experience (UX) design affects engagement with these materials. The study combines qualitative evidence from informal user feedback with quantitative data derived from in-house web analytics. These sources suggest the presence of two broad user groups: advanced users with extensive training in Old Norse philology, and beginner users with limited experience reading unnormalized texts such as ONP uses in its editions and citations. Many advanced users make frequent, sustained use of ONP Reader as a text-focused resource, while beginners – despite being a primary intended audience for glossed texts – rarely access the Reader. High interaction costs and complex navigational structures limit discoverability and usability for less experienced users. We argue that relatively small, targeted UX interventions could substantially improve accessibility without compromising scholarly precision. More broadly, the paper demonstrates how historical dictionaries can function as hybrid lexical-textual platforms, expanding their role within historical language research and pedagogy.",
+      "topics": [
+        "Digital Humanities and Scholarship",
+        "Lexicography and Language Studies",
+        "Classical Studies and Philology"
       ],
       "metadataSources": [
         "OpenAlex",
@@ -44841,7 +45082,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14122",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14122",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14122/11573",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -44897,7 +45138,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14133",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14133",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14133/11582",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -44945,7 +45186,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14137",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14137",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14137/11586",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -54142,6 +54383,61 @@
   ],
   "auditPapers": [
     {
+      "id": "https://openalex.org/W7254873188",
+      "title": "Material and stratigraphic characterisation of a gilded stucco frieze using complementary analytical techniques: a case study from the house of the Caecilii (Tusculum, Italy)",
+      "authors": [
+        "Michela Ricca",
+        "Alessia Pantuso",
+        "S. Schiavone",
+        "M. F. La Russa",
+        "G. Milazzo",
+        "V. Barberis",
+        "M. Alberghina"
+      ],
+      "publicationDate": "2026-12-29",
+      "journal": "Journal of Cultural Heritage",
+      "issn": "1296-2074",
+      "quartile": "Q1",
+      "sjrYear": 2024,
+      "feed": "digital-humanities",
+      "doi": "10.1016/j.culher.2026.12.018",
+      "doiUrl": "https://doi.org/10.1016/j.culher.2026.12.018",
+      "articleUrl": "https://doi.org/10.1016/j.culher.2026.12.018",
+      "journalUrl": "https://www.sciencedirect.com/journal/journal-of-cultural-heritage",
+      "openAccessUrl": "https://doi.org/10.1016/j.culher.2026.12.018",
+      "openAccessPdfUrl": "https://www.sciencedirect.com/science/article/pii/S1296207426002712/pdf",
+      "openAccessStatus": "hybrid",
+      "volume": "83",
+      "issue": null,
+      "abstract": "This paper reports the results of a multi-analytical diagnostic investigation carried out on a gilded stucco frieze fragment from Tusculum (Lazio, Italy), currently preserved at the Ducal Castle of Agliè (Piedmont, Italy). The artefact originates from the House of the Caecilii and represents a rare example of Roman wall decoration combining painted and gilded stucco. Multispectral imaging techniques, including UV-induced visible fluorescence (UVF), Infrared Imaging (IR) and Visible-Induced Luminescence (VIL), together with digital optical microscopy (DOM), were employed for the examination of pictorial surfaces. Characterisation of pigments was performed using portable X-ray fluorescence (XRF) and fibre optic reflectance spectroscopy (FORS). Micro-samples were analysed through stratigraphic cross-sections and scanning electron microscopy coupled with energy-dispersive X-ray spectroscopy (SEM–EDS) to investigate the chemical composition and microstructure of the multilayered system. The combined analytical approach enabled the identification of original pigments, including cinnabar, Egyptian blue, earths and ochres, as well as the characterisation of gilding layers applied over an ochre-rich preparatory layer. In addition, repaintings, restoration materials and degradation products were identified and distinguished from the original decorative layers. Consequently, the archaeometric analysis of the gilded stucco frieze from Tusculum has provided important historical, artistic and conservation information, enabling the reconstruction of the techniques employed, the cultural context and the history of the artwork's restoration.",
+      "topics": [
+        "Cultural Heritage Materials Analysis",
+        "Building materials and conservation",
+        "Mineralogy and Gemology Studies"
+      ],
+      "metadataSources": [
+        "OpenAlex"
+      ],
+      "relevance": {
+        "score": 55,
+        "reason": "Excluded because no computational-method evidence was found in the available title, abstract, or topics.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "historical research or sources",
+          "heritage, memory, or collections"
+        ],
+        "methodSignals": [],
+        "humanitiesSignals": [
+          "historical research or sources",
+          "heritage, memory, or collections"
+        ],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": false,
+        "classifier": "rules-v3"
+      }
+    },
+    {
       "id": "https://openalex.org/W4406410956",
       "title": "Color virtual restoration of the Terracotta Warriors at Emperor Qinshihuang's Mausoleum in China with hyperspectral imaging",
       "authors": [
@@ -54162,9 +54458,9 @@
       "doiUrl": "https://doi.org/10.1016/j.culher.2026.12.009",
       "articleUrl": "https://doi.org/10.1016/j.culher.2026.12.009",
       "journalUrl": "https://www.sciencedirect.com/journal/journal-of-cultural-heritage",
-      "openAccessUrl": "https://doi.org/10.2139/ssrn.5079356",
-      "openAccessPdfUrl": null,
-      "openAccessStatus": "green",
+      "openAccessUrl": "https://doi.org/10.1016/j.culher.2026.12.009",
+      "openAccessPdfUrl": "https://www.sciencedirect.com/science/article/pii/S1296207426002621/pdf",
+      "openAccessStatus": "bronze",
       "volume": "83",
       "issue": null,
       "abstract": null,
@@ -54194,16 +54490,12 @@
       }
     },
     {
-      "id": "https://openalex.org/W7254873188",
-      "title": "Material and stratigraphic characterisation of a gilded stucco frieze using complementary analytical techniques: a case study from the house of the Caecilii (Tusculum, Italy)",
+      "id": "https://openalex.org/W7255041445",
+      "title": "Towards a reconstruction of historical preparation systems for European oil paintings on copper (1500-1900): Integrating documentary and analytical evidence",
       "authors": [
-        "Michela Ricca",
-        "Alessia Pantuso",
-        "S. Schiavone",
-        "M. F. La Russa",
-        "G. Milazzo",
-        "V. Barberis",
-        "M. Alberghina"
+        "Daniel Vega",
+        "Ana Maria Dos Santos Bailão",
+        "Marta Manso"
       ],
       "publicationDate": "2026-12-29",
       "journal": "Journal of Cultural Heritage",
@@ -54211,11 +54503,11 @@
       "quartile": "Q1",
       "sjrYear": 2024,
       "feed": "digital-humanities",
-      "doi": "10.1016/j.culher.2026.12.018",
-      "doiUrl": "https://doi.org/10.1016/j.culher.2026.12.018",
-      "articleUrl": "https://doi.org/10.1016/j.culher.2026.12.018",
+      "doi": "10.1016/j.culher.2026.12.008",
+      "doiUrl": "https://doi.org/10.1016/j.culher.2026.12.008",
+      "articleUrl": "https://doi.org/10.1016/j.culher.2026.12.008",
       "journalUrl": "https://www.sciencedirect.com/journal/journal-of-cultural-heritage",
-      "openAccessUrl": "https://doi.org/10.1016/j.culher.2026.12.018",
+      "openAccessUrl": "https://doi.org/10.1016/j.culher.2026.12.008",
       "openAccessPdfUrl": null,
       "openAccessStatus": "hybrid",
       "volume": "83",
@@ -54223,8 +54515,8 @@
       "abstract": null,
       "topics": [
         "Cultural Heritage Materials Analysis",
-        "Building materials and conservation",
-        "Mineralogy and Gemology Studies"
+        "Historical Art and Architecture Studies",
+        "Conservation Techniques and Studies"
       ],
       "metadataSources": [
         "OpenAlex"
@@ -54239,6 +54531,153 @@
         "methodSignals": [],
         "humanitiesSignals": [
           "heritage, memory, or collections"
+        ],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": false,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7255044116",
+      "title": "Integrating plaster stratigraphy and multi-analytical characterisation in the Mosque of Old Dongola: continuity across the Christian–Islamic transition",
+      "authors": [
+        "Magdalena Skarżyńska",
+        "Dorota Dzierzbicka",
+        "Elżbieta Jeżewska"
+      ],
+      "publicationDate": "2026-12-29",
+      "journal": "Journal of Cultural Heritage",
+      "issn": "1296-2074",
+      "quartile": "Q1",
+      "sjrYear": 2024,
+      "feed": "digital-humanities",
+      "doi": "10.1016/j.culher.2026.11.010",
+      "doiUrl": "https://doi.org/10.1016/j.culher.2026.11.010",
+      "articleUrl": "https://doi.org/10.1016/j.culher.2026.11.010",
+      "journalUrl": "https://www.sciencedirect.com/journal/journal-of-cultural-heritage",
+      "openAccessUrl": "https://doi.org/10.1016/j.culher.2026.11.010",
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "hybrid",
+      "volume": "83",
+      "issue": null,
+      "abstract": "The Mosque of Old Dongola preserves a stratified architectural record spanning the Christian–Islamic transition. This study examines the compositional variability of plasters in relation to their stratigraphic position to reconstruct material practices and assess technological continuity across successive phases of use. Stratigraphic fieldwork was combined with multi-analytical investigation of 35 samples from well-preserved multilayer sequences, using optical microscopy, thin-section petrography, X-ray diffraction, SEM–EDX, Raman microspectroscopy, FTIR, GC–MS, and radiocarbon dating of selected organic inclusions. All analysed plasters are earthen and share a clay-rich matrix tempered with quartz, with plant-based organic additives present in many samples. Despite variation in colour and minor mineralogical composition, the plasters display a consistent technological framework based on Nile alluvial sediments and the intentional addition of sand temper. These variations are interpreted primarily as reflecting differences in raw material sources rather than changes in plaster-production technology. Stratigraphic sequences document repeated cycles of replastering, whitewashing, and repainting, allowing five phases of wall-finish development to be distinguished from the primary Christian painted programme through the Islamic phase and later interventions. The results demonstrate technological continuity in plaster production across the Christian–Islamic transition, with changes occurring primarily in surface treatment and visual expression rather than the underlying material technology. This persistence of local construction practices, despite changes in function and symbolic meaning, provides a material basis for interpreting long-term architectural transformation and contributes to the understanding and conservation of stratified heritage.",
+      "topics": [
+        "Cultural Heritage Materials Analysis",
+        "Building materials and conservation",
+        "Hygrothermal properties of building materials"
+      ],
+      "metadataSources": [
+        "OpenAlex"
+      ],
+      "relevance": {
+        "score": 40,
+        "reason": "Excluded because no computational-method evidence was found in the available title, abstract, or topics.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "heritage, memory, or collections"
+        ],
+        "methodSignals": [],
+        "humanitiesSignals": [
+          "heritage, memory, or collections"
+        ],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": false,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7255089996",
+      "title": "Navigating the Bourbon reforms with the “distinguished” Carlos María Canales: religious conversion, vagrancy, and nobility in eighteenth-century Spain",
+      "authors": [
+        "Juan Pablo Ardila Falla"
+      ],
+      "publicationDate": "2026-12-29",
+      "journal": "Journal of Social History",
+      "issn": "0022-4529",
+      "quartile": "Q1",
+      "sjrYear": 2024,
+      "feed": "ai-history",
+      "doi": "10.1093/jsh/shag065",
+      "doiUrl": "https://doi.org/10.1093/jsh/shag065",
+      "articleUrl": "https://doi.org/10.1093/jsh/shag065",
+      "journalUrl": "https://academic.oup.com/jsh",
+      "openAccessUrl": null,
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "closed",
+      "volume": null,
+      "issue": null,
+      "abstract": "The article explores the life of Carlos María Canales, a convert, traveler, and vagrant. Canales, who was originally from the Ottoman Empire, traveled across Spain in the second half of the eighteenth century, asking for food, lodging, and charity. After some time, he even began demanding of the towns and cities he visited a fixed fee of thirty reales. Canales and many of those who came into contact with him believed that he deserved such allowances on account of his religious conversion and his alleged noble status. All of this happened while the Spanish Crown aspired to eradicate vagrancy and bring about a “useful” and productive vassal. Through Canales’ many letters, passports, and certificates, we are able to explore the many challenges and shortcomings that Bourbon reformers faced in their efforts to transform society’s conceptions of honor and work. The article argues that Spanish society responded to the Bourbons’ efforts to transform Spanish values and identity with a mishmash of tacit defiance and calculated compliance. Canales’ life brings to light a split between different levels of culture and draws our attention to a form of cultural inertia among Spanish society. Likewise, Canales’ case is revealing of how charity conferred contributors and recipients with status and a sense of belonging to their local community and to the broader Spanish nation. This was particularly true in a context in which many Spaniards celebrated the Crown’s alleged victory over Islam, and many began to hold more welcoming views toward Muslim converts.",
+      "topics": [
+        "Medieval and Early Modern Iberia",
+        "Historical Studies on Spain",
+        "Sephardic Jews and Inquisition Studies"
+      ],
+      "metadataSources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 32,
+        "reason": "Excluded because no computational-method evidence was found in the available title, abstract, or topics.",
+        "signals": [
+          "AI & LLMs in History venue",
+          "historical period or archaeology"
+        ],
+        "methodSignals": [],
+        "humanitiesSignals": [
+          "historical period or archaeology"
+        ],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": false,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7255098768",
+      "title": "Slavery, Sexuality, Feminized Work, and the Law in Nineteenth-Century Cuba",
+      "authors": [
+        "Adriana Chira",
+        "María de los Ángeles Meriño Fuentes",
+        "Aisnara Perera Díaz"
+      ],
+      "publicationDate": "2026-12-29",
+      "journal": "Past & Present",
+      "issn": "0031-2746",
+      "quartile": "Q1",
+      "sjrYear": 2024,
+      "feed": "ai-history",
+      "doi": "10.1093/pastj/gtag039",
+      "doiUrl": "https://doi.org/10.1093/pastj/gtag039",
+      "articleUrl": "https://doi.org/10.1093/pastj/gtag039",
+      "journalUrl": "https://academic.oup.com/past",
+      "openAccessUrl": null,
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "closed",
+      "volume": null,
+      "issue": null,
+      "abstract": "This article compares deflowering (estupro) lawsuits filed by enslaved and free women in several cities of Cuba during the first half of the nineteenth century. Free women filed criminal claims, framing deflowering as an assault on family honour and seeking compensation that would flow to their lineages. Enslaved women were denied the right to demand honour and lineage. Confined to civil jurisdiction, which was designed to adjudicate conflicts over persons and property, they made a distinctive claim. The enslaved plaintiffs asked for the enforcement of an individual promise of freedom, with compensation running to themselves as individuals. They claimed that they possessed themselves enough that when they were deflowered, something had been taken from them, which the courts should recognize and compensate. The legal vocabulary available to them was that of self-preservation, or the negative right to not be morally harmed. But the women and their counsel expanded it towards something closer to self-possession. They asserted that their body and feminized labour (including sexuality) belonged to them as individuals, and that value extracted from them left behind a debt. Deflowering lawsuits filed by enslaved women are unique. Cuba likely became a focal point for such litigation because the culture of manumission through self-purchase made enslaved people acutely aware of the value of their labour. The limited legal openings, which closed down for estupro claims during the 1830s, yielded another development: enslaved women filed suits against men other than their owners, claiming a legal personhood beyond the enslaver/enslaved relationship.",
+      "topics": [
+        "Colonialism, slavery, and trade",
+        "Cuban History and Society",
+        "Medieval and Early Modern Justice"
+      ],
+      "metadataSources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 32,
+        "reason": "Excluded because no computational-method evidence was found in the available title, abstract, or topics.",
+        "signals": [
+          "AI & LLMs in History venue",
+          "historical period or archaeology"
+        ],
+        "methodSignals": [],
+        "humanitiesSignals": [
+          "historical period or archaeology"
         ],
         "emotionSignals": [],
         "emotionQualifies": false,
@@ -54727,7 +55166,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14122",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14122",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14122/11573",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -54781,7 +55220,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14164",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14164",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14164/11606",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -54882,7 +55321,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14167",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14167",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14167/11609",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -54932,7 +55371,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14162",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14162",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14162/11604",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -54981,7 +55420,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14160",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14160",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14160/11602",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -55006,6 +55445,50 @@
           "NLP or text-as-data method"
         ],
         "humanitiesSignals": [],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": false,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "doi:10.5617/dhnbpub.14150",
+      "title": "Ontic Resonance",
+      "authors": [
+        "Anna Pouline Brogaard",
+        "Katrine Laigaard Baunvig"
+      ],
+      "publicationDate": "2026-12-24",
+      "journal": "DHNB Publications",
+      "issn": "2704-1441",
+      "quartile": "Specialist",
+      "sjrYear": null,
+      "feed": "digital-humanities",
+      "doi": "10.5617/dhnbpub.14150",
+      "doiUrl": "https://doi.org/10.5617/dhnbpub.14150",
+      "articleUrl": "https://doi.org/10.5617/dhnbpub.14150",
+      "journalUrl": "https://journals.uio.no/dhnbpub",
+      "openAccessUrl": null,
+      "openAccessPdfUrl": null,
+      "openAccessStatus": null,
+      "volume": "8",
+      "issue": "3",
+      "abstract": "In the hymns of the Danish theologian and poet N. F. S. Grundtvig, singing connects the congregation’s present act of worship with a world of earthly and heavenly voices. We examine this relation, which we call ontic resonance, through Quantitative Close Reading (QCR). The method makes contextual interpretations explicit in an annotation framework and compares their distribution across texts. Our material comprises 401 hymns from Grundtvig’s Sang-Værk til den Danske Kirke (1837) and 254 Grundtvig hymns in Den Danske Salmebog (2003). Song terms occur in 334 of these 655 corpus entries. Within this group, the annotations and selected close readings show how collective singing relates human voices to angelic and avian song. The comparison between collections reveals a stronger emphasis on the affirmation of earthly life in the modern hymnal. Together, these findings illuminate how song joins the hymn’s ritual performance to its cosmological imagination.",
+      "topics": [],
+      "metadataSources": [
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 40,
+        "reason": "Excluded because no computational-method evidence was found in the available title, abstract, or topics.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "heritage, memory, or collections"
+        ],
+        "methodSignals": [],
+        "humanitiesSignals": [
+          "heritage, memory, or collections"
+        ],
         "emotionSignals": [],
         "emotionQualifies": false,
         "qualifies": false,
@@ -55080,7 +55563,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14133",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14133",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14133/11582",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -55128,7 +55611,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14137",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14137",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14137/11586",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -55157,6 +55640,59 @@
           "named emotion or affective state"
         ],
         "emotionQualifies": true,
+        "qualifies": false,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7254157391",
+      "title": "Posit-ARCHE: A hybrid indoor-outdoor localisation and tracking framework for digital museum applications",
+      "authors": [
+        "Joaquim Puiggalí Tesouro",
+        "Ramón Fabregat",
+        "Joan Puiggalí",
+        "Teodor Jové"
+      ],
+      "publicationDate": "2026-12-23",
+      "journal": "Digital Applications in Archaeology and Cultural Heritage",
+      "issn": "2212-0548",
+      "quartile": "Q1",
+      "sjrYear": 2024,
+      "feed": "digital-humanities",
+      "doi": "10.1016/j.daach.2026.e00638",
+      "doiUrl": "https://doi.org/10.1016/j.daach.2026.e00638",
+      "articleUrl": "https://doi.org/10.1016/j.daach.2026.e00638",
+      "journalUrl": "https://www.sciencedirect.com/journal/digital-applications-in-archaeology-and-cultural-heritage",
+      "openAccessUrl": "https://doi.org/10.1016/j.daach.2026.e00638",
+      "openAccessPdfUrl": "https://www.sciencedirect.com/science/article/pii/S2212054826001451/pdf",
+      "openAccessStatus": "hybrid",
+      "volume": "44",
+      "issue": null,
+      "abstract": "Digital technologies are increasingly used in museums to support heritage interpretation and enhance visitor experiences. However, continuous location-aware services across heritage sites combining indoor and outdoor spaces remain challenging, because no single positioning technology performs reliably in both. This paper presents Posit-ARCHE, a hybrid indoor-outdoor localization framework integrated into the Motiv-ARCHE platform. It combines Bluetooth Low Energy (BLE) indoors with GNSS outdoors, enabling continuous visitor localization and trajectory reconstruction. The framework was deployed at the Museu d'Història Medieval de la Cúria-Presó in Castelló d'Empúries, Spain. In a pilot, the authors calibrated and verified the beacon deployment, and four independent participants produced 144 room-level observations. The evaluation achieved 100% room-level classification accuracy (a classification metric, not a positioning error), no oscillations between indoor and outdoor modes, and consistent visitor tracking under the tested conditions. The framework shows potential for context-aware museum applications, supporting content activation, visitor behavior analysis and heritage interpretation.",
+      "topics": [
+        "Indoor and Outdoor Localization Technologies",
+        "Museums and Cultural Heritage",
+        "Human Mobility and Location-Based Analysis"
+      ],
+      "metadataSources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 55,
+        "reason": "Excluded because no computational-method evidence was found in the available title, abstract, or topics.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "heritage, memory, or collections",
+          "historical period or archaeology"
+        ],
+        "methodSignals": [],
+        "humanitiesSignals": [
+          "heritage, memory, or collections",
+          "historical period or archaeology"
+        ],
+        "emotionSignals": [],
+        "emotionQualifies": false,
         "qualifies": false,
         "classifier": "rules-v3"
       }
@@ -66818,52 +67354,6 @@
       "openAccessPdfUrl": null,
       "openAccessStatus": null,
       "volume": "43",
-      "issue": null,
-      "abstract": null,
-      "topics": [],
-      "metadataSources": [
-        "Crossref"
-      ],
-      "relevance": {
-        "score": 40,
-        "reason": "Excluded because no computational-method evidence was found in the available title, abstract, or topics.",
-        "signals": [
-          "Digital & Computational Humanities venue",
-          "heritage, memory, or collections"
-        ],
-        "methodSignals": [],
-        "humanitiesSignals": [
-          "heritage, memory, or collections"
-        ],
-        "emotionSignals": [],
-        "emotionQualifies": false,
-        "qualifies": false,
-        "classifier": "rules-v3"
-      }
-    },
-    {
-      "id": "doi:10.1016/j.daach.2026.e00638",
-      "title": "Posit-ARCHE: A Hybrid Indoor-Outdoor Localization and Tracking Framework for Digital Museum Applications",
-      "authors": [
-        "Joaquim Puiggalí Tesouro",
-        "Ramón Fabregat",
-        "Joan Puiggalí Allepuz",
-        "Teodor Jové"
-      ],
-      "publicationDate": "2026-12-01",
-      "journal": "Digital Applications in Archaeology and Cultural Heritage",
-      "issn": "2212-0548",
-      "quartile": "Q1",
-      "sjrYear": 2024,
-      "feed": "digital-humanities",
-      "doi": "10.1016/j.daach.2026.e00638",
-      "doiUrl": "https://doi.org/10.1016/j.daach.2026.e00638",
-      "articleUrl": "https://doi.org/10.1016/j.daach.2026.e00638",
-      "journalUrl": "https://www.sciencedirect.com/journal/digital-applications-in-archaeology-and-cultural-heritage",
-      "openAccessUrl": null,
-      "openAccessPdfUrl": null,
-      "openAccessStatus": null,
-      "volume": null,
       "issue": null,
       "abstract": null,
       "topics": [],

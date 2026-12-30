@@ -1,138 +1,138 @@
 {
- "updated": "2026-12-29",
- "papersUpdated": "2026-12-29",
+ "updated": "2026-12-30",
+ "papersUpdated": "2026-12-30",
  "venues": [
   {
    "source": "ADHO",
    "region": "Worldwide",
    "url": "https://adho.org/feed/",
-   "success": "2026-12-29",
+   "success": "2026-12-30",
    "error": false
   },
   {
    "source": "European Association for Digital Humanities",
    "region": "Europe",
    "url": "https://eadh.org/rss.xml",
-   "success": "2026-12-29",
+   "success": "2026-12-30",
    "error": false
   },
   {
    "source": "EADH Topics",
    "region": "Europe",
    "url": "https://lists.digitalhumanities.org/archives/list/eadh-topics@lists.digitalhumanities.org/feed/",
-   "success": "2026-12-29",
+   "success": "2026-12-30",
    "error": false
   },
   {
    "source": "Association for Computers and the Humanities",
    "region": "North America",
    "url": "https://ach.org/rss.xml",
-   "success": "2026-12-29",
+   "success": "2026-12-30",
    "error": false
   },
   {
    "source": "Canadian Society for Digital Humanities",
    "region": "North America",
    "url": "https://csdh-schn.ca/feed/",
-   "success": "2026-12-29",
+   "success": "2026-12-30",
    "error": false
   },
   {
    "source": "DHNB",
    "region": "Europe",
    "url": "https://dhnb.eu/feed/",
-   "success": "2026-12-29",
+   "success": "2026-12-30",
    "error": false
   },
   {
    "source": "AIUCD",
    "region": "Europe",
    "url": "https://www.aiucd.it/feed/",
-   "success": "2026-12-29",
+   "success": "2026-12-30",
    "error": false
   },
   {
    "source": "DHd Blog",
    "region": "Europe",
    "url": "https://dhd-blog.org/blog/rss.xml",
-   "success": "2026-12-29",
+   "success": "2026-12-30",
    "error": false
   },
   {
    "source": "Japanese Association for Digital Humanities",
    "region": "Asia",
    "url": "https://www.jadh.org/rss.xml",
-   "success": "2026-12-29",
+   "success": "2026-12-30",
    "error": false
   },
   {
    "source": "Taiwanese Association for Digital Humanities",
    "region": "Asia",
    "url": "https://tadh.org.tw/feed/",
-   "success": "2026-12-29",
+   "success": "2026-12-30",
    "error": false
   },
   {
    "source": "DHASA",
    "region": "Africa",
    "url": "https://lists.digitalhumanities.org/archives/list/dhasa@lists.digitalhumanities.org/feed/",
-   "success": "2026-12-29",
+   "success": "2026-12-30",
    "error": false
   },
   {
    "source": "Australasian Association for Digital Humanities",
    "region": "Oceania",
    "url": "https://aa-dh.org/feed.xml",
-   "success": "2026-12-29",
+   "success": "2026-12-30",
    "error": false
   },
   {
    "source": "Red de Humanidades Digitales",
    "region": "Latin America",
    "url": "https://humanidadesdigitales.net/feed/",
-   "success": "2026-12-29",
+   "success": "2026-12-30",
    "error": false
   },
   {
    "source": "Programming Historian",
    "region": "Worldwide",
    "url": "https://programminghistorian.org/feed.xml",
-   "success": "2026-12-29",
+   "success": "2026-12-30",
    "error": false
   },
   {
    "source": "Zotero",
    "region": "Worldwide",
    "url": "https://www.zotero.org/blog/feed/",
-   "success": "2026-12-29",
+   "success": "2026-12-30",
    "error": false
   },
   {
    "source": "Digital Humanities Now",
    "region": "Worldwide",
    "url": "https://digitalhumanitiesnow.org/feed/",
-   "success": "2026-12-29",
+   "success": "2026-12-30",
    "error": false
   },
   {
    "source": "Digital Humanities Now",
    "region": "Worldwide",
    "url": "https://digitalhumanitiesnow.org/category/news/feed/",
-   "success": "2026-12-29",
+   "success": "2026-12-30",
    "error": false
   },
   {
    "source": "Digital Humanities Now",
    "region": "Worldwide",
    "url": "https://digitalhumanitiesnow.org/category/news/cfp/feed/",
-   "success": "2026-12-29",
+   "success": "2026-12-30",
    "error": false
   },
   {
    "source": "Digital Humanities Now",
    "region": "Worldwide",
    "url": "https://digitalhumanitiesnow.org/category/news/job/feed/",
-   "success": "2026-12-29",
+   "success": "2026-12-30",
    "error": false
   },
   {
@@ -141,7 +141,7 @@
    "parser": "chr",
    "url": "https://2027.computational-humanities-research.org/programme_full/",
    "start": "2027-01-05",
-   "success": "2026-12-29",
+   "success": "2026-12-30",
    "error": false
   },
   {
@@ -150,7 +150,7 @@
    "parser": "tei",
    "url": "https://zenodo.org/records/22656106",
    "record": 22656106,
-   "success": "2026-12-29",
+   "success": "2026-12-30",
    "error": false
   },
   {
@@ -158,7 +158,7 @@
    "region": "Worldwide",
    "parser": "acl",
    "url": "https://aclanthology.org/venues/latechclfl/",
-   "success": "2026-12-29",
+   "success": "2026-12-30",
    "error": false
   }
  ],
@@ -1731,17 +1731,6 @@
    "signals": [
     "digital knowledge infrastructure"
    ]
-  },
-  {
-   "id": "0c852590856aebc0a8cf",
-   "kind": "article",
-   "title": "Non-Canonical Use of a Historical Dictionary User Data and User Experience",
-   "source": "DHNB Publications",
-   "date": "2026-12-24",
-   "authors": "Sheryl McDonald, Tarrin Wills",
-   "core": true,
-   "url": "https://journals.uio.no/dhnbpub/article/view/14146",
-   "origin": "https://journals.uio.no/dhnbpub"
   },
   {
    "id": "0d00070653600d982022",
@@ -17340,6 +17329,22 @@
    "origin": "https://zenodo.org/records/22656106"
   },
   {
+   "id": "a255288ae02b1d70ea34",
+   "kind": "article",
+   "title": "Luminons: Fragment-Based Interpretation with Large Language Models",
+   "authors": "Lars Gunnarsønn Bagøien Johnsen",
+   "date": "2026-12-24",
+   "source": "DHNB Publications",
+   "url": "https://doi.org/10.5617/dhnbpub.14158",
+   "paperId": "https://openalex.org/W7255080569",
+   "core": true,
+   "signals": [
+    "digital or computational humanities",
+    "AI / ML / LLM method",
+    "NLP or text-as-data method"
+   ]
+  },
+  {
    "id": "a264bb4a7da8762de073",
    "kind": "article",
    "title": "Explicit!: Coding Carceral Censorship and Social Biases in United States Prisons",
@@ -18071,6 +18076,20 @@
    "format": "Long paper abstract",
    "note": "Find this title in the ADHO Book of Abstracts. Metadata from the DH2026 compilation (CC BY 4.0).",
    "origin": "https://zenodo.org/records/22656106"
+  },
+  {
+   "id": "a88079e9708a5e0cbdba",
+   "kind": "article",
+   "title": "Non-Canonical Use of a Historical Dictionary: User Data and User Experience",
+   "authors": "Sheryl McDonald Werronen, Tarrin Wills",
+   "date": "2026-12-24",
+   "source": "DHNB Publications",
+   "url": "https://doi.org/10.5617/dhnbpub.14146",
+   "paperId": "https://openalex.org/W7255057597",
+   "core": true,
+   "signals": [
+    "digital or computational humanities"
+   ]
   },
   {
    "id": "a8a80b1c7ed7b5019e47",
@@ -18969,17 +18988,6 @@
    "paperId": "doi:10.1093/llc/fqag126",
    "core": true,
    "signals": []
-  },
-  {
-   "id": "b0c72d42c88969a780e8",
-   "kind": "article",
-   "title": "How About a Game of Sáhkku? How a Digitised Archive Empowers Treasure Hunting",
-   "source": "DHNB Publications",
-   "date": "2026-12-24",
-   "authors": "Therese Foldvik, Ida Tolgensbakk",
-   "core": true,
-   "url": "https://journals.uio.no/dhnbpub/article/view/14153",
-   "origin": "https://journals.uio.no/dhnbpub"
   },
   {
    "id": "b19a43c3af7169ed03af",
@@ -20829,7 +20837,9 @@
    "paperId": "https://openalex.org/W7254849910",
    "core": true,
    "signals": [
-    "digital or computational humanities"
+    "digital or computational humanities",
+    "AI / ML / LLM method",
+    "digital knowledge infrastructure"
    ]
   },
   {
@@ -22494,17 +22504,6 @@
    "signals": [
     "visual or spatial computing method"
    ]
-  },
-  {
-   "id": "d53cac9d1ac3a37939b5",
-   "kind": "article",
-   "title": "Luminons Fragment-Based Interpretation with Large Language Models",
-   "source": "DHNB Publications",
-   "date": "2026-12-24",
-   "authors": "Lars G. Bagøien Johnsen",
-   "core": true,
-   "url": "https://journals.uio.no/dhnbpub/article/view/14158",
-   "origin": "https://journals.uio.no/dhnbpub"
   },
   {
    "id": "d56aeb2efd31760c731a",
@@ -24487,6 +24486,21 @@
    "signals": [
     "digital or computational humanities",
     "spatial or network method"
+   ]
+  },
+  {
+   "id": "e7d6cafd0903c7152cc5",
+   "kind": "article",
+   "title": "How About a Game of Sáhkku? How a Digitised Archive Empowers Treasure Hunting",
+   "authors": "Therese Foldvik, Ida Tolgensbakk",
+   "date": "2026-12-24",
+   "source": "DHNB Publications",
+   "url": "https://doi.org/10.5617/dhnbpub.14153",
+   "paperId": "https://openalex.org/W7255057430",
+   "core": true,
+   "signals": [
+    "digital or computational humanities",
+    "digital knowledge infrastructure"
    ]
   },
   {
@@ -26763,6 +26777,18 @@
    "signals": []
   },
   {
+   "id": "fbaf584caec8904a0258",
+   "kind": "article",
+   "title": "Ontic Resonance",
+   "authors": "Anna Pouline Brogaard, Katrine Laigaard Baunvig",
+   "date": "2026-12-24",
+   "source": "DHNB Publications",
+   "url": "https://doi.org/10.5617/dhnbpub.14150",
+   "paperId": "doi:10.5617/dhnbpub.14150",
+   "core": true,
+   "signals": []
+  },
+  {
    "id": "fbdc6f37c22c0d782337",
    "kind": "article",
    "title": "The most important affairs of the state are sacrifice and war: digital visualization of the scattered early Zhou epics in the Book of Songs",
@@ -27495,7 +27521,7 @@
    "quartile": "Specialist",
    "year": null,
    "full": true,
-   "publisherChecked": "2026-12-29",
+   "publisherChecked": "2026-12-30",
    "publisherError": false
   },
   {
@@ -27508,7 +27534,7 @@
    "quartile": "Specialist",
    "year": null,
    "full": true,
-   "publisherChecked": "2026-12-29",
+   "publisherChecked": "2026-12-30",
    "publisherError": false
   },
   {
@@ -27532,7 +27558,7 @@
    "quartile": "Specialist",
    "year": null,
    "full": true,
-   "publisherChecked": "2026-12-29",
+   "publisherChecked": "2026-12-30",
    "publisherError": false
   },
   {
@@ -27545,7 +27571,7 @@
    "quartile": "Specialist",
    "year": null,
    "full": true,
-   "publisherChecked": "2026-12-29",
+   "publisherChecked": "2026-12-30",
    "publisherError": false
   }
  ]
