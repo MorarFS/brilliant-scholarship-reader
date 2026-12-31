@@ -1,138 +1,138 @@
 {
- "updated": "2026-12-30",
- "papersUpdated": "2026-12-30",
+ "updated": "2026-12-31",
+ "papersUpdated": "2026-12-31",
  "venues": [
   {
    "source": "ADHO",
    "region": "Worldwide",
    "url": "https://adho.org/feed/",
-   "success": "2026-12-30",
+   "success": "2026-12-31",
    "error": false
   },
   {
    "source": "European Association for Digital Humanities",
    "region": "Europe",
    "url": "https://eadh.org/rss.xml",
-   "success": "2026-12-30",
+   "success": "2026-12-31",
    "error": false
   },
   {
    "source": "EADH Topics",
    "region": "Europe",
    "url": "https://lists.digitalhumanities.org/archives/list/eadh-topics@lists.digitalhumanities.org/feed/",
-   "success": "2026-12-30",
+   "success": "2026-12-31",
    "error": false
   },
   {
    "source": "Association for Computers and the Humanities",
    "region": "North America",
    "url": "https://ach.org/rss.xml",
-   "success": "2026-12-30",
+   "success": "2026-12-31",
    "error": false
   },
   {
    "source": "Canadian Society for Digital Humanities",
    "region": "North America",
    "url": "https://csdh-schn.ca/feed/",
-   "success": "2026-12-30",
+   "success": "2026-12-31",
    "error": false
   },
   {
    "source": "DHNB",
    "region": "Europe",
    "url": "https://dhnb.eu/feed/",
-   "success": "2026-12-30",
+   "success": "2026-12-31",
    "error": false
   },
   {
    "source": "AIUCD",
    "region": "Europe",
    "url": "https://www.aiucd.it/feed/",
-   "success": "2026-12-30",
+   "success": "2026-12-31",
    "error": false
   },
   {
    "source": "DHd Blog",
    "region": "Europe",
    "url": "https://dhd-blog.org/blog/rss.xml",
-   "success": "2026-12-30",
+   "success": "2026-12-31",
    "error": false
   },
   {
    "source": "Japanese Association for Digital Humanities",
    "region": "Asia",
    "url": "https://www.jadh.org/rss.xml",
-   "success": "2026-12-30",
+   "success": "2026-12-31",
    "error": false
   },
   {
    "source": "Taiwanese Association for Digital Humanities",
    "region": "Asia",
    "url": "https://tadh.org.tw/feed/",
-   "success": "2026-12-30",
+   "success": "2026-12-31",
    "error": false
   },
   {
    "source": "DHASA",
    "region": "Africa",
    "url": "https://lists.digitalhumanities.org/archives/list/dhasa@lists.digitalhumanities.org/feed/",
-   "success": "2026-12-30",
+   "success": "2026-12-31",
    "error": false
   },
   {
    "source": "Australasian Association for Digital Humanities",
    "region": "Oceania",
    "url": "https://aa-dh.org/feed.xml",
-   "success": "2026-12-30",
+   "success": "2026-12-31",
    "error": false
   },
   {
    "source": "Red de Humanidades Digitales",
    "region": "Latin America",
    "url": "https://humanidadesdigitales.net/feed/",
-   "success": "2026-12-30",
+   "success": "2026-12-31",
    "error": false
   },
   {
    "source": "Programming Historian",
    "region": "Worldwide",
    "url": "https://programminghistorian.org/feed.xml",
-   "success": "2026-12-30",
+   "success": "2026-12-31",
    "error": false
   },
   {
    "source": "Zotero",
    "region": "Worldwide",
    "url": "https://www.zotero.org/blog/feed/",
-   "success": "2026-12-30",
+   "success": "2026-12-31",
    "error": false
   },
   {
    "source": "Digital Humanities Now",
    "region": "Worldwide",
    "url": "https://digitalhumanitiesnow.org/feed/",
-   "success": "2026-12-30",
+   "success": "2026-12-31",
    "error": false
   },
   {
    "source": "Digital Humanities Now",
    "region": "Worldwide",
    "url": "https://digitalhumanitiesnow.org/category/news/feed/",
-   "success": "2026-12-30",
+   "success": "2026-12-31",
    "error": false
   },
   {
    "source": "Digital Humanities Now",
    "region": "Worldwide",
    "url": "https://digitalhumanitiesnow.org/category/news/cfp/feed/",
-   "success": "2026-12-30",
+   "success": "2026-12-31",
    "error": false
   },
   {
    "source": "Digital Humanities Now",
    "region": "Worldwide",
    "url": "https://digitalhumanitiesnow.org/category/news/job/feed/",
-   "success": "2026-12-30",
+   "success": "2026-12-31",
    "error": false
   },
   {
@@ -141,7 +141,7 @@
    "parser": "chr",
    "url": "https://2027.computational-humanities-research.org/programme_full/",
    "start": "2027-01-05",
-   "success": "2026-12-30",
+   "success": "2026-12-31",
    "error": false
   },
   {
@@ -150,7 +150,7 @@
    "parser": "tei",
    "url": "https://zenodo.org/records/22656106",
    "record": 22656106,
-   "success": "2026-12-30",
+   "success": "2026-12-31",
    "error": false
   },
   {
@@ -158,7 +158,7 @@
    "region": "Worldwide",
    "parser": "acl",
    "url": "https://aclanthology.org/venues/latechclfl/",
-   "success": "2026-12-30",
+   "success": "2026-12-31",
    "error": false
   }
  ],
@@ -7575,17 +7575,6 @@
    "origin": "https://zenodo.org/records/22656106"
   },
   {
-   "id": "44f969fc815df89963d6",
-   "kind": "article",
-   "title": "Ontic Resonance A Quantitative Close Reading of Song Terms in Grundtvig’s Hymns",
-   "source": "DHNB Publications",
-   "date": "2026-12-24",
-   "authors": "Anna Pouline Brogaard, Katrine Laigaard Baunvig",
-   "core": true,
-   "url": "https://journals.uio.no/dhnbpub/article/view/14150",
-   "origin": "https://journals.uio.no/dhnbpub"
-  },
-  {
    "id": "450152d6bcb766decb43",
    "kind": "article",
    "title": "Large-scale study of text–image layout in twentieth-century periodicals – As a reaction to the absence of archival documents",
@@ -10257,17 +10246,6 @@
    ]
   },
   {
-   "id": "5ea1111df5081cd25424",
-   "kind": "article",
-   "title": "Molecules of a Story Community Detection in PMI-weighted Narrative Networks",
-   "source": "DHNB Publications",
-   "date": "2026-12-24",
-   "authors": "Kasper Fyhn, Rebekah Baglini",
-   "core": true,
-   "url": "https://journals.uio.no/dhnbpub/article/view/14147",
-   "origin": "https://journals.uio.no/dhnbpub"
-  },
-  {
    "id": "5eb7101e532f03f19790",
    "kind": "article",
    "title": "Quantifying Relevance in Art Exhibition Systems at the Turn of the Twentieth Century: A Case Study of a Cultural Network Approach",
@@ -11893,6 +11871,21 @@
    "signals": [
     "AI / ML / LLM method",
     "OCR / HTR method"
+   ]
+  },
+  {
+   "id": "6e9b389d43faeec77a05",
+   "kind": "article",
+   "title": "Conversational Generative AI in Historical Research: Prompt-Based Mediation in the Analysis of the Jiahe Certificates (235–236 CE)",
+   "authors": "Yi-Der Lin",
+   "date": "2026-12-30",
+   "source": "Digital Studies / Le champ numérique",
+   "url": "https://doi.org/10.16995/dscn.26571",
+   "paperId": "https://openalex.org/W7220862897",
+   "core": true,
+   "signals": [
+    "digital or computational humanities",
+    "AI / ML / LLM method"
    ]
   },
   {
@@ -16504,17 +16497,6 @@
    ]
   },
   {
-   "id": "9a9760ef64853fc6b616",
-   "kind": "article",
-   "title": "“Audio-visual Teaching” Synchronization in U.S. and Swedish Children’s Television from the 1970s",
-   "source": "DHNB Publications",
-   "date": "2026-12-24",
-   "authors": "Johan Malmstedt",
-   "core": true,
-   "url": "https://journals.uio.no/dhnbpub/article/view/14123",
-   "origin": "https://journals.uio.no/dhnbpub"
-  },
-  {
    "id": "9a97993c21b139a23ae7",
    "kind": "article",
    "title": "Reconstructing Temple D in Agrigento (Italy): Integrated digital methodologies for archaeological research",
@@ -17868,6 +17850,18 @@
     "AI / ML / LLM method",
     "NLP or text-as-data method"
    ]
+  },
+  {
+   "id": "a69fc587977eb8dedf51",
+   "kind": "article",
+   "title": "Introducing the French Train Twitter Corpus (FTTC)",
+   "authors": "Ursula Lutzky, Nicolas Ruytenbeek",
+   "date": "2026-12-30",
+   "source": "Journal of Open Humanities Data",
+   "url": "https://doi.org/10.5334/johd.696",
+   "paperId": "https://openalex.org/W7255235383",
+   "core": true,
+   "signals": []
   },
   {
    "id": "a6e9525556efa3dca2a1",
@@ -19448,6 +19442,21 @@
    "origin": "https://zenodo.org/records/22656106"
   },
   {
+   "id": "b5a768e641322537c935",
+   "kind": "article",
+   "title": "Molecules of a Story: Community Detection in PMI-weighted Narrative Networks",
+   "authors": "Kasper Fyhn, Rebekah Brita Baglini",
+   "date": "2026-12-24",
+   "source": "DHNB Publications",
+   "url": "https://doi.org/10.5617/dhnbpub.14147",
+   "paperId": "https://openalex.org/W7220673172",
+   "core": true,
+   "signals": [
+    "digital or computational humanities",
+    "NLP or text-as-data method"
+   ]
+  },
+  {
    "id": "b5da680b49443394c5a2",
    "kind": "article",
    "title": "ITALMUD: a Computational Terminology of the Italian Translation of the Babylonian Talmud",
@@ -20749,12 +20758,12 @@
   {
    "id": "c444eb0627cdd01388c5",
    "kind": "article",
-   "title": "Developing a Virtual Reality Museum in Unreal Engine 5 Using Existing Models of Shipwrecks",
+   "title": "Developing a virtual reality museum in Unreal Engine 5 using existing models of shipwrecks",
    "authors": "Patrick J. Boyle, Christopher M. Dostal",
-   "date": "2026-12-01",
+   "date": "2026-12-26",
    "source": "Digital Applications in Archaeology and Cultural Heritage",
    "url": "https://doi.org/10.1016/j.daach.2026.e00637",
-   "paperId": "doi:10.1016/j.daach.2026.e00637",
+   "paperId": "https://openalex.org/W7254782483",
    "core": false,
    "signals": [
     "visual or spatial computing method"
@@ -26445,6 +26454,20 @@
    ]
   },
   {
+   "id": "f7edaae21253b721ac3f",
+   "kind": "article",
+   "title": "“Audio-visual Teaching”: Synchronization in U.S. and Swedish Children’s Television from the 1970s",
+   "authors": "Johan Malmstedt",
+   "date": "2026-12-24",
+   "source": "DHNB Publications",
+   "url": "https://doi.org/10.5617/dhnbpub.14123",
+   "paperId": "https://openalex.org/W7255204470",
+   "core": true,
+   "signals": [
+    "AI / ML / LLM method"
+   ]
+  },
+  {
    "id": "f80d4cb51b85fecf21ae",
    "kind": "paper",
    "source": "Computational Humanities Research 2027",
@@ -26779,14 +26802,16 @@
   {
    "id": "fbaf584caec8904a0258",
    "kind": "article",
-   "title": "Ontic Resonance",
-   "authors": "Anna Pouline Brogaard, Katrine Laigaard Baunvig",
+   "title": "Ontic Resonance: A Quantitative Close Reading of Song Terms in Grundtvig’s Hymns",
+   "authors": "Anna Pouline Brogaard, Katrine Frøkjær Baunvig",
    "date": "2026-12-24",
    "source": "DHNB Publications",
    "url": "https://doi.org/10.5617/dhnbpub.14150",
-   "paperId": "doi:10.5617/dhnbpub.14150",
+   "paperId": "https://openalex.org/W7255203005",
    "core": true,
-   "signals": []
+   "signals": [
+    "digital or computational humanities"
+   ]
   },
   {
    "id": "fbdc6f37c22c0d782337",
@@ -27521,7 +27546,7 @@
    "quartile": "Specialist",
    "year": null,
    "full": true,
-   "publisherChecked": "2026-12-30",
+   "publisherChecked": "2026-12-31",
    "publisherError": false
   },
   {
@@ -27534,7 +27559,7 @@
    "quartile": "Specialist",
    "year": null,
    "full": true,
-   "publisherChecked": "2026-12-30",
+   "publisherChecked": "2026-12-31",
    "publisherError": false
   },
   {
@@ -27558,7 +27583,7 @@
    "quartile": "Specialist",
    "year": null,
    "full": true,
-   "publisherChecked": "2026-12-30",
+   "publisherChecked": "2026-12-31",
    "publisherError": false
   },
   {
@@ -27571,7 +27596,7 @@
    "quartile": "Specialist",
    "year": null,
    "full": true,
-   "publisherChecked": "2026-12-30",
+   "publisherChecked": "2026-12-31",
    "publisherError": false
   }
  ]

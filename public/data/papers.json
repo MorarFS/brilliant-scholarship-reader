@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-30T14:34:12+00:00",
+  "generatedAt": "2026-12-31T14:44:16+00:00",
   "windowStart": "2025-01-01",
-  "windowEnd": "2026-12-30",
+  "windowEnd": "2026-12-31",
   "journalCount": 26,
   "sjrYear": 2024,
   "sourceCounts": {
-    "OpenAlex": 659,
-    "Crossref": 745
+    "OpenAlex": 661,
+    "Crossref": 746
   },
   "feedCounts": {
-    "digital-humanities": 761,
+    "digital-humanities": 762,
     "ai-history": 11
   },
-  "emotionFeedCount": 170,
+  "emotionFeedCount": 171,
   "audit": {
-    "candidateCount": 4797,
-    "historyIncludedCount": 772,
-    "emotionIncludedCount": 170,
-    "unreviewedCount": 4025,
+    "candidateCount": 4803,
+    "historyIncludedCount": 773,
+    "emotionIncludedCount": 171,
+    "unreviewedCount": 4030,
     "definition": "Every available article record from each configured ISSN, retained when it does not pass the history rule so it can be inspected instead of silently discarded."
   },
   "journals": [
@@ -191,8 +191,8 @@
       "inclusionBasis": "sjr-q1",
       "resultCount": 72,
       "emotionResultCount": 16,
-      "candidateCount": 505,
-      "unreviewedCount": 433,
+      "candidateCount": 506,
+      "unreviewedCount": 434,
       "knownIssueCount": 13
     },
     {
@@ -289,8 +289,8 @@
       "inclusionBasis": "sjr-q1",
       "resultCount": 1,
       "emotionResultCount": 0,
-      "candidateCount": 76,
-      "unreviewedCount": 75,
+      "candidateCount": 77,
+      "unreviewedCount": 76,
       "knownIssueCount": 7
     },
     {
@@ -369,8 +369,8 @@
       "inclusionBasis": "sjr-q1",
       "resultCount": 0,
       "emotionResultCount": 0,
-      "candidateCount": 189,
-      "unreviewedCount": 189,
+      "candidateCount": 190,
+      "unreviewedCount": 190,
       "knownIssueCount": 8
     },
     {
@@ -427,9 +427,9 @@
       "qualificationNote": "Specialist publisher of humanities data papers",
       "inclusionBasis": "specialist",
       "resultCount": 17,
-      "emotionResultCount": 3,
-      "candidateCount": 245,
-      "unreviewedCount": 228,
+      "emotionResultCount": 4,
+      "candidateCount": 246,
+      "unreviewedCount": 229,
       "knownIssueCount": 3
     },
     {
@@ -521,10 +521,10 @@
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "qualificationNote": "Peer-reviewed proceedings and special issues from the Nordic and Baltic region",
       "inclusionBasis": "specialist",
-      "resultCount": 53,
+      "resultCount": 54,
       "emotionResultCount": 12,
-      "candidateCount": 111,
-      "unreviewedCount": 58,
+      "candidateCount": 113,
+      "unreviewedCount": 59,
       "knownIssueCount": 7
     }
   ],
@@ -632,6 +632,58 @@
         "methodSignals": [
           "visual or spatial computing method",
           "digital knowledge infrastructure"
+        ],
+        "humanitiesSignals": [
+          "heritage, memory, or collections"
+        ],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": true,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7254782483",
+      "title": "Developing a virtual reality museum in Unreal Engine 5 using existing models of shipwrecks",
+      "authors": [
+        "Patrick J. Boyle",
+        "Christopher M. Dostal"
+      ],
+      "publicationDate": "2026-12-26",
+      "journal": "Digital Applications in Archaeology and Cultural Heritage",
+      "issn": "2212-0548",
+      "quartile": "Q1",
+      "sjrYear": 2024,
+      "feed": "digital-humanities",
+      "doi": "10.1016/j.daach.2026.e00637",
+      "doiUrl": "https://doi.org/10.1016/j.daach.2026.e00637",
+      "articleUrl": "https://doi.org/10.1016/j.daach.2026.e00637",
+      "journalUrl": "https://www.sciencedirect.com/journal/digital-applications-in-archaeology-and-cultural-heritage",
+      "openAccessUrl": null,
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "closed",
+      "volume": "44",
+      "issue": null,
+      "abstract": null,
+      "topics": [
+        "3D Surveying and Cultural Heritage",
+        "Virtual Reality Applications and Impacts",
+        "Image Processing and 3D Reconstruction"
+      ],
+      "metadataSources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 62,
+        "reason": "Matched computational evidence (visual or spatial computing method) and humanities evidence (heritage, memory, or collections) in the Digital & Computational Humanities feed.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "visual or spatial computing method",
+          "heritage, memory, or collections"
+        ],
+        "methodSignals": [
+          "visual or spatial computing method"
         ],
         "humanitiesSignals": [
           "heritage, memory, or collections"
@@ -1127,7 +1179,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14153",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14153",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14153/11595",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -1184,7 +1236,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14158",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14158",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14158/11600",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -1411,7 +1463,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14146",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14146",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14146/11587",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -1816,6 +1868,58 @@
         "Digital Humanities and Scholarship",
         "Publishing and Scholarly Communication",
         "Library Science and Information Systems"
+      ],
+      "metadataSources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 78,
+        "reason": "Matched computational evidence (digital or computational humanities) and humanities evidence (heritage, memory, or collections) in the Digital & Computational Humanities feed.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "digital or computational humanities",
+          "heritage, memory, or collections"
+        ],
+        "methodSignals": [
+          "digital or computational humanities"
+        ],
+        "humanitiesSignals": [
+          "heritage, memory, or collections"
+        ],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": true,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7255203005",
+      "title": "Ontic Resonance: A Quantitative Close Reading of Song Terms in Grundtvig’s Hymns",
+      "authors": [
+        "Anna Pouline Brogaard",
+        "Katrine Frøkjær Baunvig"
+      ],
+      "publicationDate": "2026-12-24",
+      "journal": "DHNB Publications",
+      "issn": "2704-1441",
+      "quartile": "Specialist",
+      "sjrYear": null,
+      "feed": "digital-humanities",
+      "doi": "10.5617/dhnbpub.14150",
+      "doiUrl": "https://doi.org/10.5617/dhnbpub.14150",
+      "articleUrl": "https://doi.org/10.5617/dhnbpub.14150",
+      "journalUrl": "https://journals.uio.no/dhnbpub",
+      "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14150",
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "diamond",
+      "volume": "8",
+      "issue": "3",
+      "abstract": "In the hymns of the Danish theologian and poet N. F. S. Grundtvig, singing connects the congregation’s present act of worship with a world of earthly and heavenly voices. We examine this relation, which we call ontic resonance, through Quantitative Close Reading (QCR). The method makes contextual interpretations explicit in an annotation framework and compares their distribution across texts. Our material comprises 401 hymns from Grundtvig’s Sang-Værk til den Danske Kirke (1837) and 254 Grundtvig hymns in Den Danske Salmebog (2003). Song terms occur in 334 of these 655 corpus entries. Within this group, the annotations and selected close readings show how collective singing relates human voices to angelic and avian song. The comparison between collections reveals a stronger emphasis on the affirmation of earthly life in the modern hymnal. Together, these findings illuminate how song joins the hymn’s ritual performance to its cosmological imagination.",
+      "topics": [
+        "Digital Humanities and Scholarship",
+        "Musicology and Musical Analysis",
+        "Poetry Analysis and Criticism"
       ],
       "metadataSources": [
         "OpenAlex",
@@ -4250,53 +4354,6 @@
         ],
         "humanitiesSignals": [
           "archives or documentary evidence"
-        ],
-        "emotionSignals": [],
-        "emotionQualifies": false,
-        "qualifies": true,
-        "classifier": "rules-v3"
-      }
-    },
-    {
-      "id": "doi:10.1016/j.daach.2026.e00637",
-      "title": "Developing a Virtual Reality Museum in Unreal Engine 5 Using Existing Models of Shipwrecks",
-      "authors": [
-        "Patrick J. Boyle",
-        "Christopher M. Dostal"
-      ],
-      "publicationDate": "2026-12-01",
-      "journal": "Digital Applications in Archaeology and Cultural Heritage",
-      "issn": "2212-0548",
-      "quartile": "Q1",
-      "sjrYear": 2024,
-      "feed": "digital-humanities",
-      "doi": "10.1016/j.daach.2026.e00637",
-      "doiUrl": "https://doi.org/10.1016/j.daach.2026.e00637",
-      "articleUrl": "https://doi.org/10.1016/j.daach.2026.e00637",
-      "journalUrl": "https://www.sciencedirect.com/journal/digital-applications-in-archaeology-and-cultural-heritage",
-      "openAccessUrl": null,
-      "openAccessPdfUrl": null,
-      "openAccessStatus": null,
-      "volume": null,
-      "issue": null,
-      "abstract": null,
-      "topics": [],
-      "metadataSources": [
-        "Crossref"
-      ],
-      "relevance": {
-        "score": 62,
-        "reason": "Matched computational evidence (visual or spatial computing method) and humanities evidence (heritage, memory, or collections) in the Digital & Computational Humanities feed.",
-        "signals": [
-          "Digital & Computational Humanities venue",
-          "visual or spatial computing method",
-          "heritage, memory, or collections"
-        ],
-        "methodSignals": [
-          "visual or spatial computing method"
-        ],
-        "humanitiesSignals": [
-          "heritage, memory, or collections"
         ],
         "emotionSignals": [],
         "emotionQualifies": false,
@@ -44659,6 +44716,56 @@
   ],
   "emotionPapers": [
     {
+      "id": "https://openalex.org/W7255235383",
+      "title": "Introducing the French Train Twitter Corpus (FTTC)",
+      "authors": [
+        "Ursula Lutzky",
+        "Nicolas Ruytenbeek"
+      ],
+      "publicationDate": "2026-12-30",
+      "journal": "Journal of Open Humanities Data",
+      "issn": "2059-481X",
+      "quartile": "Specialist",
+      "sjrYear": null,
+      "feed": "digital-humanities",
+      "doi": "10.5334/johd.696",
+      "doiUrl": "https://doi.org/10.5334/johd.696",
+      "articleUrl": "https://doi.org/10.5334/johd.696",
+      "journalUrl": "https://openhumanitiesdata.metajnl.com/",
+      "openAccessUrl": "https://doi.org/10.5334/johd.696",
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "gold",
+      "volume": "12",
+      "issue": null,
+      "abstract": "In this article, we introduce the French Train Twitter Corpus (FTTC), a 11.7 million word dataset containing 523,992 tweets in the French language exchanged between train companies and their customers between 2018 and 2022. Compiled using the Twitter API, the corpus includes tweets addressed to and posted by the Belgian, French, and Swiss national train operating companies. To date, the FTTC has been explored to investigate the discourse of customer service interactions in French, including the use of emojis and emoticons. Stored on the research data repository of KU Leuven, it can be used further to test hypotheses about the French language and French business communication online.",
+      "topics": [
+        "Digital Communication and Language",
+        "Linguistic research and analysis",
+        "Sentiment Analysis and Opinion Mining"
+      ],
+      "metadataSources": [
+        "OpenAlex"
+      ],
+      "relevance": {
+        "score": 15,
+        "reason": "Excluded because no computational-method evidence was found in the available title, abstract, or topics.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "emotion, affect, sentiment, or feeling",
+          "computational emotion or sentiment analysis"
+        ],
+        "methodSignals": [],
+        "humanitiesSignals": [],
+        "emotionSignals": [
+          "emotion, affect, sentiment, or feeling",
+          "computational emotion or sentiment analysis"
+        ],
+        "emotionQualifies": true,
+        "qualifies": false,
+        "classifier": "rules-v3"
+      }
+    },
+    {
       "id": "https://openalex.org/W7254894783",
       "title": "Transforming Fanfiction: Enriched Metadata for Fanfiction about Greek Myth",
       "authors": [
@@ -44910,7 +45017,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14146",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14146",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14146/11587",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -54383,6 +54490,251 @@
   ],
   "auditPapers": [
     {
+      "id": "doi:10.1093/jsh/shag050",
+      "title": "Muddy road politics: Jewish commoners, ecology, and the Enlightenment in Eastern Europe",
+      "authors": [
+        "Michał Pospiszyl"
+      ],
+      "publicationDate": "2026-12-31",
+      "journal": "Journal of Social History",
+      "issn": "0022-4529",
+      "quartile": "Q1",
+      "sjrYear": 2024,
+      "feed": "ai-history",
+      "doi": "10.1093/jsh/shag050",
+      "doiUrl": "https://doi.org/10.1093/jsh/shag050",
+      "articleUrl": "https://doi.org/10.1093/jsh/shag050",
+      "journalUrl": "https://academic.oup.com/jsh",
+      "openAccessUrl": null,
+      "openAccessPdfUrl": null,
+      "openAccessStatus": null,
+      "volume": null,
+      "issue": null,
+      "abstract": "Abstract This article re-examines infrastructure reform during the Enlightenment era in Eastern Europe. It treats mud, sand, forests, and wetlands not as a backdrop to modernization, but as forces that shaped social conflict. Focusing on the Polish–Lithuanian Commonwealth and its successor states from around 1770 to 1830, the article draws on Prussian border reports, Polish–Lithuanian administrative records, reform treatises, travelogues, memoirs, and interrogations of vagrants in Warsaw and Krakow. The article argues that reformers fused two problems: terrain that eluded state control and communities resistant to centralization. They presented these problems as a single issue, demanding state intervention. This logic most consistently targeted the Jewish population. Represented disproportionately in transport-related occupations and retaining extensive forms of self-governance, Jews were repeatedly identified in Enlightenment writings as being akin to the “muddy” landscape itself. For local communities, however, slow, unsupervised roads often functioned as a resource. Long-distance trade, official journeys, and military movement depended on dense local networks largely organized by Jewish individuals. The benefits that these communities drew from these conditions ranged from everyday practices, such as those of carters, innkeepers, smugglers, and the urban poor—for whom muddy roads guaranteed distance from authority—to open riots, attacks on customs officers, and the destruction of tollgates, as recorded in police archives. The article argues that what may appear as unambiguous progress—a dry, paved road—often operated as a political institution, a tool for tightening control over relatively autonomous communities and freeing trade, travel, and military transport from social and ecological dependencies that the reforming state could not otherwise manage.",
+      "topics": [],
+      "metadataSources": [
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 10,
+        "reason": "Excluded because no computational-method evidence was found in the available title, abstract, or topics.",
+        "signals": [
+          "AI & LLMs in History venue"
+        ],
+        "methodSignals": [],
+        "humanitiesSignals": [],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": false,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7220862897",
+      "title": "Conversational Generative AI in Historical Research: Prompt-Based Mediation in the Analysis of the Jiahe Certificates (235–236 CE)",
+      "authors": [
+        "Yi-Der Lin"
+      ],
+      "publicationDate": "2026-12-30",
+      "journal": "Digital Studies / Le champ numérique",
+      "issn": "1918-3666",
+      "quartile": "Specialist",
+      "sjrYear": null,
+      "feed": "digital-humanities",
+      "doi": "10.16995/dscn.26571",
+      "doiUrl": "https://doi.org/10.16995/dscn.26571",
+      "articleUrl": "https://doi.org/10.16995/dscn.26571",
+      "journalUrl": "https://www.digitalstudies.org/",
+      "openAccessUrl": "https://doi.org/10.16995/dscn.26571",
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "diamond",
+      "volume": "16",
+      "issue": "1",
+      "abstract": null,
+      "topics": [
+        "Digital Humanities and Scholarship",
+        "Computational and Text Analysis Methods",
+        "Classical Studies and Philology"
+      ],
+      "metadataSources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 55,
+        "reason": "Excluded because no history / heritage evidence was found in the available title, abstract, or topics.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "digital or computational humanities",
+          "AI / ML / LLM method"
+        ],
+        "methodSignals": [
+          "digital or computational humanities",
+          "AI / ML / LLM method"
+        ],
+        "humanitiesSignals": [],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": false,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7255240046",
+      "title": "The enslavement of indigenous peoples and its limits in South China, 750–850",
+      "authors": [
+        "张泽昆"
+      ],
+      "publicationDate": "2026-12-30",
+      "journal": "Past & Present",
+      "issn": "0031-2746",
+      "quartile": "Q1",
+      "sjrYear": 2024,
+      "feed": "ai-history",
+      "doi": "10.1093/pastj/gtag037",
+      "doiUrl": "https://doi.org/10.1093/pastj/gtag037",
+      "articleUrl": "https://doi.org/10.1093/pastj/gtag037",
+      "journalUrl": "https://academic.oup.com/past",
+      "openAccessUrl": null,
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "closed",
+      "volume": null,
+      "issue": null,
+      "abstract": "Slavery in Tang dynasty China (618–907) was not inherently based on race or ethnicity as understood in the modern sense, since both Han Chinese and non-Han peoples could be enslaved by their own group or others. Non-Han peoples, however, were often more vulnerable to enslavement due to factors such as their perceived ‘barbarian customs’. For example, a prevailing understanding of the Yue indigenes as peoples lacking family affection underlaid the rampant slave trade in the Lingnan region of South China. The situation in Lingnan started to change after the 750s, when some elite Confucian scholar-officials tried to limit slavery by arguing that the assimilated Yue indigenes were fully fledged imperial subjects no different from Han Chinese and thus deserving of state protection from enslavement. This article offers a close reading of Liu Zongyuan’s (773–819) short essay entitled ‘Biography of the Child Ou Ji’ (‘Tong Ou Ji zhuan’ 童區寄傳), which provides the most detailed surviving account of the enslavement of commoners in pre-modern China. Combining primary sources, such as biographies, epitaphs, and stele inscriptions, from the collected papers of Liu Zongyuan and other officials, this research examines the Chinese elites’ changing view of the morality of slavery from 750 to 850. It contributes to the understanding of slavery in the Global Middle Ages by demonstrating how elites and ordinary people, whose voices were filtered through elite writers, redefined the boundaries between who could be enslaved and who could not in mid-Tang China.",
+      "topics": [
+        "Chinese history and philosophy",
+        "Colonialism, slavery, and trade",
+        "China's Ethnic Minorities and Relations"
+      ],
+      "metadataSources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 50,
+        "reason": "Excluded because no computational-method evidence was found in the available title, abstract, or topics.",
+        "signals": [
+          "AI & LLMs in History venue",
+          "historical research or sources",
+          "archives or documentary evidence",
+          "historical period or archaeology"
+        ],
+        "methodSignals": [],
+        "humanitiesSignals": [
+          "historical research or sources",
+          "archives or documentary evidence",
+          "historical period or archaeology"
+        ],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": false,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7159853604",
+      "title": "X-ray diffraction markers of silk fibroin degradation in artificially aged and historical textiles",
+      "authors": [
+        "Monika A. Koperska",
+        "Jacek Bagniuk",
+        "Dominika Pawcenis",
+        "Małgorzata M. Zaitz-Olsza",
+        "Alicja Rafalska‐Łasocha",
+        "Maciej Sitarz",
+        "Joanna Profic-Paczkowska"
+      ],
+      "publicationDate": "2026-12-30",
+      "journal": "Journal of Cultural Heritage",
+      "issn": "1296-2074",
+      "quartile": "Q1",
+      "sjrYear": 2024,
+      "feed": "digital-humanities",
+      "doi": "10.1016/j.culher.2026.12.011",
+      "doiUrl": "https://doi.org/10.1016/j.culher.2026.12.011",
+      "articleUrl": "https://doi.org/10.1016/j.culher.2026.12.011",
+      "journalUrl": "https://www.sciencedirect.com/journal/journal-of-cultural-heritage",
+      "openAccessUrl": "https://doi.org/10.2139/ssrn.6674498",
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "green",
+      "volume": "83",
+      "issue": null,
+      "abstract": null,
+      "topics": [
+        "Cultural Heritage Materials Analysis",
+        "Silk-based biomaterials and applications",
+        "Dyeing and Modifying Textile Fibers"
+      ],
+      "metadataSources": [
+        "OpenAlex"
+      ],
+      "relevance": {
+        "score": 40,
+        "reason": "Excluded because no computational-method evidence was found in the available title, abstract, or topics.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "heritage, memory, or collections"
+        ],
+        "methodSignals": [],
+        "humanitiesSignals": [
+          "heritage, memory, or collections"
+        ],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": false,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7255235383",
+      "title": "Introducing the French Train Twitter Corpus (FTTC)",
+      "authors": [
+        "Ursula Lutzky",
+        "Nicolas Ruytenbeek"
+      ],
+      "publicationDate": "2026-12-30",
+      "journal": "Journal of Open Humanities Data",
+      "issn": "2059-481X",
+      "quartile": "Specialist",
+      "sjrYear": null,
+      "feed": "digital-humanities",
+      "doi": "10.5334/johd.696",
+      "doiUrl": "https://doi.org/10.5334/johd.696",
+      "articleUrl": "https://doi.org/10.5334/johd.696",
+      "journalUrl": "https://openhumanitiesdata.metajnl.com/",
+      "openAccessUrl": "https://doi.org/10.5334/johd.696",
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "gold",
+      "volume": "12",
+      "issue": null,
+      "abstract": "In this article, we introduce the French Train Twitter Corpus (FTTC), a 11.7 million word dataset containing 523,992 tweets in the French language exchanged between train companies and their customers between 2018 and 2022. Compiled using the Twitter API, the corpus includes tweets addressed to and posted by the Belgian, French, and Swiss national train operating companies. To date, the FTTC has been explored to investigate the discourse of customer service interactions in French, including the use of emojis and emoticons. Stored on the research data repository of KU Leuven, it can be used further to test hypotheses about the French language and French business communication online.",
+      "topics": [
+        "Digital Communication and Language",
+        "Linguistic research and analysis",
+        "Sentiment Analysis and Opinion Mining"
+      ],
+      "metadataSources": [
+        "OpenAlex"
+      ],
+      "relevance": {
+        "score": 15,
+        "reason": "Excluded because no computational-method evidence was found in the available title, abstract, or topics.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "emotion, affect, sentiment, or feeling",
+          "computational emotion or sentiment analysis"
+        ],
+        "methodSignals": [],
+        "humanitiesSignals": [],
+        "emotionSignals": [
+          "emotion, affect, sentiment, or feeling",
+          "computational emotion or sentiment analysis"
+        ],
+        "emotionQualifies": true,
+        "qualifies": false,
+        "classifier": "rules-v3"
+      }
+    },
+    {
       "id": "https://openalex.org/W7254873188",
       "title": "Material and stratigraphic characterisation of a gilded stucco frieze using complementary analytical techniques: a case study from the house of the Caecilii (Tusculum, Italy)",
       "authors": [
@@ -54414,6 +54766,57 @@
         "Cultural Heritage Materials Analysis",
         "Building materials and conservation",
         "Mineralogy and Gemology Studies"
+      ],
+      "metadataSources": [
+        "OpenAlex"
+      ],
+      "relevance": {
+        "score": 55,
+        "reason": "Excluded because no computational-method evidence was found in the available title, abstract, or topics.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "historical research or sources",
+          "heritage, memory, or collections"
+        ],
+        "methodSignals": [],
+        "humanitiesSignals": [
+          "historical research or sources",
+          "heritage, memory, or collections"
+        ],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": false,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7255041445",
+      "title": "Towards a reconstruction of historical preparation systems for European oil paintings on copper (1500-1900): Integrating documentary and analytical evidence",
+      "authors": [
+        "Daniel Vega",
+        "Ana Maria Dos Santos Bailão",
+        "Marta Manso"
+      ],
+      "publicationDate": "2026-12-29",
+      "journal": "Journal of Cultural Heritage",
+      "issn": "1296-2074",
+      "quartile": "Q1",
+      "sjrYear": 2024,
+      "feed": "digital-humanities",
+      "doi": "10.1016/j.culher.2026.12.008",
+      "doiUrl": "https://doi.org/10.1016/j.culher.2026.12.008",
+      "articleUrl": "https://doi.org/10.1016/j.culher.2026.12.008",
+      "journalUrl": "https://www.sciencedirect.com/journal/journal-of-cultural-heritage",
+      "openAccessUrl": "https://doi.org/10.1016/j.culher.2026.12.008",
+      "openAccessPdfUrl": "https://www.sciencedirect.com/science/article/pii/S129620742600261X/pdf",
+      "openAccessStatus": "hybrid",
+      "volume": "83",
+      "issue": null,
+      "abstract": "Historical preparation systems were essential to the production of European oil paintings on copper, influencing paint adhesion, surface appearance and the long-term stability of the pictorial layer. Despite their technological importance, knowledge of these systems remains dispersed between historical technical literature documenting workshop practice and analytical investigations examining the material evidence preserved in historical paintings. This review integrates documentary and analytical evidence to examine historical preparation systems for European oil paintings on copper. Historical technical sources were systematically analysed alongside published analytical investigations to evaluate preparatory materials, application procedures, layer organisation, stratigraphic characteristics and technological practice. Both bodies of evidence support the importance of lead white as a principal pigment and drying oils as the predominant reported binding medium of historical preparations and indicate broad technological consistency despite geographical and chronological variation. At the same time, the evidence reveals considerable flexibility in secondary materials, application procedures and preserved stratigraphic organisation. Apparent differences, particularly regarding the number of preparation layers, should therefore be interpreted in light of distinct forms and limitations of documentary and analytical evidence rather than automatically treated as genuine contradictions. Documentary and analytical evidence should therefore be interpreted as complementary forms of technological evidence. Their integration supports reconstructing historical preparation as a dynamic technological system governed by stable functional principles rather than fixed material recipes, while explicitly recognising the limitations of the surviving material record. This integrated approach provides a robust framework for interpreting historical preparation systems and has broader implications for conservation science and technical art history, while offering a transferable methodology for investigating other historical artistic technologies through the combined interpretation of documentary and material evidence.",
+      "topics": [
+        "Cultural Heritage Materials Analysis",
+        "Historical Art and Architecture Studies",
+        "Conservation Techniques and Studies"
       ],
       "metadataSources": [
         "OpenAlex"
@@ -54490,55 +54893,6 @@
       }
     },
     {
-      "id": "https://openalex.org/W7255041445",
-      "title": "Towards a reconstruction of historical preparation systems for European oil paintings on copper (1500-1900): Integrating documentary and analytical evidence",
-      "authors": [
-        "Daniel Vega",
-        "Ana Maria Dos Santos Bailão",
-        "Marta Manso"
-      ],
-      "publicationDate": "2026-12-29",
-      "journal": "Journal of Cultural Heritage",
-      "issn": "1296-2074",
-      "quartile": "Q1",
-      "sjrYear": 2024,
-      "feed": "digital-humanities",
-      "doi": "10.1016/j.culher.2026.12.008",
-      "doiUrl": "https://doi.org/10.1016/j.culher.2026.12.008",
-      "articleUrl": "https://doi.org/10.1016/j.culher.2026.12.008",
-      "journalUrl": "https://www.sciencedirect.com/journal/journal-of-cultural-heritage",
-      "openAccessUrl": "https://doi.org/10.1016/j.culher.2026.12.008",
-      "openAccessPdfUrl": null,
-      "openAccessStatus": "hybrid",
-      "volume": "83",
-      "issue": null,
-      "abstract": null,
-      "topics": [
-        "Cultural Heritage Materials Analysis",
-        "Historical Art and Architecture Studies",
-        "Conservation Techniques and Studies"
-      ],
-      "metadataSources": [
-        "OpenAlex"
-      ],
-      "relevance": {
-        "score": 40,
-        "reason": "Excluded because no computational-method evidence was found in the available title, abstract, or topics.",
-        "signals": [
-          "Digital & Computational Humanities venue",
-          "heritage, memory, or collections"
-        ],
-        "methodSignals": [],
-        "humanitiesSignals": [
-          "heritage, memory, or collections"
-        ],
-        "emotionSignals": [],
-        "emotionQualifies": false,
-        "qualifies": false,
-        "classifier": "rules-v3"
-      }
-    },
-    {
       "id": "https://openalex.org/W7255044116",
       "title": "Integrating plaster stratigraphy and multi-analytical characterisation in the Mosque of Old Dongola: continuity across the Christian–Islamic transition",
       "authors": [
@@ -54557,7 +54911,7 @@
       "articleUrl": "https://doi.org/10.1016/j.culher.2026.11.010",
       "journalUrl": "https://www.sciencedirect.com/journal/journal-of-cultural-heritage",
       "openAccessUrl": "https://doi.org/10.1016/j.culher.2026.11.010",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://www.sciencedirect.com/science/article/pii/S1296207426002505/pdf",
       "openAccessStatus": "hybrid",
       "volume": "83",
       "issue": null,
@@ -54653,9 +55007,9 @@
       "doiUrl": "https://doi.org/10.1093/pastj/gtag039",
       "articleUrl": "https://doi.org/10.1093/pastj/gtag039",
       "journalUrl": "https://academic.oup.com/past",
-      "openAccessUrl": null,
-      "openAccessPdfUrl": null,
-      "openAccessStatus": "closed",
+      "openAccessUrl": "https://doi.org/10.1093/pastj/gtag039",
+      "openAccessPdfUrl": "https://academic.oup.com/past/advance-article-pdf/doi/10.1093/pastj/gtag039/75521048/gtag039.pdf",
+      "openAccessStatus": "bronze",
       "volume": null,
       "issue": null,
       "abstract": "This article compares deflowering (estupro) lawsuits filed by enslaved and free women in several cities of Cuba during the first half of the nineteenth century. Free women filed criminal claims, framing deflowering as an assault on family honour and seeking compensation that would flow to their lineages. Enslaved women were denied the right to demand honour and lineage. Confined to civil jurisdiction, which was designed to adjudicate conflicts over persons and property, they made a distinctive claim. The enslaved plaintiffs asked for the enforcement of an individual promise of freedom, with compensation running to themselves as individuals. They claimed that they possessed themselves enough that when they were deflowered, something had been taken from them, which the courts should recognize and compensate. The legal vocabulary available to them was that of self-preservation, or the negative right to not be morally harmed. But the women and their counsel expanded it towards something closer to self-possession. They asserted that their body and feminized labour (including sexuality) belonged to them as individuals, and that value extracted from them left behind a debt. Deflowering lawsuits filed by enslaved women are unique. Cuba likely became a focal point for such litigation because the culture of manumission through self-purchase made enslaved people acutely aware of the value of their labour. The limited legal openings, which closed down for estupro claims during the 1830s, yielded another development: enslaved women filed suits against men other than their owners, claiming a legal personhood beyond the enslaver/enslaved relationship.",
@@ -54939,6 +55293,57 @@
         "humanitiesSignals": [
           "heritage, memory, or collections"
         ],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": false,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7220673172",
+      "title": "Molecules of a Story: Community Detection in PMI-weighted Narrative Networks",
+      "authors": [
+        "Kasper Fyhn",
+        "Rebekah Brita Baglini"
+      ],
+      "publicationDate": "2026-12-24",
+      "journal": "DHNB Publications",
+      "issn": "2704-1441",
+      "quartile": "Specialist",
+      "sjrYear": null,
+      "feed": "digital-humanities",
+      "doi": "10.5617/dhnbpub.14147",
+      "doiUrl": "https://doi.org/10.5617/dhnbpub.14147",
+      "articleUrl": "https://doi.org/10.5617/dhnbpub.14147",
+      "journalUrl": "https://journals.uio.no/dhnbpub",
+      "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14147",
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "diamond",
+      "volume": "8",
+      "issue": "3",
+      "abstract": "Automatically extracted narrative networks — graphs with entities as nodes and their relations as edges — have proven useful for revealing central narrative structures through salient entities and their connections (Tangherlini et al. 2020; Labatut and Bost 2019). But a narrative is more than those central structures that everything else revolves around. This work is concerned with the everything else: brief sub-plots, small clusters of descriptions, or associations between minor characters that go under the radar at the macro-level. We present an approach to unearth such peripheral structures. They involve rare entities with limited textual presence, overshadowed by dominant entities and lost among each other in the long tail of many but rare entities (Baayen 2001). We leverage the known tendency of pointwise mutual information (PMI, Church and Hanks 1990) to inflate for rare events, using this property as a resource by weighting edges with PMI to foreground peripheral entity configurations. Communities extracted from the resulting network are structural traces of underlying narrative elements. We demonstrate the approach on The Lord of the Rings. From measures of how concentrated or dispersed a community’s activations are across the text, a typology emerges that reveals that peripheral structures form more than a single class: episodic passages, echoing long-distance connections, and recurring threads each surface as distinct configurations. The approach is conceptually simple and surfaces fine-grained narrative details that are lost in abundance, though its deliberate amplification of weak signals comes with inherent sensitivity — best understood as a lens for exploration rather than a robust extraction pipeline.",
+      "topics": [
+        "Digital Humanities and Scholarship",
+        "Computational and Text Analysis Methods",
+        "Topic Modeling"
+      ],
+      "metadataSources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 55,
+        "reason": "Excluded because no history / heritage evidence was found in the available title, abstract, or topics.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "digital or computational humanities",
+          "NLP or text-as-data method"
+        ],
+        "methodSignals": [
+          "digital or computational humanities",
+          "NLP or text-as-data method"
+        ],
+        "humanitiesSignals": [],
         "emotionSignals": [],
         "emotionQualifies": false,
         "qualifies": false,
@@ -55353,6 +55758,54 @@
       }
     },
     {
+      "id": "https://openalex.org/W7255204470",
+      "title": "“Audio-visual Teaching”: Synchronization in U.S. and Swedish Children’s Television from the 1970s",
+      "authors": [
+        "Johan Malmstedt"
+      ],
+      "publicationDate": "2026-12-24",
+      "journal": "DHNB Publications",
+      "issn": "2704-1441",
+      "quartile": "Specialist",
+      "sjrYear": null,
+      "feed": "digital-humanities",
+      "doi": "10.5617/dhnbpub.14123",
+      "doiUrl": "https://doi.org/10.5617/dhnbpub.14123",
+      "articleUrl": "https://doi.org/10.5617/dhnbpub.14123",
+      "journalUrl": "https://journals.uio.no/dhnbpub",
+      "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14123",
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "diamond",
+      "volume": "8",
+      "issue": "3",
+      "abstract": "This article examines how 1970s children’s television in the United States and Sweden organized the relationship between sound and image as a form of audio-visual teaching. Drawing on a comparative corpus from public service broadcasters in both countries, alongside Swedish news material from the same period, the study combines close audiovisual analysis with transformer-based recognition models to detect visual objects and classify sound events. The analysis traces patterns of pacing, repetition, and crossmodal coordination in the corpora and shows that children’s programming exhibits a markedly higher density of audiovisual events and closer crossmodal coordination than the news reference. The results indicate that public service children’s television developed coordinated audiovisual styles that guided young viewers in connecting hearing and seeing, and the article proposes a methodological framework for crossmodal analysis that brings audiovisual transformer models into dialogue with media-historical interpretation.",
+      "topics": [
+        "Visual Culture and Art Theory",
+        "Sound Studies and Aurality",
+        "Multimedia Communication and Technology"
+      ],
+      "metadataSources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 45,
+        "reason": "Excluded because no history / heritage evidence was found in the available title, abstract, or topics.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "AI / ML / LLM method"
+        ],
+        "methodSignals": [
+          "AI / ML / LLM method"
+        ],
+        "humanitiesSignals": [],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": false,
+        "classifier": "rules-v3"
+      }
+    },
+    {
       "id": "https://openalex.org/W7254846351",
       "title": "The effect of translatorial signals in the source language recognition",
       "authors": [
@@ -55445,50 +55898,6 @@
           "NLP or text-as-data method"
         ],
         "humanitiesSignals": [],
-        "emotionSignals": [],
-        "emotionQualifies": false,
-        "qualifies": false,
-        "classifier": "rules-v3"
-      }
-    },
-    {
-      "id": "doi:10.5617/dhnbpub.14150",
-      "title": "Ontic Resonance",
-      "authors": [
-        "Anna Pouline Brogaard",
-        "Katrine Laigaard Baunvig"
-      ],
-      "publicationDate": "2026-12-24",
-      "journal": "DHNB Publications",
-      "issn": "2704-1441",
-      "quartile": "Specialist",
-      "sjrYear": null,
-      "feed": "digital-humanities",
-      "doi": "10.5617/dhnbpub.14150",
-      "doiUrl": "https://doi.org/10.5617/dhnbpub.14150",
-      "articleUrl": "https://doi.org/10.5617/dhnbpub.14150",
-      "journalUrl": "https://journals.uio.no/dhnbpub",
-      "openAccessUrl": null,
-      "openAccessPdfUrl": null,
-      "openAccessStatus": null,
-      "volume": "8",
-      "issue": "3",
-      "abstract": "In the hymns of the Danish theologian and poet N. F. S. Grundtvig, singing connects the congregation’s present act of worship with a world of earthly and heavenly voices. We examine this relation, which we call ontic resonance, through Quantitative Close Reading (QCR). The method makes contextual interpretations explicit in an annotation framework and compares their distribution across texts. Our material comprises 401 hymns from Grundtvig’s Sang-Værk til den Danske Kirke (1837) and 254 Grundtvig hymns in Den Danske Salmebog (2003). Song terms occur in 334 of these 655 corpus entries. Within this group, the annotations and selected close readings show how collective singing relates human voices to angelic and avian song. The comparison between collections reveals a stronger emphasis on the affirmation of earthly life in the modern hymnal. Together, these findings illuminate how song joins the hymn’s ritual performance to its cosmological imagination.",
-      "topics": [],
-      "metadataSources": [
-        "Crossref"
-      ],
-      "relevance": {
-        "score": 40,
-        "reason": "Excluded because no computational-method evidence was found in the available title, abstract, or topics.",
-        "signals": [
-          "Digital & Computational Humanities venue",
-          "heritage, memory, or collections"
-        ],
-        "methodSignals": [],
-        "humanitiesSignals": [
-          "heritage, memory, or collections"
-        ],
         "emotionSignals": [],
         "emotionQualifies": false,
         "qualifies": false,
@@ -151877,47 +152286,6 @@
       "openAccessPdfUrl": null,
       "openAccessStatus": null,
       "volume": "77",
-      "issue": null,
-      "abstract": null,
-      "topics": [],
-      "metadataSources": [
-        "Crossref"
-      ],
-      "relevance": {
-        "score": 0,
-        "reason": "Excluded as likely editorial, review, correction, or other non-research matter.",
-        "signals": [
-          "Digital & Computational Humanities venue",
-          "non-research item signal"
-        ],
-        "methodSignals": [],
-        "humanitiesSignals": [],
-        "emotionSignals": [],
-        "emotionQualifies": false,
-        "qualifies": false,
-        "classifier": "rules-v3"
-      }
-    },
-    {
-      "id": "doi:10.16995/dscn.26571",
-      "title": "Title Pending",
-      "authors": [
-        "Yider Lin"
-      ],
-      "publicationDate": "2026-01-01",
-      "journal": "Digital Studies / Le champ numérique",
-      "issn": "1918-3666",
-      "quartile": "Specialist",
-      "sjrYear": null,
-      "feed": "digital-humanities",
-      "doi": "10.16995/dscn.26571",
-      "doiUrl": "https://doi.org/10.16995/dscn.26571",
-      "articleUrl": "https://doi.org/10.16995/dscn.26571",
-      "journalUrl": "https://www.digitalstudies.org/",
-      "openAccessUrl": null,
-      "openAccessPdfUrl": null,
-      "openAccessStatus": null,
-      "volume": null,
       "issue": null,
       "abstract": null,
       "topics": [],
