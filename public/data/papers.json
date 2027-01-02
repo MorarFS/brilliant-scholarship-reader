@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2027-01-01T15:08:54+00:00",
+  "generatedAt": "2027-01-02T13:54:48+00:00",
   "windowStart": "2026-01-01",
-  "windowEnd": "2027-01-01",
+  "windowEnd": "2027-01-02",
   "journalCount": 26,
   "sjrYear": 2024,
   "sourceCounts": {
-    "OpenAlex": 373,
-    "Crossref": 431
+    "OpenAlex": 375,
+    "Crossref": 433
   },
   "feedCounts": {
-    "digital-humanities": 442,
+    "digital-humanities": 444,
     "ai-history": 6
   },
   "emotionFeedCount": 102,
   "audit": {
-    "candidateCount": 2533,
-    "historyIncludedCount": 448,
+    "candidateCount": 2534,
+    "historyIncludedCount": 450,
     "emotionIncludedCount": 102,
-    "unreviewedCount": 2085,
+    "unreviewedCount": 2084,
     "definition": "Every available article record from each configured ISSN, retained when it does not pass the history rule so it can be inspected instead of silently discarded."
   },
   "journals": [
@@ -191,8 +191,8 @@
       "inclusionBasis": "sjr-q1",
       "resultCount": 36,
       "emotionResultCount": 9,
-      "candidateCount": 280,
-      "unreviewedCount": 244,
+      "candidateCount": 281,
+      "unreviewedCount": 245,
       "knownIssueCount": 7
     },
     {
@@ -483,10 +483,10 @@
       "journalUrl": "https://www.jstage.jst.go.jp/browse/jjadh",
       "qualificationNote": "Specialist journal of JADH",
       "inclusionBasis": "specialist",
-      "resultCount": 1,
+      "resultCount": 3,
       "emotionResultCount": 0,
       "candidateCount": 5,
-      "unreviewedCount": 4,
+      "unreviewedCount": 2,
       "knownIssueCount": 1
     },
     {
@@ -658,10 +658,11 @@
       "openAccessStatus": "diamond",
       "volume": "9",
       "issue": "1",
-      "abstract": null,
+      "abstract": "Early modern French martyrologists defined themselves against the other confession, and historians have since arranged their books under the same two labels, Catholic and Protestant. Yet scholars such as Frank Lestringant have shown that both sides wrote of martyrdom in a common code. This article asks what the label corresponds to in the texts themselves. Given only the text of 189 works (21.6 million words), computational methods recover confession in about four books out of five, and in about two out of three once date, form, place of printing, and author are set aside. What remains does not look like a confessional style. It lies in the subjects each side chose and in its ways of arguing, treaties and rights among Protestants, sacraments and sanctity among Catholics, and after the Saint Bartholomew massacres Protestant writers seem to move from the shared language of martyrdom toward the language of law. For the rest, the two sides use a vocabulary they inherited together. The label becomes uncertain precisely where they answered each other, quoting and turning the other’s words against it. Confession thus remains a valid way of ordering these books, but it holds best where Catholics and Protestants were not writing about the same things.",
       "topics": [
         "Digital Humanities and Scholarship",
         "Reformation and Early Modern Christianity",
+        "Authorship Attribution and Profiling",
         "Medieval Literature and History"
       ],
       "metadataSources": [
@@ -683,6 +684,113 @@
         "humanitiesSignals": [
           "historical research or sources",
           "historical period or archaeology"
+        ],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": true,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7255426189",
+      "title": "Semantic Retrieval for Literary-Historical Inquiry: A Case Study of Poetry from the Northern Ireland Troubles",
+      "authors": [
+        "Jenny C.Y. Kwok"
+      ],
+      "publicationDate": "2026-12-31",
+      "journal": "Journal of the Japanese Association for Digital Humanities",
+      "issn": "2188-7276",
+      "quartile": "Specialist",
+      "sjrYear": null,
+      "feed": "digital-humanities",
+      "doi": "10.17928/jjadh.9.1_27",
+      "doiUrl": "https://doi.org/10.17928/jjadh.9.1_27",
+      "articleUrl": "https://doi.org/10.17928/jjadh.9.1_27",
+      "journalUrl": "https://www.jstage.jst.go.jp/browse/jjadh",
+      "openAccessUrl": "https://doi.org/10.17928/jjadh.9.1_27",
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "diamond",
+      "volume": "9",
+      "issue": "1",
+      "abstract": "This article examines how retrieval-based semantic search can extend contextual inquiry in literary historiography beyond established event associations. Using poetry written during and about the Northern Ireland Troubles as a case study, the examination centers on how archival materials may be retrieved and evaluated for their established and potential relevance to individual poems. While event-based contextualization provides important grounding for literary interpretation, the prominence of particular historical incidents may leave other materials less immediately available for scholarly investigation. The study develops a retrieval-first workflow using eleven Troubles-related poems and historical event summaries from the Conflict Archive on the Internet (CAIN). Employing E5 embeddings, cosine-similarity ranking, and top-five retrieval (k = 5), the workflow identifies archival passages for subsequent scholarly assessment. The subsequent evaluation examines the recovery of established historical-event and thematic/contextual associations against independently identified reference points, followed by qualitative assessment of additional retrieved passages through chronology, archival evidence, and existing literary scholarship. The findings demonstrate that semantic retrieval can recover established historical associations to varying degrees while also surfacing archival passages that support broader contextual inquiry. This study contributes a documented retrieval workflow reproducible from the preserved processed corpus and demonstrates how computational search can supplement literary-historical research by surfacing historical events and thematic correspondences beyond the most immediate associations, while maintaining source traceability and scholarly judgment.",
+      "topics": [
+        "Digital Humanities and Scholarship",
+        "Computational and Text Analysis Methods",
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior"
+      ],
+      "metadataSources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 80,
+        "reason": "Matched computational evidence (digital or computational humanities, NLP or text-as-data method) and humanities evidence (archives or documentary evidence) in the Digital & Computational Humanities feed.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "digital or computational humanities",
+          "NLP or text-as-data method",
+          "archives or documentary evidence"
+        ],
+        "methodSignals": [
+          "digital or computational humanities",
+          "NLP or text-as-data method"
+        ],
+        "humanitiesSignals": [
+          "archives or documentary evidence"
+        ],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": true,
+        "classifier": "rules-v3"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7255434814",
+      "title": "The Temporality of East and Southeast Asian Actor Dialogue in 21st-Century Hollywood Films",
+      "authors": [
+        "Dorothy Xue Han",
+        "Erik Ketzan"
+      ],
+      "publicationDate": "2026-12-31",
+      "journal": "Journal of the Japanese Association for Digital Humanities",
+      "issn": "2188-7276",
+      "quartile": "Specialist",
+      "sjrYear": null,
+      "feed": "digital-humanities",
+      "doi": "10.17928/jjadh.9.1_2",
+      "doiUrl": "https://doi.org/10.17928/jjadh.9.1_2",
+      "articleUrl": "https://doi.org/10.17928/jjadh.9.1_2",
+      "journalUrl": "https://www.jstage.jst.go.jp/browse/jjadh",
+      "openAccessUrl": "https://doi.org/10.17928/jjadh.9.1_2",
+      "openAccessPdfUrl": null,
+      "openAccessStatus": "diamond",
+      "volume": "9",
+      "issue": "1",
+      "abstract": "The employment of Asian actors and representation of Asian characters in Hollywood films is undergoing a period of change amidst a broader awareness of representation of race in film and the arts. We seek to add new evidence to studies of this ongoing and rapidly evolving cultural phenomenon through a novel dataset: the length of time of direct speech in Hollywood films by East and Southeast Asian actors, as well as quantification of when this dialogue takes place in the temporal progression of each film. In addition, we present a number of natural language processing-based exploratory analyses of the dialogue voiced by East and Southeast Asian actors. We report that, in a sample of 35 (worldwide) top-grossing live-action Hollywood films from 2001 to 2022, dialogue by East and Southeast Asian actors appears in only 19 films, with 1.5% of the total dialogue in the films, and total speaking accounting for only 1.4% of the time. The amount of spoken dialogue by East and Southeast Asian actors increases in this approximately two-decade timespan, a positive trend for diversity, although the increase is minor. In the films sampled, we observe that dialogue by East and Southeast Asian actors is concentrated early in the films: 44% of such dialogue occurs in the first 30% of running time, which raises new interpretive questions about representation.",
+      "topics": [
+        "Cinema and Media Studies",
+        "Cinema History and Criticism",
+        "Cultural Identity and Representation",
+        "Asian Culture and Media Studies"
+      ],
+      "metadataSources": [
+        "OpenAlex",
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 66,
+        "reason": "Matched computational evidence (NLP or text-as-data method) and humanities evidence (historical research or sources) in the Digital & Computational Humanities feed.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "NLP or text-as-data method",
+          "historical research or sources"
+        ],
+        "methodSignals": [
+          "NLP or text-as-data method"
+        ],
+        "humanitiesSignals": [
+          "historical research or sources"
         ],
         "emotionSignals": [],
         "emotionQualifies": false,
@@ -1156,7 +1264,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14126",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14126",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14126/11577",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -1272,7 +1380,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14131",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14131",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14131/11580",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -1561,7 +1669,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14157",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14157",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14157/11599",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -1732,7 +1840,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14136",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14136",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14136/11585",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -1787,7 +1895,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14156",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14156",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14156/11598",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -2015,7 +2123,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14161",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14161",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14161/11603",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -26245,7 +26353,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14157",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14157",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14157/11599",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -26418,7 +26526,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14156",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14156",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14156/11598",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -26478,7 +26586,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14161",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14161",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14161/11603",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -32455,6 +32563,50 @@
       }
     },
     {
+      "id": "doi:10.1016/j.culher.2026.12.007",
+      "title": "A comprehensive review of current progress and future advancements in terahertz non-invasive applications in cultural heritage",
+      "authors": [
+        "Candida Moffa",
+        "Massimo Petrarca"
+      ],
+      "publicationDate": "2027-01-01",
+      "journal": "Journal of Cultural Heritage",
+      "issn": "1296-2074",
+      "quartile": "Q1",
+      "sjrYear": 2024,
+      "feed": "digital-humanities",
+      "doi": "10.1016/j.culher.2026.12.007",
+      "doiUrl": "https://doi.org/10.1016/j.culher.2026.12.007",
+      "articleUrl": "https://doi.org/10.1016/j.culher.2026.12.007",
+      "journalUrl": "https://www.sciencedirect.com/journal/journal-of-cultural-heritage",
+      "openAccessUrl": null,
+      "openAccessPdfUrl": null,
+      "openAccessStatus": null,
+      "volume": "83",
+      "issue": null,
+      "abstract": null,
+      "topics": [],
+      "metadataSources": [
+        "Crossref"
+      ],
+      "relevance": {
+        "score": 40,
+        "reason": "Excluded because no computational-method evidence was found in the available title, abstract, or topics.",
+        "signals": [
+          "Digital & Computational Humanities venue",
+          "heritage, memory, or collections"
+        ],
+        "methodSignals": [],
+        "humanitiesSignals": [
+          "heritage, memory, or collections"
+        ],
+        "emotionSignals": [],
+        "emotionQualifies": false,
+        "qualifies": false,
+        "classifier": "rules-v3"
+      }
+    },
+    {
       "id": "doi:10.1016/j.culher.2026.10.020",
       "title": "Implementation of a set of factors for the evaluation of a heritage asset investment: a case study in the city of Rome (Italy)",
       "authors": [
@@ -33288,9 +33440,11 @@
       "openAccessStatus": "diamond",
       "volume": "9",
       "issue": "1",
-      "abstract": null,
+      "abstract": "Japanese and Chinese share numerous lexical items that are written with identical Chinese characters (kanji); however, their meanings and usage may differ. Previous studies have relied largely on dictionary definitions and case studies, leaving these differences underexplored from a large-scale corpus perspective. In this study, we conduct an exploratory, corpus-based contrastive analysis of identical two-character kanji terms, using multilingual sentence embeddings and large language model (LLM)-based semantic judgments. Using a Japanese-Chinese Wikipedia corpus, we calculate semantic distances to assess cross-linguistic semantic similarity and further examine the semantic, part-of-speech, and collocational characteristics of terms exhibiting high and low degrees of similarity. GPT-4o, a generative large language model developed by OpenAI, is further used to classify semantic relationships and compare LLM-based judgments with embedding-based measurements. The study evaluates the applicability of these complementary methods to contrastive lexical and pedagogical research and provides a corpus-based framework for systematically investigating semantic differences between Japanese and Chinese homographs.",
       "topics": [
         "Natural Language Processing Techniques",
+        "Second Language Acquisition and Learning",
+        "Lexicography and Language Studies",
         "Digital Humanities and Scholarship",
         "Linguistics, Language Diversity, and Identity"
       ],
@@ -33310,56 +33464,6 @@
         "methodSignals": [
           "digital or computational humanities",
           "AI / ML / LLM method",
-          "NLP or text-as-data method"
-        ],
-        "humanitiesSignals": [],
-        "emotionSignals": [],
-        "emotionQualifies": false,
-        "qualifies": false,
-        "classifier": "rules-v3"
-      }
-    },
-    {
-      "id": "https://openalex.org/W7255426189",
-      "title": "Semantic Retrieval for Literary-Historical Inquiry: A Case Study of Poetry from the Northern Ireland Troubles",
-      "authors": [
-        "Jenny C.Y. Kwok"
-      ],
-      "publicationDate": "2026-12-31",
-      "journal": "Journal of the Japanese Association for Digital Humanities",
-      "issn": "2188-7276",
-      "quartile": "Specialist",
-      "sjrYear": null,
-      "feed": "digital-humanities",
-      "doi": "10.17928/jjadh.9.1_27",
-      "doiUrl": "https://doi.org/10.17928/jjadh.9.1_27",
-      "articleUrl": "https://doi.org/10.17928/jjadh.9.1_27",
-      "journalUrl": "https://www.jstage.jst.go.jp/browse/jjadh",
-      "openAccessUrl": "https://doi.org/10.17928/jjadh.9.1_27",
-      "openAccessPdfUrl": null,
-      "openAccessStatus": "diamond",
-      "volume": "9",
-      "issue": "1",
-      "abstract": null,
-      "topics": [
-        "Digital Humanities and Scholarship",
-        "Topic Modeling",
-        "Information Retrieval and Search Behavior"
-      ],
-      "metadataSources": [
-        "OpenAlex",
-        "Crossref"
-      ],
-      "relevance": {
-        "score": 55,
-        "reason": "Excluded because no history / heritage evidence was found in the available title, abstract, or topics.",
-        "signals": [
-          "Digital & Computational Humanities venue",
-          "digital or computational humanities",
-          "NLP or text-as-data method"
-        ],
-        "methodSignals": [
-          "digital or computational humanities",
           "NLP or text-as-data method"
         ],
         "humanitiesSignals": [],
@@ -33410,55 +33514,6 @@
           "digital or computational humanities"
         ],
         "humanitiesSignals": [],
-        "emotionSignals": [],
-        "emotionQualifies": false,
-        "qualifies": false,
-        "classifier": "rules-v3"
-      }
-    },
-    {
-      "id": "https://openalex.org/W7255434814",
-      "title": "The Temporality of East and Southeast Asian Actor Dialogue in 21st-Century Hollywood Films",
-      "authors": [
-        "Dorothy Xue Han",
-        "Erik Ketzan"
-      ],
-      "publicationDate": "2026-12-31",
-      "journal": "Journal of the Japanese Association for Digital Humanities",
-      "issn": "2188-7276",
-      "quartile": "Specialist",
-      "sjrYear": null,
-      "feed": "digital-humanities",
-      "doi": "10.17928/jjadh.9.1_2",
-      "doiUrl": "https://doi.org/10.17928/jjadh.9.1_2",
-      "articleUrl": "https://doi.org/10.17928/jjadh.9.1_2",
-      "journalUrl": "https://www.jstage.jst.go.jp/browse/jjadh",
-      "openAccessUrl": "https://doi.org/10.17928/jjadh.9.1_2",
-      "openAccessPdfUrl": null,
-      "openAccessStatus": "diamond",
-      "volume": "9",
-      "issue": "1",
-      "abstract": null,
-      "topics": [
-        "Cinema History and Criticism",
-        "Cinema and Media Studies",
-        "Asian Culture and Media Studies"
-      ],
-      "metadataSources": [
-        "OpenAlex",
-        "Crossref"
-      ],
-      "relevance": {
-        "score": 41,
-        "reason": "Excluded because no computational-method evidence was found in the available title, abstract, or topics.",
-        "signals": [
-          "Digital & Computational Humanities venue",
-          "historical research or sources"
-        ],
-        "methodSignals": [],
-        "humanitiesSignals": [
-          "historical research or sources"
-        ],
         "emotionSignals": [],
         "emotionQualifies": false,
         "qualifies": false,
@@ -34593,7 +34648,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14163",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14163",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14163/11605",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",
@@ -34750,7 +34805,7 @@
       "articleUrl": "https://doi.org/10.5617/dhnbpub.14125",
       "journalUrl": "https://journals.uio.no/dhnbpub",
       "openAccessUrl": "https://doi.org/10.5617/dhnbpub.14125",
-      "openAccessPdfUrl": null,
+      "openAccessPdfUrl": "https://journals.uio.no/dhnbpub/article/download/14125/11576",
       "openAccessStatus": "diamond",
       "volume": "8",
       "issue": "3",

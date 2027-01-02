@@ -1,138 +1,138 @@
 {
- "updated": "2027-01-01",
- "papersUpdated": "2027-01-01",
+ "updated": "2027-01-02",
+ "papersUpdated": "2027-01-02",
  "venues": [
   {
    "source": "ADHO",
    "region": "Worldwide",
    "url": "https://adho.org/feed/",
-   "success": "2027-01-01",
+   "success": "2027-01-02",
    "error": false
   },
   {
    "source": "European Association for Digital Humanities",
    "region": "Europe",
    "url": "https://eadh.org/rss.xml",
-   "success": "2027-01-01",
+   "success": "2027-01-02",
    "error": false
   },
   {
    "source": "EADH Topics",
    "region": "Europe",
    "url": "https://lists.digitalhumanities.org/archives/list/eadh-topics@lists.digitalhumanities.org/feed/",
-   "success": "2027-01-01",
+   "success": "2027-01-02",
    "error": false
   },
   {
    "source": "Association for Computers and the Humanities",
    "region": "North America",
    "url": "https://ach.org/rss.xml",
-   "success": "2027-01-01",
+   "success": "2027-01-02",
    "error": false
   },
   {
    "source": "Canadian Society for Digital Humanities",
    "region": "North America",
    "url": "https://csdh-schn.ca/feed/",
-   "success": "2027-01-01",
+   "success": "2027-01-02",
    "error": false
   },
   {
    "source": "DHNB",
    "region": "Europe",
    "url": "https://dhnb.eu/feed/",
-   "success": "2027-01-01",
+   "success": "2027-01-02",
    "error": false
   },
   {
    "source": "AIUCD",
    "region": "Europe",
    "url": "https://www.aiucd.it/feed/",
-   "success": "2027-01-01",
+   "success": "2027-01-02",
    "error": false
   },
   {
    "source": "DHd Blog",
    "region": "Europe",
    "url": "https://dhd-blog.org/blog/rss.xml",
-   "success": "2027-01-01",
+   "success": "2027-01-02",
    "error": false
   },
   {
    "source": "Japanese Association for Digital Humanities",
    "region": "Asia",
    "url": "https://www.jadh.org/rss.xml",
-   "success": "2027-01-01",
+   "success": "2027-01-02",
    "error": false
   },
   {
    "source": "Taiwanese Association for Digital Humanities",
    "region": "Asia",
    "url": "https://tadh.org.tw/feed/",
-   "success": "2027-01-01",
+   "success": "2027-01-02",
    "error": false
   },
   {
    "source": "DHASA",
    "region": "Africa",
    "url": "https://lists.digitalhumanities.org/archives/list/dhasa@lists.digitalhumanities.org/feed/",
-   "success": "2027-01-01",
+   "success": "2027-01-02",
    "error": false
   },
   {
    "source": "Australasian Association for Digital Humanities",
    "region": "Oceania",
    "url": "https://aa-dh.org/feed.xml",
-   "success": "2027-01-01",
+   "success": "2027-01-02",
    "error": false
   },
   {
    "source": "Red de Humanidades Digitales",
    "region": "Latin America",
    "url": "https://humanidadesdigitales.net/feed/",
-   "success": "2027-01-01",
+   "success": "2027-01-02",
    "error": false
   },
   {
    "source": "Programming Historian",
    "region": "Worldwide",
    "url": "https://programminghistorian.org/feed.xml",
-   "success": "2027-01-01",
+   "success": "2027-01-02",
    "error": false
   },
   {
    "source": "Zotero",
    "region": "Worldwide",
    "url": "https://www.zotero.org/blog/feed/",
-   "success": "2027-01-01",
+   "success": "2027-01-02",
    "error": false
   },
   {
    "source": "Digital Humanities Now",
    "region": "Worldwide",
    "url": "https://digitalhumanitiesnow.org/feed/",
-   "success": "2027-01-01",
+   "success": "2027-01-02",
    "error": false
   },
   {
    "source": "Digital Humanities Now",
    "region": "Worldwide",
    "url": "https://digitalhumanitiesnow.org/category/news/feed/",
-   "success": "2027-01-01",
+   "success": "2027-01-02",
    "error": false
   },
   {
    "source": "Digital Humanities Now",
    "region": "Worldwide",
    "url": "https://digitalhumanitiesnow.org/category/news/cfp/feed/",
-   "success": "2027-01-01",
+   "success": "2027-01-02",
    "error": false
   },
   {
    "source": "Digital Humanities Now",
    "region": "Worldwide",
    "url": "https://digitalhumanitiesnow.org/category/news/job/feed/",
-   "success": "2027-01-01",
+   "success": "2027-01-02",
    "error": false
   },
   {
@@ -141,7 +141,7 @@
    "parser": "chr",
    "url": "https://2027.computational-humanities-research.org/programme_full/",
    "start": "2027-01-05",
-   "success": "2027-01-01",
+   "success": "2027-01-02",
    "error": false
   },
   {
@@ -150,7 +150,7 @@
    "parser": "tei",
    "url": "https://zenodo.org/records/22656106",
    "record": 22656106,
-   "success": "2027-01-01",
+   "success": "2027-01-02",
    "error": false
   },
   {
@@ -158,7 +158,7 @@
    "region": "Worldwide",
    "parser": "acl",
    "url": "https://aclanthology.org/venues/latechclfl/",
-   "success": "2027-01-01",
+   "success": "2027-01-02",
    "error": false
   }
  ],
@@ -2202,7 +2202,9 @@
    "url": "https://doi.org/10.17928/jjadh.9.1_2",
    "paperId": "https://openalex.org/W7255434814",
    "core": true,
-   "signals": []
+   "signals": [
+    "NLP or text-as-data method"
+   ]
   },
   {
    "id": "17467c57238d6cd52514",
@@ -19338,7 +19340,7 @@
    "quartile": "Specialist",
    "year": null,
    "full": true,
-   "publisherChecked": "2027-01-01",
+   "publisherChecked": "2027-01-02",
    "publisherError": false
   },
   {
@@ -19351,7 +19353,7 @@
    "quartile": "Specialist",
    "year": null,
    "full": true,
-   "publisherChecked": "2027-01-01",
+   "publisherChecked": "2027-01-02",
    "publisherError": false
   },
   {
@@ -19375,7 +19377,7 @@
    "quartile": "Specialist",
    "year": null,
    "full": true,
-   "publisherChecked": "2027-01-01",
+   "publisherChecked": "2027-01-02",
    "publisherError": false
   },
   {
@@ -19388,7 +19390,7 @@
    "quartile": "Specialist",
    "year": null,
    "full": true,
-   "publisherChecked": "2027-01-01",
+   "publisherChecked": "2027-01-02",
    "publisherError": false
   }
  ]
